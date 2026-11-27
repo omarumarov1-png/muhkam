@@ -3976,3 +3976,4 @@ h1, h2, h3 { letter-spacing: -0.01em; }
 .gc-card.flipped { background: var(--teal-wash); border-color: var(--teal); transform: rotateY(360deg); }
 .gc-card.flipped .gc-front { display: none; } .gc-card.flipped .gc-back { display: block; }
 .guide-tips ul { margin: 0; padding-left: 20px; display: flex; flex-direction: column; gap: 6px; color: var(--ink); line-height: 1.5; }
+bdi[dir="rtl"] { font-family: var(--font-native); font-weight: 800; }

@@ -1979,7 +1979,7 @@
         <h3 class="notice-title">${tp.title}</h3>
         ${ex.length ? `<div class="notice-ex">${ex.map(pr => `<p><span dir="${course.dir}" lang="${course.lang}">${pr.native}</span><small>${pr.en}</small></p>`).join("")}</div>` : ""}
         ${tp.pattern ? `<div class="notes-pattern" dir="auto">${tp.pattern}</div>` : ""}
-        ${tp.explanation ? `<p class="notes-expl">${tp.explanation}</p>` : ""}
+        ${tp.explanation ? `<p class="notes-expl">${isolateRtl(tp.explanation)}</p>` : ""}
         <button class="btn btn-primary btn-block" id="noticeOk">Got it</button>
       </div>`);
     document.getElementById("noticeOk").addEventListener("click", renderExercise);
@@ -2647,6 +2647,11 @@
     [/\bformal\b/i, "formal", "the polite way of speaking to strangers, elders or in official places."],
     [/\binformal\b/i, "informal", "the relaxed way of speaking to friends and family."],
   ];
+  // Keep right-to-left words (Urdu, Arabic, Hebrew…) in their own direction
+  // inside an English sentence, so mixed lines read in the right order.
+  function isolateRtl(s) {
+    return String(s || "").replace(/[\u0590-\u08FF\uFB1D-\uFDFF\uFE70-\uFEFF](?:[\u0590-\u08FF\uFB1D-\uFDFF\uFE70-\uFEFF\u200c\s،؟۔]*[\u0590-\u08FF\uFB1D-\uFDFF\uFE70-\uFEFF؟۔])?/g, m => `<bdi dir="rtl">${m}</bdi>`);
+  }
   function glossaryFor(text) {
     const seen = new Set(), out = [];
     GLOSSARY.forEach(([re, term, def]) => { if (re.test(text) && !seen.has(term)) { seen.add(term); out.push({ term, def }); } });
@@ -2710,8 +2715,8 @@
           <h3><span class="gs-num">2</span> ${topic.own ? "How it works" : "Grammar you're still using"}</h3>
           ${topic.own ? "" : `<p class="guide-help">This unit keeps practising grammar from a little earlier: <b>${topic.title}</b>.</p>`}
           ${topic.pattern ? `<div class="guide-pattern"><span>The pattern</span><div dir="auto">${topic.pattern}</div></div>` : ""}
-          ${topic.explanation ? `<p class="guide-expl">${topic.explanation}</p>` : ""}
-          ${topic.fact ? `<p class="guide-fact"><b>Good to know</b> ${topic.fact}</p>` : ""}
+          ${topic.explanation ? `<p class="guide-expl">${isolateRtl(topic.explanation)}</p>` : ""}
+          ${topic.fact ? `<p class="guide-fact"><b>Good to know</b> ${isolateRtl(topic.fact)}</p>` : ""}
           ${gloss.length ? `<details class="guide-gloss" open><summary>New to grammar words? Here's what they mean</summary>
             <dl>${gloss.map(g => `<div><dt>${g.term}</dt><dd>${g.def}</dd></div>`).join("")}</dl></details>` : ""}
         </section>` : ""}

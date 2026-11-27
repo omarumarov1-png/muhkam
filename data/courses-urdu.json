@@ -15,7 +15,828 @@
       "grammarNote": "قاعدہ",
       "didYouKnow": "کیا آپ جانتے ہیں؟"
     },
-    "grammarTopics": {},
+    "grammarTopics": {
+      "ur-a1-hona": {
+        "title": "To Be: am, is, are",
+        "pattern": "میں … ہوں · تم … ہو · وہ … ہے · ہم / آپ … ہیں",
+        "explanation": "In Urdu the verb comes at the END of the sentence, so 'I am fine' is literally 'I fine am': میں ٹھیک ہوں۔ The word for am / is / are changes with the person: میں ہوں (I am), تم ہو (you are, to a friend), آپ ہیں (you are, polite), وہ ہے (he, she or it is), ہم ہیں (we are), وہ ہیں (they are).",
+        "fact": "وہ can mean he, she, it or that. Only the verb and the situation tell you which, so وہ خوش ہے can be 'he is happy' or 'she is happy'.",
+        "dialogue": [
+          {
+            "sp": "A",
+            "native": "میں ٹھیک ہوں۔",
+            "en": "I am fine."
+          },
+          {
+            "sp": "B",
+            "native": "تم اچھے ہو۔",
+            "en": "You are good."
+          },
+          {
+            "sp": "A",
+            "native": "وہ خوش ہے۔",
+            "en": "He/she is happy."
+          },
+          {
+            "sp": "B",
+            "native": "ہم گھر میں ہیں۔",
+            "en": "We are at home."
+          }
+        ]
+      },
+      "ur-a1-questions": {
+        "title": "Asking Questions",
+        "pattern": "کیا · کون · کہاں · کب · کیسے · کتنا",
+        "explanation": "Question words do not jump to the start of the sentence as in English; they sit where the answer would go, usually just before the verb: گھر کہاں ہے؟ is literally 'house where is?'. The question words are کیا (what), کون (who), کہاں (where), کب (when), کیسے (how) and کتنا (how much). For a yes / no question, put کیا at the very start: کیا آپ ٹھیک ہیں؟ (Are you fine?)",
+        "fact": "The same word کیا means 'what' inside a sentence but works like a spoken question mark at the start of one.",
+        "dialogue": [
+          {
+            "sp": "A",
+            "native": "یہ کیا ہے؟",
+            "en": "What is this?"
+          },
+          {
+            "sp": "B",
+            "native": "وہ کون ہے؟",
+            "en": "Who is that?"
+          },
+          {
+            "sp": "A",
+            "native": "گھر کہاں ہے؟",
+            "en": "Where is the house?"
+          },
+          {
+            "sp": "B",
+            "native": "تم کب آؤ گے؟",
+            "en": "When will you come?"
+          }
+        ]
+      },
+      "ur-a1-this-that": {
+        "title": "This and That",
+        "pattern": "یہ (this, near) · وہ (that, far)",
+        "explanation": "یہ points to something near you and وہ to something farther away. Both also mean 'he / she': یہ for a person who is here with you, وہ for someone who isn't. With plural nouns they mean 'these' and 'those': یہ لوگ (these people), وہ لوگ (those people).",
+        "fact": "So the same two words cover English this, that, these, those, he, she and they.",
+        "dialogue": [
+          {
+            "sp": "A",
+            "native": "یہ میری کتاب ہے۔",
+            "en": "This is my book."
+          },
+          {
+            "sp": "B",
+            "native": "وہ اس کا گھر ہے۔",
+            "en": "That is his house."
+          },
+          {
+            "sp": "A",
+            "native": "یہ لوگ اچھے ہیں۔",
+            "en": "These people are good."
+          },
+          {
+            "sp": "B",
+            "native": "وہ لوگ کہاں ہیں؟",
+            "en": "Where are those people?"
+          }
+        ]
+      },
+      "ur-a1-postpositions": {
+        "title": "In, On, Under: words that come after",
+        "pattern": "میز پر (on the table) · کرسی کے نیچے (under the chair) · باغ کے پاس (near the garden)",
+        "explanation": "English puts 'in, on, under' BEFORE the noun; Urdu puts them AFTER it, which is why they are called postpositions: میز پر is literally 'table on'. The short ones are میں (in), پر (on) and سے (from). Longer ones start with کے: کے نیچے (under), کے پاس (near), کے اوپر (above).",
+        "fact": "میں means both 'I' and 'in'. Its place in the sentence tells them apart: at the start it is usually 'I', right after a noun it is 'in'.",
+        "dialogue": [
+          {
+            "sp": "A",
+            "native": "کتاب میز پر ہے۔",
+            "en": "The book is on the table."
+          },
+          {
+            "sp": "B",
+            "native": "بلی کرسی کے نیچے ہے۔",
+            "en": "The cat is under the chair."
+          },
+          {
+            "sp": "A",
+            "native": "گھر باغ کے پاس ہے۔",
+            "en": "The house is near the garden."
+          },
+          {
+            "sp": "B",
+            "native": "اسکول یہاں سے دور ہے۔",
+            "en": "The school is far from here."
+          }
+        ]
+      },
+      "ur-a1-continuous": {
+        "title": "Right Now: the -ing form",
+        "pattern": "کھا رہا ہوں · کھا رہی ہے · کھا رہے ہیں",
+        "explanation": "To say what is happening right now, take the verb's stem (کھا, eat), add رہا, رہی or رہے, then am / is / are: میں کھانا کھا رہا ہوں (I am eating food). رہا is for a man or boy, رہی for a woman or girl, رہے for several people or the polite آپ.",
+        "fact": "A woman says میں کھا رہی ہوں and a man says میں کھا رہا ہوں: in Urdu your own gender shows up in your verbs.",
+        "dialogue": [
+          {
+            "sp": "A",
+            "native": "میں کھانا کھا رہا ہوں۔",
+            "en": "I am eating food."
+          },
+          {
+            "sp": "B",
+            "native": "وہ کتاب پڑھ رہی ہے۔",
+            "en": "She is reading a book."
+          },
+          {
+            "sp": "A",
+            "native": "ہم گھر جا رہے ہیں۔",
+            "en": "We are going home."
+          },
+          {
+            "sp": "B",
+            "native": "تم کیا کر رہے ہو؟",
+            "en": "What are you doing?"
+          }
+        ]
+      },
+      "ur-a1-habitual": {
+        "title": "Every Day: the habit form",
+        "pattern": "جاتا ہوں · جاتی ہوں · جاتے ہیں",
+        "explanation": "For things you do regularly, add تا (man), تی (woman) or تے (plural or polite) to the verb stem, then am / is / are: میں چائے پیتا ہوں (I drink tea, as a habit). Compare with the -ing form: میں چائے پی رہا ہوں is 'I am drinking tea right now'.",
+        "fact": "With نہیں ('not') the final ہے / ہوں is usually dropped: میں اسکول نہیں جاتا (I don't go to school).",
+        "dialogue": [
+          {
+            "sp": "A",
+            "native": "میں صبح اٹھتا ہوں۔",
+            "en": "I wake up in the morning."
+          },
+          {
+            "sp": "B",
+            "native": "میں چائے پیتا ہوں۔",
+            "en": "I drink tea."
+          },
+          {
+            "sp": "A",
+            "native": "میں اسکول جاتا ہوں۔",
+            "en": "I go to school."
+          },
+          {
+            "sp": "B",
+            "native": "وہ کتاب پڑھتی ہے۔",
+            "en": "She reads a book."
+          }
+        ]
+      },
+      "ur-a1-possessive": {
+        "title": "My, Your, His: words that agree",
+        "pattern": "میرا / میری / میرے · تمہارا · اس کا · ہمارا",
+        "explanation": "Possessive words change to match the THING owned, not the owner: میرا قلم (my pen, masculine), میری کتاب (my book, feminine), میرے دوست (my friends, plural). So a woman says میرا بھائی (my brother) just like a man does. For 'his / her' Urdu uses اس کا / اس کی / اس کے.",
+        "fact": "اس کا is literally 'of him / of her': the same words serve for both, so اس کا گھر can be his house or her house.",
+        "dialogue": [
+          {
+            "sp": "A",
+            "native": "یہ میرا قلم ہے۔",
+            "en": "This is my pen."
+          },
+          {
+            "sp": "B",
+            "native": "یہ تمہاری کتاب ہے۔",
+            "en": "This is your book."
+          },
+          {
+            "sp": "A",
+            "native": "اس کا گھر بڑا ہے۔",
+            "en": "His house is big."
+          },
+          {
+            "sp": "B",
+            "native": "ہمارا اسکول اچھا ہے۔",
+            "en": "Our school is good."
+          }
+        ]
+      },
+      "ur-a1-adjectives": {
+        "title": "Describing Words",
+        "pattern": "بڑا گھر · بڑی گاڑی · بڑے کمرے",
+        "explanation": "Describing words that end in ا change their ending to match the noun: ا for masculine (بڑا گھر, big house), ی for feminine (نئی کتاب, new book) and ے for plural (اچھے لوگ, good people). Describing words that don't end in ا, like خوش (happy) or لال (red), never change.",
+        "fact": "Every Urdu noun is masculine or feminine, even objects: گھر (house) is masculine, کتاب (book) is feminine. You learn it with the word.",
+        "dialogue": [
+          {
+            "sp": "A",
+            "native": "یہ گھر بڑا ہے۔",
+            "en": "This house is big."
+          },
+          {
+            "sp": "B",
+            "native": "یہ کمرہ چھوٹا ہے۔",
+            "en": "This room is small."
+          },
+          {
+            "sp": "A",
+            "native": "میری کتاب نئی ہے۔",
+            "en": "My book is new."
+          },
+          {
+            "sp": "B",
+            "native": "اس کی گاڑی پرانی ہے۔",
+            "en": "His car is old."
+          }
+        ]
+      },
+      "ur-a1-negation": {
+        "title": "Saying No",
+        "pattern": "نہیں (not) · نہ / مت (don't, in a request)",
+        "explanation": "Put نہیں right before the verb: یہ اچھا نہیں ہے (this is not good), وہ گھر میں نہیں ہے (he isn't at home). In the habit form the final ہے / ہوں is usually left out: میں اسکول نہیں جاتا. To ask someone not to do something, use نہ (gentle) or مت (firmer) before the verb.",
+        "fact": "نہیں alone also answers 'no' to a question, the opposite of ہاں (yes).",
+        "dialogue": [
+          {
+            "sp": "A",
+            "native": "میں اسکول نہیں جاتا۔",
+            "en": "I don't go to school."
+          },
+          {
+            "sp": "B",
+            "native": "یہ اچھا نہیں ہے۔",
+            "en": "This is not good."
+          },
+          {
+            "sp": "A",
+            "native": "مجھے یہ پسند نہیں ہے۔",
+            "en": "I don't like this."
+          },
+          {
+            "sp": "B",
+            "native": "وہ گھر میں نہیں ہے۔",
+            "en": "He/she is not at home."
+          }
+        ]
+      },
+      "ur-a1-likes": {
+        "title": "I Like: 'to me it is pleasing'",
+        "pattern": "مجھے … پسند ہے · اسے … پسند ہے · ہمیں … پسند ہے",
+        "explanation": "Urdu doesn't say 'I like tea'; it says 'to me tea is pleasing': مجھے چائے پسند ہے. The person who likes goes into the 'to …' form: مجھے (to me), تمہیں (to you), اسے (to him / her), ہمیں (to us). The thing that is liked is the subject, so the verb ہے agrees with it.",
+        "fact": "The same 'to me' pattern is used for needing and knowing: مجھے معلوم ہے (I know, literally 'to me it is known').",
+        "dialogue": [
+          {
+            "sp": "A",
+            "native": "مجھے چائے پسند ہے۔",
+            "en": "I like tea."
+          },
+          {
+            "sp": "B",
+            "native": "مجھے یہ کتاب پسند ہے۔",
+            "en": "I like this book."
+          },
+          {
+            "sp": "A",
+            "native": "اسے موسیقی پسند ہے۔",
+            "en": "He/she likes music."
+          },
+          {
+            "sp": "B",
+            "native": "ہمیں کرکٹ پسند ہے۔",
+            "en": "We like cricket."
+          }
+        ]
+      },
+      "ur-a2-was": {
+        "title": "Was and Were",
+        "pattern": "تھا · تھی · تھے · تھیں",
+        "explanation": "The past of am / is / are has four forms, chosen by gender and number, not by person: تھا (one man or masculine thing), تھی (one woman or feminine thing), تھے (several, or polite), تھیں (several women). So میں تھا = I was (said by a man), وہ تھی = she was, ہم تھے = we were.",
+        "fact": "Unlike ہوں / ہو / ہے, the past form does not change for I / you / he: only for man / woman / many.",
+        "dialogue": [
+          {
+            "sp": "A",
+            "native": "میں کل گھر میں تھا۔",
+            "en": "I was at home yesterday."
+          },
+          {
+            "sp": "B",
+            "native": "وہ خوش تھی۔",
+            "en": "She was happy."
+          },
+          {
+            "sp": "A",
+            "native": "ہم اسکول میں تھے۔",
+            "en": "We were at school."
+          },
+          {
+            "sp": "B",
+            "native": "تم کہاں تھے؟",
+            "en": "Where were you?"
+          }
+        ]
+      },
+      "ur-a2-simple-past": {
+        "title": "I Went, I Came",
+        "pattern": "گیا / گئی / گئے / گئیں · آیا / آئی / آئے",
+        "explanation": "The simple past is the verb stem plus an ending that matches the subject: ا (man), ی (woman), ے (plural), یں (several women). آنا (to come) gives آیا, آئی, آئے. جانا (to go) is irregular: گیا, گئی, گئے, گئیں. No 'was' is needed: میں کل اسکول گیا = I went to school yesterday.",
+        "fact": "This form is for verbs WITHOUT an object (go, come, sit). Verbs with an object, like eat or read, use a different past: see 'I Read the Book'.",
+        "dialogue": [
+          {
+            "sp": "A",
+            "native": "میں کل اسکول گیا۔",
+            "en": "I went to school yesterday."
+          },
+          {
+            "sp": "B",
+            "native": "وہ گھر آئی۔",
+            "en": "She came home."
+          },
+          {
+            "sp": "A",
+            "native": "ہم بازار گئے۔",
+            "en": "We went to the market."
+          },
+          {
+            "sp": "B",
+            "native": "میری بہنیں باغ گئیں۔",
+            "en": "My sisters went to the garden."
+          }
+        ]
+      },
+      "ur-a2-used-to": {
+        "title": "I Used To",
+        "pattern": "جاتا تھا · جاتی تھی · جاتے تھے",
+        "explanation": "Take the habit form you already know (جاتا ہوں, I go regularly) and swap ہوں / ہے for تھا / تھی / تھے: میں روز اسکول جاتا تھا = I used to go to school every day. It describes repeated actions or states in the past.",
+        "fact": "English needs 'used to' or 'would'; Urdu just puts the everyday form into the past.",
+        "dialogue": [
+          {
+            "sp": "A",
+            "native": "میں بچپن میں روز اسکول جاتا تھا۔",
+            "en": "As a child I used to go to school every day."
+          },
+          {
+            "sp": "B",
+            "native": "وہ روز چائے پیتی تھی۔",
+            "en": "She used to drink tea every day."
+          },
+          {
+            "sp": "A",
+            "native": "ہم پہلے یہاں رہتے تھے۔",
+            "en": "We used to live here before."
+          },
+          {
+            "sp": "B",
+            "native": "وہ روز کتاب پڑھتا تھا۔",
+            "en": "He used to read a book every day."
+          }
+        ]
+      },
+      "ur-a2-ne": {
+        "title": "I Read the Book: the نے past",
+        "pattern": "میں نے کتاب پڑھی · اس نے خط لکھا",
+        "explanation": "When a verb has an object (eat something, read something, buy something) and the action is finished, the doer gets نے after it and the verb agrees with the OBJECT instead of the doer: میں نے کتاب پڑھی (book is feminine, so پڑھی), اس نے خط لکھا (letter is masculine, so لکھا). Some pronouns change before نے: وہ becomes اس / انہوں.",
+        "fact": "This is the trickiest idea in beginner Urdu, and Hindi works exactly the same way. Look at the object to choose the ending, never at the person.",
+        "dialogue": [
+          {
+            "sp": "A",
+            "native": "میں نے کتاب پڑھی۔",
+            "en": "I read the book."
+          },
+          {
+            "sp": "B",
+            "native": "اس نے خط لکھا۔",
+            "en": "He wrote a letter."
+          },
+          {
+            "sp": "A",
+            "native": "ہم نے چائے پی۔",
+            "en": "We drank tea."
+          },
+          {
+            "sp": "B",
+            "native": "تم نے کیا کھایا؟",
+            "en": "What did you eat?"
+          }
+        ]
+      },
+      "ur-a2-future": {
+        "title": "I Will",
+        "pattern": "جاؤں گا · جائے گی · جائیں گے",
+        "explanation": "The future is a short verb form plus گا (man), گی (woman) or گے (plural or polite): میں جاؤں گا (I will go), وہ آئے گی (she will come), ہم کھیلیں گے (we will play). The short form changes with the person: میں جاؤں, تم جاؤ, وہ جائے, ہم جائیں.",
+        "fact": "That short form without گا is used for 'let's' and 'should I?': ہم چلیں؟ (shall we go?).",
+        "dialogue": [
+          {
+            "sp": "A",
+            "native": "میں کل اسکول جاؤں گا۔",
+            "en": "I will go to school tomorrow."
+          },
+          {
+            "sp": "B",
+            "native": "وہ گھر آئے گی۔",
+            "en": "She will come home."
+          },
+          {
+            "sp": "A",
+            "native": "ہم کرکٹ کھیلیں گے۔",
+            "en": "We will play cricket."
+          },
+          {
+            "sp": "B",
+            "native": "تم کیا کرو گے؟",
+            "en": "What will you do?"
+          }
+        ]
+      },
+      "ur-a2-commands": {
+        "title": "Please Do This: asking and telling",
+        "pattern": "کرو (to a friend) · کریں / کیجیے (polite) · چلیں (let's go)",
+        "explanation": "To tell a friend to do something, add و to the stem: بیٹھو (sit), پڑھو (read). To ask politely, use یں or the extra-polite یے: بیٹھیں, بیٹھیے. For 'let's', use the we-form ending in یں, often after چلو (come on): چلو بازار چلیں (let's go to the market).",
+        "fact": "Match the request to the person: the polite form goes with آپ, the friendly form with تم.",
+        "dialogue": [
+          {
+            "sp": "A",
+            "native": "دروازہ بند کرو۔",
+            "en": "Close the door."
+          },
+          {
+            "sp": "B",
+            "native": "یہاں بیٹھو۔",
+            "en": "Sit here."
+          },
+          {
+            "sp": "A",
+            "native": "کتاب پڑھو۔",
+            "en": "Read the book."
+          },
+          {
+            "sp": "B",
+            "native": "خاموش رہو۔",
+            "en": "Stay quiet."
+          }
+        ]
+      },
+      "ur-a2-can": {
+        "title": "I Can, May I?",
+        "pattern": "بول سکتا ہوں · کیا میں … سکتا ہوں؟",
+        "explanation": "Put سکتا / سکتی / سکتے after the verb's stem: میں اردو بول سکتا ہوں = I can speak Urdu. To ask permission, start with کیا میں: کیا میں اندر آ سکتا ہوں؟ = May I come in?",
+        "fact": "The main verb never changes here: only سکنا carries the gender, number and tense.",
+        "dialogue": [
+          {
+            "sp": "A",
+            "native": "میں اردو بول سکتا ہوں۔",
+            "en": "I can speak Urdu."
+          },
+          {
+            "sp": "B",
+            "native": "وہ تیر سکتی ہے۔",
+            "en": "She can swim."
+          },
+          {
+            "sp": "A",
+            "native": "ہم کل آ سکتے ہیں۔",
+            "en": "We can come tomorrow."
+          },
+          {
+            "sp": "B",
+            "native": "کیا تم یہ کر سکتے ہو؟",
+            "en": "Can you do this?"
+          }
+        ]
+      },
+      "ur-a2-want": {
+        "title": "I Want",
+        "pattern": "پینا چاہتا ہوں · جانا چاہتی ہے",
+        "explanation": "To want to DO something, use the verb's dictionary form (ending in نا) and then چاہتا / چاہتی / چاہتے + am / is / are: میں چائے پینا چاہتا ہوں = I want to drink tea. To need or want a THING, Urdu often says 'to me … is needed': مجھے مدد چاہیے.",
+        "fact": "The dictionary form of every Urdu verb ends in نا: جانا (to go), پینا (to drink), چاہنا (to want).",
+        "dialogue": [
+          {
+            "sp": "A",
+            "native": "میں چائے پینا چاہتا ہوں۔",
+            "en": "I want to drink tea."
+          },
+          {
+            "sp": "B",
+            "native": "وہ گھر جانا چاہتی ہے۔",
+            "en": "She wants to go home."
+          },
+          {
+            "sp": "A",
+            "native": "ہم کتاب خریدنا چاہتے ہیں۔",
+            "en": "We want to buy a book."
+          },
+          {
+            "sp": "B",
+            "native": "تم کیا کرنا چاہتے ہو؟",
+            "en": "What do you want to do?"
+          }
+        ]
+      },
+      "ur-a2-if-because": {
+        "title": "If, Then, Because",
+        "pattern": "اگر … تو … · کیونکہ",
+        "explanation": "'If … then …' is اگر … تو …: اگر وقت ہے تو ہم بازار جائیں گے (if there's time, we'll go to the market). Unlike English, the تو ('then') is normally said. 'Because' is کیونکہ and comes before the reason, as in English.",
+        "fact": "تو here is not 'you' (that is تم / تو in other places): between two halves of a sentence it means 'then'.",
+        "dialogue": [
+          {
+            "sp": "A",
+            "native": "میں خوش ہوں کیونکہ آج جمعہ ہے۔",
+            "en": "I am happy because today is Friday."
+          },
+          {
+            "sp": "B",
+            "native": "وہ نہیں آیا کیونکہ وہ بیمار تھا۔",
+            "en": "He didn't come because he was sick."
+          },
+          {
+            "sp": "A",
+            "native": "ہم گھر میں ہیں کیونکہ بارش ہے۔",
+            "en": "We are at home because it is raining."
+          },
+          {
+            "sp": "B",
+            "native": "میں پڑھتا ہوں کیونکہ مجھے کتابیں پسند ہیں۔",
+            "en": "I read because I like books."
+          }
+        ]
+      },
+      "ur-a2-comparison": {
+        "title": "Bigger, Biggest",
+        "pattern": "اس سے بڑا (bigger than this) · سب سے بڑا (the biggest)",
+        "explanation": "Urdu has no -er / -est endings. To compare, put سے ('from, than') after the thing you compare with: یہ گھر اس گھر سے بڑا ہے = this house is bigger than that house. For 'the most', compare with everything, سب سے: یہ سب سے بڑا گھر ہے = this is the biggest house.",
+        "fact": "سے is one of the busiest little words in Urdu: from, than, with, and since.",
+        "dialogue": [
+          {
+            "sp": "A",
+            "native": "یہ گھر اس گھر سے بڑا ہے۔",
+            "en": "This house is bigger than that house."
+          },
+          {
+            "sp": "B",
+            "native": "میرا بھائی مجھ سے لمبا ہے۔",
+            "en": "My brother is taller than me."
+          },
+          {
+            "sp": "A",
+            "native": "یہ کتاب اس کتاب سے بہتر ہے۔",
+            "en": "This book is better than that book."
+          },
+          {
+            "sp": "B",
+            "native": "آج کل سے ٹھنڈا ہے۔",
+            "en": "Today is colder than yesterday."
+          }
+        ]
+      },
+      "ur-a2-apna": {
+        "title": "My Own: اپنا",
+        "pattern": "اپنا / اپنی / اپنے",
+        "explanation": "When the owner is the same person who is doing the action, Urdu uses اپنا instead of میرا, تمہارا or اس کا: میں اپنا کام کرتا ہوں (I do my own work), اس نے اپنی کتاب پڑھی (she read her own book). Like میرا, it agrees with the thing owned.",
+        "fact": "This removes confusion: اس نے اس کی کتاب پڑھی means she read SOMEONE ELSE'S book.",
+        "dialogue": [
+          {
+            "sp": "A",
+            "native": "میں اپنا کام کرتا ہوں۔",
+            "en": "I do my own work."
+          },
+          {
+            "sp": "B",
+            "native": "اس نے اپنی کتاب پڑھی۔",
+            "en": "She read her own book."
+          },
+          {
+            "sp": "A",
+            "native": "ہم اپنے گھر جا رہے ہیں۔",
+            "en": "We are going to our own house."
+          },
+          {
+            "sp": "B",
+            "native": "تم اپنا خیال کرو۔",
+            "en": "Take care of yourself."
+          }
+        ]
+      },
+      "ur-b1-relative": {
+        "title": "The One Who …: جو … وہ",
+        "pattern": "جو … وہ … · جہاں … وہاں …",
+        "explanation": "Urdu builds 'the one who …' in two matching halves: جو (who / which) opens the description, and وہ (that one) points back to it: جو لڑکی کتاب پڑھ رہی ہے وہ میری بہن ہے = the girl who is reading a book, she is my sister. Places work the same way with جہاں … وہاں (where … there).",
+        "fact": "The two halves are like a question and its answer: 'which girl is reading? that one is my sister'.",
+        "dialogue": [
+          {
+            "sp": "A",
+            "native": "جو لڑکی کتاب پڑھ رہی ہے وہ میری بہن ہے۔",
+            "en": "The girl who is reading the book is my sister."
+          },
+          {
+            "sp": "B",
+            "native": "جو آدمی وہاں کھڑا ہے وہ میرا استاد ہے۔",
+            "en": "The man who is standing there is my teacher."
+          },
+          {
+            "sp": "A",
+            "native": "جو کتاب میز پر ہے وہ میری ہے۔",
+            "en": "The book that is on the table is mine."
+          },
+          {
+            "sp": "B",
+            "native": "جو بچہ رو رہا ہے اسے مدد چاہیے۔",
+            "en": "The child who is crying needs help."
+          }
+        ]
+      },
+      "ur-b1-passive": {
+        "title": "It Is Done: the passive",
+        "pattern": "بولی جاتی ہے · بنایا گیا · کیا جائے گا",
+        "explanation": "To say something IS DONE (without saying by whom), use the past form of the verb plus جانا ('to go') in any tense: یہاں اردو بولی جاتی ہے = Urdu is spoken here, یہ بنایا گیا = this was made. The ending agrees with the thing that is done to.",
+        "fact": "Everyday Urdu often avoids the passive and just says 'they do it' instead; you'll see both in this unit.",
+        "dialogue": [
+          {
+            "sp": "A",
+            "native": "یہاں اردو بولی جاتی ہے۔",
+            "en": "Urdu is spoken here."
+          },
+          {
+            "sp": "B",
+            "native": "یہ کتاب سب پڑھتے ہیں۔",
+            "en": "Everyone reads this book."
+          },
+          {
+            "sp": "A",
+            "native": "چائے صبح پی جاتی ہے۔",
+            "en": "Tea is drunk in the morning."
+          },
+          {
+            "sp": "B",
+            "native": "یہ روٹی روز پکائی جاتی ہے۔",
+            "en": "This bread is baked every day."
+          }
+        ]
+      },
+      "ur-b1-reported": {
+        "title": "He Said That …: کہ",
+        "pattern": "اس نے کہا کہ … · مجھے یقین ہے کہ …",
+        "explanation": "کہ means 'that' and joins what someone said, thought or hoped: اس نے کہا کہ وہ کل آئے گا = he said that he will come tomorrow. After کہ Urdu usually keeps the speaker's tense, so 'will come' stays future even though the saying is in the past.",
+        "fact": "کہ ('that') and کہا ('said') look alike; کہ is always the joining word.",
+        "dialogue": [
+          {
+            "sp": "A",
+            "native": "اس نے کہا کہ وہ کل آئے گا۔",
+            "en": "He said that he would come tomorrow."
+          },
+          {
+            "sp": "B",
+            "native": "میں نے سنا کہ اس نے نئی نوکری لی۔",
+            "en": "I heard that he took a new job."
+          },
+          {
+            "sp": "A",
+            "native": "اسے یقین ہے کہ وہ کامیاب ہو گا۔",
+            "en": "He is sure that he will succeed."
+          },
+          {
+            "sp": "B",
+            "native": "مجھے معلوم ہوا کہ وہ بیمار ہے۔",
+            "en": "I found out that he is sick."
+          }
+        ]
+      },
+      "ur-b1-long-postpositions": {
+        "title": "Without, After, Before, For",
+        "pattern": "کے بغیر · کے بعد · سے پہلے · تک · کے ساتھ · کے لیے",
+        "explanation": "Longer postpositions usually begin with کے and still come AFTER the noun: پانی کے بغیر (without water), کھانے کے بعد (after the meal), تمہارے ساتھ (with you), میرے لیے (for me). A noun ending in ا changes to ے in front of them: کھانا becomes کھانے کے بعد.",
+        "fact": "'Before' is the odd one out: it takes سے, not کے: کھانے سے پہلے (before the meal).",
+        "dialogue": [
+          {
+            "sp": "A",
+            "native": "پانی کے بغیر زندگی نہیں ہے۔",
+            "en": "There is no life without water."
+          },
+          {
+            "sp": "B",
+            "native": "میں تمہارے بغیر نہیں جاؤں گا۔",
+            "en": "I will not go without you."
+          },
+          {
+            "sp": "A",
+            "native": "اس نے بغیر سوچے جواب دیا۔",
+            "en": "He answered without thinking."
+          }
+        ]
+      },
+      "ur-b1p-when": {
+        "title": "When …, Then …",
+        "pattern": "جب … تو … · جیسے ہی …",
+        "explanation": "Time clauses also come in matching halves: جب (when) opens the first half and تو or تب (then) opens the second: جب بارش ہوتی ہے تو میں گھر میں رہتا ہوں = when it rains, I stay at home. جیسے ہی means 'as soon as'.",
+        "fact": "It is the same two-part pattern as جو … وہ: Urdu likes to point back to the first half.",
+        "dialogue": [
+          {
+            "sp": "A",
+            "native": "جب بارش ہوتی ہے تو میں گھر میں رہتا ہوں۔",
+            "en": "When it rains, I stay home."
+          },
+          {
+            "sp": "B",
+            "native": "جب میں چھوٹا تھا تو گاؤں میں رہتا تھا۔",
+            "en": "When I was small, I lived in the village."
+          },
+          {
+            "sp": "A",
+            "native": "جب وہ آئے گا تو ہم کھانا کھائیں گے۔",
+            "en": "When he comes, we will eat."
+          },
+          {
+            "sp": "B",
+            "native": "جب تم خوش ہوتے ہو تو میں بھی خوش ہوتا ہوں۔",
+            "en": "When you are happy, I am also happy."
+          }
+        ]
+      },
+      "ur-b1p-compound": {
+        "title": "Ate It Up: helper verbs",
+        "pattern": "کھا لیا · لکھ دیا · چلا گیا",
+        "explanation": "Urdu often adds a second verb to the stem to give a feeling of completeness or direction. The meaning of the main verb stays the same: لینا ('take') when the action is for yourself (کھا لیا, ate it up), دینا ('give') when it's for someone else (لکھ دیا, wrote it down for them), جانا ('go') for change or going away (چلا گیا, went away).",
+        "fact": "Native speakers use these all the time; without them a sentence can sound flat or unfinished.",
+        "dialogue": [
+          {
+            "sp": "A",
+            "native": "میں نے سارا کھانا کھا لیا۔",
+            "en": "I ate up all the food."
+          },
+          {
+            "sp": "B",
+            "native": "اس نے چائے پی لی۔",
+            "en": "She drank up the tea."
+          },
+          {
+            "sp": "A",
+            "native": "بچے نے دودھ پی لیا۔",
+            "en": "The child drank up the milk."
+          }
+        ]
+      },
+      "ur-b2-kaash": {
+        "title": "If Only: کاش",
+        "pattern": "کاش … ہوتا",
+        "explanation": "کاش means 'if only' or 'I wish'. For a wish that isn't true, the verb takes the تا / تی / تے form with no ہے or تھا: کاش زندگی آسان ہوتی = if only life were easy.",
+        "fact": "The same unreal form appears in 'if I were …' sentences in the next unit.",
+        "dialogue": [
+          {
+            "sp": "A",
+            "native": "کاش میں یہاں ہوتا۔",
+            "en": "If only I were here."
+          },
+          {
+            "sp": "B",
+            "native": "کاش وہ آئے۔",
+            "en": "I wish he would come."
+          },
+          {
+            "sp": "A",
+            "native": "کاش میرے پاس وقت ہوتا۔",
+            "en": "If only I had time."
+          },
+          {
+            "sp": "B",
+            "native": "کاش تم مجھے بتاتے۔",
+            "en": "If only you had told me."
+          }
+        ]
+      },
+      "ur-b2-unreal-if": {
+        "title": "If I Were …",
+        "pattern": "اگر … ہوتا تو … کرتا",
+        "explanation": "For something imaginary or that didn't happen, both halves use the تا / تی / تے form without ہے or تھا: اگر میں امیر ہوتا تو غریبوں کی مدد کرتا = if I were rich, I would help the poor. The same form covers 'if I had been … I would have …'.",
+        "fact": "One form does the work of English 'were', 'would' and 'would have'; context tells you whether it's about now or the past.",
+        "dialogue": [
+          {
+            "sp": "A",
+            "native": "اگر میں امیر ہوتا تو غریبوں کی مدد کرتا۔",
+            "en": "If I were rich, I would help the poor."
+          },
+          {
+            "sp": "B",
+            "native": "اگر وقت ہوتا تو ہم سفر کرتے۔",
+            "en": "If there were time, we would travel."
+          },
+          {
+            "sp": "A",
+            "native": "اگر بارش نہ ہوتی تو ہم باہر جاتے۔",
+            "en": "If it weren't raining, we would go outside."
+          }
+        ]
+      },
+      "ur-b2-connectors": {
+        "title": "Therefore, Although, So That",
+        "pattern": "اس لیے · چونکہ · تاکہ · اگرچہ · ورنہ",
+        "explanation": "These words link ideas: اس لیے (therefore), چونکہ (since, as), تاکہ (so that), اگرچہ (although), چاہے (even if), ورنہ (otherwise). تاکہ is followed by the short future-type form: تاکہ وہ سمجھے (so that he understands).",
+        "fact": "اگرچہ ('although') is built from اگر ('if') plus چہ: many connectors are small words glued together.",
+        "dialogue": [
+          {
+            "sp": "A",
+            "native": "بارش ہو رہی تھی، لہذا ہم گھر میں رہے۔",
+            "en": "It was raining, therefore we stayed home."
+          },
+          {
+            "sp": "B",
+            "native": "اس نے محنت کی، لہذا وہ کامیاب ہوا۔",
+            "en": "He worked hard, therefore he succeeded."
+          },
+          {
+            "sp": "A",
+            "native": "وقت کم ہے، لہذا جلدی کرو۔",
+            "en": "Time is short, therefore hurry."
+          }
+        ]
+      }
+    },
     "levels": [
       {
         "id": "a1",
@@ -144,9 +965,9 @@
                 "answer": "fine",
                 "options": [
                   "fine",
-                  "called",
-                  "delay",
-                  "traditions"
+                  "Next",
+                  "classroom",
+                  "brokenbad"
                 ]
               },
               {
@@ -255,10 +1076,10 @@
                 "blankedEn": "You're ___",
                 "answer": "welcome",
                 "options": [
-                  "train",
+                  "habits",
                   "welcome",
-                  "Exercising",
-                  "others"
+                  "rises",
+                  "garlic"
                 ]
               },
               {
@@ -432,9 +1253,9 @@
                 "blankedEn": "We are at ___",
                 "answer": "home",
                 "options": [
-                  "success",
-                  "valley",
-                  "Rights",
+                  "ourselves",
+                  "successful",
+                  "caravans",
                   "home"
                 ]
               },
@@ -560,10 +1381,10 @@
                 "blankedEn": "I am in ___",
                 "answer": "Pakistan",
                 "options": [
-                  "horse",
+                  "target",
                   "Pakistan",
-                  "date",
-                  "destination"
+                  "young",
+                  "weakness"
                 ]
               },
               {
@@ -609,7 +1430,8 @@
                 ]
               }
             ],
-            "titleNative": "میں ہوں، تم ہو، وہ ہے"
+            "titleNative": "میں ہوں، تم ہو، وہ ہے",
+            "topicId": "ur-a1-hona"
           },
           {
             "id": "ur-a1-3",
@@ -747,9 +1569,9 @@
                 "blankedEn": "What is your ___ (formal)",
                 "answer": "name",
                 "options": [
-                  "panic",
-                  "place",
-                  "literature",
+                  "poets'",
+                  "makes",
+                  "dirtiness",
                   "name"
                 ]
               },
@@ -884,9 +1706,9 @@
                 "answer": "student",
                 "options": [
                   "student",
-                  "small",
-                  "Capital",
-                  "Scientists"
+                  "protection",
+                  "month",
+                  "helped"
                 ]
               },
               {
@@ -1064,10 +1886,10 @@
                 "blankedEn": "I have two ___",
                 "answer": "books",
                 "options": [
-                  "sense",
-                  "gives",
+                  "Thank",
+                  "play",
                   "books",
-                  "Humility"
+                  "serving"
                 ]
               },
               {
@@ -1198,10 +2020,10 @@
                 "blankedEn": "I have one ___",
                 "answer": "brother",
                 "options": [
-                  "child's",
-                  "breaks",
+                  "Honesty",
+                  "forgot",
                   "brother",
-                  "curry"
+                  "Historical"
                 ]
               },
               {
@@ -1369,10 +2191,10 @@
                 "blankedEn": "Nineteen, ___",
                 "answer": "twenty",
                 "options": [
-                  "spring's",
-                  "price",
+                  "spice",
+                  "become",
                   "twenty",
-                  "Money"
+                  "reduce"
                 ]
               },
               {
@@ -1621,9 +2443,9 @@
                 "blankedEn": "___ is white.",
                 "answer": "Milk",
                 "options": [
-                  "freedom",
-                  "ones",
-                  "bring",
+                  "full",
+                  "wind",
+                  "spring's",
                   "Milk"
                 ]
               },
@@ -2053,9 +2875,9 @@
                 "answer": "mother",
                 "options": [
                   "mother",
-                  "notebook",
-                  "sage",
-                  "sent"
+                  "improves",
+                  "moving",
+                  "achieved"
                 ]
               },
               {
@@ -2235,9 +3057,9 @@
                 "blankedEn": "This is my aunt (mother's ___",
                 "answer": "sister",
                 "options": [
-                  "beautiful",
-                  "outside",
-                  "later",
+                  "knows",
+                  "result",
+                  "teeth",
                   "sister"
                 ]
               },
@@ -2489,10 +3311,10 @@
                 "blankedEn": "___ is Monday.",
                 "answer": "Today",
                 "options": [
-                  "especially",
+                  "birth",
                   "Today",
-                  "Flowers",
-                  "drop"
+                  "half",
+                  "nature"
                 ]
               },
               {
@@ -2871,9 +3693,9 @@
                 "blankedEn": "This is ___ and that is expensive.",
                 "answer": "cheap",
                 "options": [
-                  "eventually",
-                  "person's",
-                  "shining",
+                  "paints",
+                  "sisters",
+                  "life",
                   "cheap"
                 ]
               },
@@ -2920,7 +3742,8 @@
                 ]
               }
             ],
-            "titleNative": "اچھا، بڑا، نیا"
+            "titleNative": "اچھا، بڑا، نیا",
+            "topicId": "ur-a1-adjectives"
           },
           {
             "id": "ur-a1-11",
@@ -3048,10 +3871,10 @@
                 "blankedEn": "When will you ___",
                 "answer": "come",
                 "options": [
-                  "likes",
-                  "Working",
+                  "Rivers",
+                  "permission",
                   "come",
-                  "stayed"
+                  "market"
                 ]
               },
               {
@@ -3164,7 +3987,8 @@
                 ]
               }
             ],
-            "titleNative": "سوال پوچھنا"
+            "titleNative": "سوال پوچھنا",
+            "topicId": "ur-a1-questions"
           },
           {
             "id": "ur-a1-12",
@@ -3300,10 +4124,10 @@
                 "blankedEn": "Where are those ___",
                 "answer": "people",
                 "options": [
-                  "write",
+                  "Hurry",
                   "people",
-                  "brother",
-                  "week"
+                  "environment",
+                  "faces"
                 ]
               },
               {
@@ -3390,7 +4214,8 @@
                 ]
               }
             ],
-            "titleNative": "یہ اور وہ"
+            "titleNative": "یہ اور وہ",
+            "topicId": "ur-a1-this-that"
           },
           {
             "id": "ur-a1-13",
@@ -3526,10 +4351,10 @@
                 "blankedEn": "I am opening the ___",
                 "answer": "door",
                 "options": [
-                  "others'",
-                  "alone",
+                  "truthfulness",
+                  "raises",
                   "door",
-                  "ending"
+                  "greatness"
                 ]
               },
               {
@@ -3774,10 +4599,10 @@
                 "blankedEn": "The book is on the ___",
                 "answer": "table",
                 "options": [
-                  "civilization",
+                  "gets",
                   "table",
-                  "cannot",
-                  "Within"
+                  "action",
+                  "delay"
                 ]
               },
               {
@@ -4000,9 +4825,9 @@
                 "blankedEn": "I ___ water.",
                 "answer": "need",
                 "options": [
-                  "glass",
-                  "opens",
-                  "common",
+                  "easier",
+                  "baked",
+                  "colors",
                   "need"
                 ]
               },
@@ -4248,10 +5073,10 @@
                 "blankedEn": "This ___ is big.",
                 "answer": "mango",
                 "options": [
-                  "pray",
+                  "Kings",
                   "mango",
-                  "because",
-                  "question"
+                  "millions",
+                  "university"
                 ]
               },
               {
@@ -4474,10 +5299,10 @@
                 "blankedEn": "His ___ is small.",
                 "answer": "hand",
                 "options": [
-                  "Capital",
-                  "delicious",
+                  "month",
+                  "gain",
                   "hand",
-                  "child's"
+                  "Honesty"
                 ]
               },
               {
@@ -4732,10 +5557,10 @@
                 "blankedEn": "This hat is ___",
                 "answer": "small",
                 "options": [
-                  "other's",
-                  "Stability",
+                  "going",
+                  "understand",
                   "small",
-                  "keys"
+                  "bird"
                 ]
               },
               {
@@ -4952,10 +5777,10 @@
                 "blankedEn": "There is snow on the ___",
                 "answer": "mountains",
                 "options": [
-                  "gotten",
-                  "stomachache",
+                  "listen",
+                  "help",
                   "mountains",
-                  "dreamed"
+                  "giving"
                 ]
               },
               {
@@ -5210,10 +6035,10 @@
                 "blankedEn": "In summer we ___ water.",
                 "answer": "drink",
                 "options": [
-                  "kept",
+                  "home",
                   "drink",
-                  "presented",
-                  "need"
+                  "wouldn't",
+                  "sleeps"
                 ]
               },
               {
@@ -5405,9 +6230,9 @@
                 "answer": "small",
                 "options": [
                   "small",
-                  "carries",
-                  "drank",
-                  "women"
+                  "traditions",
+                  "protection",
+                  "conscience"
                 ]
               },
               {
@@ -5628,9 +6453,9 @@
                 "blankedEn": "The fish ___ in the water.",
                 "answer": "swims",
                 "options": [
-                  "near",
-                  "listens",
-                  "until",
+                  "called",
+                  "woman",
+                  "progresses",
                   "swims"
                 ]
               },
@@ -5818,10 +6643,10 @@
                 "blankedEn": "This is a ___",
                 "answer": "tailor",
                 "options": [
-                  "habit",
-                  "listening",
+                  "connect",
+                  "sunny",
                   "tailor",
-                  "study"
+                  "losing"
                 ]
               },
               {
@@ -6066,9 +6891,9 @@
                 "blankedEn": "The ___ is fast.",
                 "answer": "train",
                 "options": [
-                  "thinks",
-                  "sleeping",
-                  "sixty",
+                  "blessing",
+                  "ticket",
+                  "Doctors",
                   "train"
                 ]
               },
@@ -6288,10 +7113,10 @@
                 "blankedEn": "The ___ is beautiful.",
                 "answer": "garden",
                 "options": [
-                  "After",
+                  "boys",
                   "garden",
-                  "found",
-                  "Anger"
+                  "umbrella",
+                  "studying"
                 ]
               },
               {
@@ -6516,10 +7341,10 @@
                 "blankedEn": "The ___ is far from here.",
                 "answer": "school",
                 "options": [
-                  "hard",
-                  "saying",
+                  "traveling",
+                  "reading",
                   "school",
-                  "sleeping"
+                  "ticket"
                 ]
               },
               {
@@ -6606,7 +7431,8 @@
                 ]
               }
             ],
-            "titleNative": "کہاں ہے؟"
+            "titleNative": "کہاں ہے؟",
+            "topicId": "ur-a1-postpositions"
           },
           {
             "id": "ur-a1-27",
@@ -6737,9 +7563,9 @@
                 "answer": "hundred",
                 "options": [
                   "hundred",
-                  "each",
-                  "interesting",
-                  "Schools"
+                  "knife",
+                  "English",
+                  "lost"
                 ]
               },
               {
@@ -6928,10 +7754,10 @@
                 "blankedEn": "Half an ___ remains.",
                 "answer": "hour",
                 "options": [
-                  "because",
+                  "millions",
                   "hour",
-                  "Give",
-                  "read"
+                  "industry",
+                  "revolution"
                 ]
               },
               {
@@ -7160,10 +7986,10 @@
                 "blankedEn": "She ___ a book.",
                 "answer": "reads",
                 "options": [
-                  "moves",
-                  "reach",
+                  "touch",
+                  "glow",
                   "reads",
-                  "values"
+                  "fever"
                 ]
               },
               {
@@ -7284,7 +8110,8 @@
                 ]
               }
             ],
-            "titleNative": "میرا روز کا معمول"
+            "titleNative": "میرا روز کا معمول",
+            "topicId": "ur-a1-habitual"
           },
           {
             "id": "ur-a1-30",
@@ -7418,10 +8245,10 @@
                 "blankedEn": "You understand ___",
                 "answer": "English",
                 "options": [
-                  "Seventeen",
+                  "yesterday",
                   "English",
-                  "ahead",
-                  "speak"
+                  "gives",
+                  "experience"
                 ]
               },
               {
@@ -7538,7 +8365,8 @@
                 ]
               }
             ],
-            "titleNative": "تم کیا کرتے ہو؟"
+            "titleNative": "تم کیا کرتے ہو؟",
+            "topicId": "ur-a1-habitual"
           },
           {
             "id": "ur-a1-31",
@@ -7681,9 +8509,9 @@
                 "answer": "doing",
                 "options": [
                   "doing",
-                  "common",
-                  "intellect",
-                  "changing"
+                  "colors",
+                  "becomes",
+                  "happier"
                 ]
               },
               {
@@ -7802,7 +8630,8 @@
                 ]
               }
             ],
-            "titleNative": "ابھی"
+            "titleNative": "ابھی",
+            "topicId": "ur-a1-continuous"
           },
           {
             "id": "ur-a1-32",
@@ -7938,10 +8767,10 @@
                 "blankedEn": "Our ___ is good.",
                 "answer": "school",
                 "options": [
-                  "villages",
-                  "Good",
+                  "Music",
+                  "judge",
                   "school",
-                  "even"
+                  "colder"
                 ]
               },
               {
@@ -8064,7 +8893,8 @@
                 ]
               }
             ],
-            "titleNative": "میرا اور تمہارا"
+            "titleNative": "میرا اور تمہارا",
+            "topicId": "ur-a1-possessive"
           },
           {
             "id": "ur-a1-33",
@@ -8224,9 +9054,9 @@
                 "blankedEn": "We go to school ___ day.",
                 "answer": "every",
                 "options": [
-                  "Saturday",
-                  "roots",
-                  "Eleven",
+                  "thank",
+                  "kindness",
+                  "changing",
                   "every"
                 ]
               },
@@ -8459,9 +9289,9 @@
                 "answer": "want",
                 "options": [
                   "want",
-                  "match",
-                  "wastes",
-                  "sun's"
+                  "Slowly",
+                  "think",
+                  "thankfulness"
                 ]
               },
               {
@@ -8726,10 +9556,10 @@
                 "blankedEn": "I ___ two apples.",
                 "answer": "want",
                 "options": [
-                  "connects",
+                  "politics",
                   "want",
-                  "elders",
-                  "another"
+                  "lessons",
+                  "tourists"
                 ]
               },
               {
@@ -8946,10 +9776,10 @@
                 "blankedEn": "The student ___ a book.",
                 "answer": "reads",
                 "options": [
-                  "thing",
+                  "stability",
                   "reads",
-                  "reality",
-                  "mind"
+                  "energy",
+                  "wound"
                 ]
               },
               {
@@ -9170,10 +10000,10 @@
                 "blankedEn": "We like ___",
                 "answer": "cricket",
                 "options": [
-                  "government",
+                  "bread",
                   "cricket",
-                  "court",
-                  "likes"
+                  "necessary",
+                  "Rivers"
                 ]
               },
               {
@@ -9262,7 +10092,8 @@
                 ]
               }
             ],
-            "titleNative": "پسند اور ناپسند"
+            "titleNative": "پسند اور ناپسند",
+            "topicId": "ur-a1-likes"
           },
           {
             "id": "ur-a1-38",
@@ -9390,10 +10221,10 @@
                 "blankedEn": "I am ___",
                 "answer": "hungry",
                 "options": [
-                  "wealth",
+                  "judge's",
                   "hungry",
-                  "express",
-                  "nations"
+                  "Government",
+                  "solve"
                 ]
               },
               {
@@ -9644,10 +10475,10 @@
                 "blankedEn": "___ is not at home.",
                 "answer": "Heshe",
                 "options": [
-                  "village's",
+                  "road",
                   "Heshe",
-                  "Call",
-                  "open"
+                  "started",
+                  "clean"
                 ]
               },
               {
@@ -9736,7 +10567,8 @@
                 ]
               }
             ],
-            "titleNative": "انکار کرنا"
+            "titleNative": "انکار کرنا",
+            "topicId": "ur-a1-negation"
           },
           {
             "id": "ur-a1-40",
@@ -9878,10 +10710,10 @@
                 "blankedEn": "Will you ___ here?",
                 "answer": "come",
                 "options": [
-                  "hurried",
-                  "birth",
+                  "gained",
+                  "Stories",
                   "come",
-                  "steadfastness"
+                  "everyone"
                 ]
               },
               {
@@ -10096,10 +10928,10 @@
                 "blankedEn": "How ___ is the bill?",
                 "answer": "much",
                 "options": [
-                  "rest",
-                  "movement",
+                  "toothache",
+                  "laborer",
                   "much",
-                  "without"
+                  "Within"
                 ]
               },
               {
@@ -10318,10 +11150,10 @@
                 "blankedEn": "The doctor examines the ___",
                 "answer": "patient",
                 "options": [
-                  "millions",
-                  "fails",
+                  "Culture",
+                  "headache",
                   "patient",
-                  "Government"
+                  "healthy"
                 ]
               },
               {
@@ -10548,10 +11380,10 @@
                 "blankedEn": "The ___ is very high.",
                 "answer": "mountain",
                 "options": [
-                  "learned",
+                  "brought",
                   "mountain",
-                  "Hello",
-                  "Thank"
+                  "sweeter",
+                  "apple"
                 ]
               },
               {
@@ -10807,9 +11639,9 @@
                 "answer": "clean",
                 "options": [
                   "clean",
-                  "done",
-                  "lead",
-                  "closed"
+                  "democracy",
+                  "Working",
+                  "lake's"
                 ]
               },
               {
@@ -11034,10 +11866,10 @@
                 "blankedEn": "We like listening to ___",
                 "answer": "music",
                 "options": [
-                  "tired",
-                  "praised",
+                  "passed",
+                  "needs",
                   "music",
-                  "helped"
+                  "tell"
                 ]
               },
               {
@@ -11270,9 +12102,9 @@
                 "blankedEn": "I ___ every day.",
                 "answer": "exercise",
                 "options": [
-                  "realities",
-                  "found",
-                  "Grass",
+                  "pride",
+                  "umbrella",
+                  "height",
                   "exercise"
                 ]
               },
@@ -11508,9 +12340,9 @@
                 "blankedEn": "You see, I ___",
                 "answer": "hear",
                 "options": [
-                  "seen",
-                  "don't",
-                  "Running",
+                  "Leaders",
+                  "watched",
+                  "later",
                   "hear"
                 ]
               },
@@ -11728,10 +12560,10 @@
                 "blankedEn": "His ___ are old.",
                 "answer": "shoes",
                 "options": [
-                  "wrong",
-                  "colors",
+                  "exams",
+                  "paper",
                   "shoes",
-                  "broadens"
+                  "some"
                 ]
               },
               {
@@ -11786,7 +12618,8 @@
                 ]
               }
             ],
-            "titleNative": "بڑا اور چھوٹا"
+            "titleNative": "بڑا اور چھوٹا",
+            "topicId": "ur-a1-adjectives"
           },
           {
             "id": "ur-a1-49",
@@ -11922,10 +12755,10 @@
                 "blankedEn": "How was work ___",
                 "answer": "today",
                 "options": [
-                  "hidden",
-                  "person",
+                  "siblings",
+                  "Saturday",
                   "today",
-                  "arrived"
+                  "sense"
                 ]
               },
               {
@@ -12174,9 +13007,9 @@
                 "blankedEn": "The weather is good ___ the sun is shining.",
                 "answer": "today",
                 "options": [
-                  "Energy",
-                  "complete",
-                  "Before",
+                  "Because",
+                  "customs",
+                  "formal",
                   "today"
                 ]
               },
@@ -12432,9 +13265,9 @@
                 "blankedEn": "Dinner is at eight ___",
                 "answer": "o'clock",
                 "options": [
-                  "able",
-                  "Travel",
-                  "adds",
+                  "river",
+                  "blue",
+                  "talks",
                   "o'clock"
                 ]
               },
@@ -12650,9 +13483,9 @@
                 "blankedEn": "The ___ is in the bowl.",
                 "answer": "water",
                 "options": [
-                  "depends",
-                  "Happy",
-                  "future",
+                  "studies",
+                  "nine",
+                  "gathered",
                   "water"
                 ]
               },
@@ -12888,10 +13721,10 @@
                 "blankedEn": "___ and potatoes are cheap.",
                 "answer": "Onions",
                 "options": [
-                  "sometimes",
+                  "dreamed",
                   "Onions",
-                  "study",
-                  "mobile"
+                  "losing",
+                  "prison"
                 ]
               },
               {
@@ -13130,10 +13963,10 @@
                 "blankedEn": "This food is ___ because it has spice.",
                 "answer": "delicious",
                 "options": [
-                  "leaders",
-                  "remained",
+                  "direction",
+                  "court's",
                   "delicious",
-                  "give"
+                  "face"
                 ]
               },
               {
@@ -13328,10 +14161,10 @@
                 "blankedEn": "We ate ___",
                 "answer": "together",
                 "options": [
-                  "taking",
-                  "learned",
+                  "factory",
+                  "brought",
                   "together",
-                  "lightens"
+                  "runs"
                 ]
               },
               {
@@ -13534,9 +14367,9 @@
                 "blankedEn": "The guests ate delicious ___",
                 "answer": "food",
                 "options": [
-                  "develops",
-                  "school",
-                  "simply",
+                  "deeds",
+                  "whatever",
+                  "vegetables",
                   "food"
                 ]
               },
@@ -13742,10 +14575,10 @@
                 "blankedEn": "On holidays I ___",
                 "answer": "rest",
                 "options": [
-                  "study",
+                  "losing",
                   "rest",
-                  "exists",
-                  "good"
+                  "Civilization",
+                  "traveled"
                 ]
               },
               {
@@ -13942,9 +14775,9 @@
                 "blankedEn": "This doll is ___",
                 "answer": "beautiful",
                 "options": [
-                  "deception",
-                  "words",
-                  "Reality",
+                  "plant",
+                  "Heshe",
+                  "students",
                   "beautiful"
                 ]
               },
@@ -14143,9 +14976,9 @@
                 "answer": "garden",
                 "options": [
                   "garden",
-                  "brother",
-                  "Music",
-                  "regret"
+                  "environment",
+                  "Philosophy",
+                  "bright"
                 ]
               },
               {
@@ -14338,10 +15171,10 @@
                 "blankedEn": "You need an umbrella in the ___",
                 "answer": "rain",
                 "options": [
-                  "reduce",
-                  "whenever",
+                  "holiday",
+                  "earn",
                   "rain",
-                  "tree"
+                  "Hello"
                 ]
               },
               {
@@ -14538,9 +15371,9 @@
                 "blankedEn": "There are ___ in the courtyard.",
                 "answer": "trees",
                 "options": [
-                  "office",
-                  "Simplicity",
-                  "verses",
+                  "capital",
+                  "both",
+                  "darkness",
                   "trees"
                 ]
               },
@@ -14705,9 +15538,9 @@
                 "answer": "staircase",
                 "options": [
                   "staircase",
-                  "Heshe",
-                  "ways",
-                  "cupboard"
+                  "always",
+                  "person's",
+                  "drunk"
                 ]
               },
               {
@@ -14878,10 +15711,10 @@
                 "blankedEn": "Have you ___ my book?",
                 "answer": "seen",
                 "options": [
-                  "valuable",
-                  "tired",
+                  "cannot",
+                  "passed",
                   "seen",
-                  "court"
+                  "necessary"
                 ]
               },
               {
@@ -15074,9 +15907,9 @@
                 "blankedEn": "This toy is ___",
                 "answer": "broken",
                 "options": [
-                  "talk",
-                  "world's",
-                  "Humanity",
+                  "Compassion",
+                  "Reality",
+                  "fails",
                   "broken"
                 ]
               },
@@ -15244,10 +16077,10 @@
                 "blankedEn": "I ___ the child a toy.",
                 "answer": "gave",
                 "options": [
-                  "task",
-                  "thirsty",
+                  "decide",
+                  "helping",
                   "gave",
-                  "seeks"
+                  "rice"
                 ]
               },
               {
@@ -15411,9 +16244,9 @@
                 "answer": "good",
                 "options": [
                   "good",
-                  "citizen",
-                  "Knowledge",
-                  "think"
+                  "Forests",
+                  "otherwise",
+                  "hurts"
                 ]
               },
               {
@@ -15628,9 +16461,9 @@
                 "blankedEn": "Today is hotter than ___",
                 "answer": "yesterday",
                 "options": [
-                  "arrogant",
-                  "became",
-                  "love",
+                  "sees",
+                  "Tuesday",
+                  "death",
                   "yesterday"
                 ]
               },
@@ -15792,10 +16625,10 @@
                 "blankedEn": "Here you go, ___ you.",
                 "answer": "thank",
                 "options": [
-                  "Courage",
+                  "slept",
                   "thank",
-                  "people",
-                  "laugh"
+                  "found",
+                  "Hope"
                 ]
               },
               {
@@ -15990,10 +16823,10 @@
                 "blankedEn": "___ on, let's drink tea.",
                 "answer": "Come",
                 "options": [
-                  "veil",
-                  "victory",
+                  "martyrs",
+                  "realities",
                   "Come",
-                  "earn"
+                  "acted"
                 ]
               },
               {
@@ -16198,10 +17031,10 @@
                 "blankedEn": "I go to school ___ day.",
                 "answer": "every",
                 "options": [
-                  "judge",
+                  "forests",
                   "every",
-                  "distant",
-                  "brought"
+                  "changes",
+                  "quickly"
                 ]
               },
               {
@@ -16378,10 +17211,10 @@
                 "blankedEn": "My ___ tell us stories.",
                 "answer": "grandparents",
                 "options": [
-                  "Civilization",
+                  "separate",
                   "grandparents",
-                  "Nature's",
-                  "soon"
+                  "slowly",
+                  "Although"
                 ]
               },
               {
@@ -16542,10 +17375,10 @@
                 "blankedEn": "Will you ___ me?",
                 "answer": "help",
                 "options": [
-                  "Twenty",
-                  "doesn't",
+                  "through",
+                  "bought",
                   "help",
-                  "spice"
+                  "exam"
                 ]
               },
               {
@@ -16712,9 +17545,9 @@
                 "blankedEn": "Thank you, you are very ___",
                 "answer": "kind",
                 "options": [
-                  "Shopkeepers",
-                  "always",
-                  "train",
+                  "mountain",
+                  "heals",
+                  "habits",
                   "kind"
                 ]
               },
@@ -16912,9 +17745,9 @@
                 "blankedEn": "Tonight's dinner has ___",
                 "answer": "biryani",
                 "options": [
-                  "learns",
-                  "evening",
-                  "eyes",
+                  "safely",
+                  "plan",
+                  "efforts",
                   "biryani"
                 ]
               },
@@ -17125,9 +17958,9 @@
                 "answer": "happy",
                 "options": [
                   "happy",
-                  "express",
-                  "rooms",
-                  "opens"
+                  "Government",
+                  "thousand",
+                  "baked"
                 ]
               },
               {
@@ -18566,7 +19399,8 @@
                 ]
               }
             ],
-            "titleNative": "یہ تھا"
+            "titleNative": "یہ تھا",
+            "topicId": "ur-a2-was"
           },
           {
             "id": "ur-a2-2",
@@ -18696,9 +19530,9 @@
                 "blankedEn": "My sisters went to the ___",
                 "answer": "garden",
                 "options": [
-                  "legal",
-                  "Eating",
-                  "friend's",
+                  "greatest",
+                  "thanks",
+                  "parents",
                   "garden"
                 ]
               },
@@ -18814,7 +19648,8 @@
                 ]
               }
             ],
-            "titleNative": "میں گیا، میں آیا"
+            "titleNative": "میں گیا، میں آیا",
+            "topicId": "ur-a2-simple-past"
           },
           {
             "id": "ur-a2-3",
@@ -18960,10 +19795,10 @@
                 "blankedEn": "He used to read a ___ every day.",
                 "answer": "book",
                 "options": [
-                  "stops",
+                  "said",
                   "book",
-                  "seas",
-                  "adds"
+                  "protect",
+                  "talks"
                 ]
               },
               {
@@ -19020,7 +19855,8 @@
                 ]
               }
             ],
-            "titleNative": "میں جاتا تھا"
+            "titleNative": "میں جاتا تھا",
+            "topicId": "ur-a2-used-to"
           },
           {
             "id": "ur-a2-4",
@@ -19232,7 +20068,8 @@
                 ]
               }
             ],
-            "titleNative": "میں نے کتاب پڑھی"
+            "titleNative": "میں نے کتاب پڑھی",
+            "topicId": "ur-a2-ne"
           },
           {
             "id": "ur-a2-5",
@@ -19368,10 +20205,10 @@
                 "blankedEn": "She wore a ___",
                 "answer": "shirt",
                 "options": [
-                  "poet's",
-                  "kingdom",
+                  "read",
+                  "enough",
                   "shirt",
-                  "court's"
+                  "Whenever"
                 ]
               },
               {
@@ -19458,7 +20295,8 @@
                 ]
               }
             ],
-            "titleNative": "تم نے کیا کیا؟"
+            "titleNative": "تم نے کیا کیا؟",
+            "topicId": "ur-a2-ne"
           },
           {
             "id": "ur-a2-6",
@@ -19642,7 +20480,8 @@
                 ]
               }
             ],
-            "titleNative": "میں جاؤں گا"
+            "titleNative": "میں جاؤں گا",
+            "topicId": "ur-a2-future"
           },
           {
             "id": "ur-a2-7",
@@ -19780,10 +20619,10 @@
                 "blankedEn": "Where will you ___",
                 "answer": "live",
                 "options": [
-                  "Sunday",
-                  "favorite",
+                  "Literature",
+                  "benefits",
                   "live",
-                  "yellow"
+                  "coat"
                 ]
               },
               {
@@ -19840,7 +20679,8 @@
                 ]
               }
             ],
-            "titleNative": "کل کے منصوبے"
+            "titleNative": "کل کے منصوبے",
+            "topicId": "ur-a2-future"
           },
           {
             "id": "ur-a2-8",
@@ -19960,9 +20800,9 @@
                 "blankedEn": "Stay ___",
                 "answer": "quiet",
                 "options": [
-                  "Painting",
-                  "clean",
-                  "overcomes",
+                  "unity",
+                  "treatment",
+                  "Some",
                   "quiet"
                 ]
               },
@@ -20042,7 +20882,8 @@
                 ]
               }
             ],
-            "titleNative": "یہ کرو"
+            "titleNative": "یہ کرو",
+            "topicId": "ur-a2-commands"
           },
           {
             "id": "ur-a2-9",
@@ -20264,7 +21105,8 @@
                 ]
               }
             ],
-            "titleNative": "میں کر سکتا ہوں"
+            "titleNative": "میں کر سکتا ہوں",
+            "topicId": "ur-a2-can"
           },
           {
             "id": "ur-a2-10",
@@ -20406,9 +21248,9 @@
                 "blankedEn": "What do you ___ to do?",
                 "answer": "want",
                 "options": [
-                  "Learning",
-                  "Cleanliness",
-                  "permission",
+                  "small",
+                  "worn",
+                  "answer",
                   "want"
                 ]
               },
@@ -20466,7 +21308,8 @@
                 ]
               }
             ],
-            "titleNative": "میں چاہتا ہوں"
+            "titleNative": "میں چاہتا ہوں",
+            "topicId": "ur-a2-want"
           },
           {
             "id": "ur-a2-11",
@@ -20626,9 +21469,9 @@
                 "blankedEn": "I read because I like ___",
                 "answer": "books",
                 "options": [
-                  "Water",
-                  "other's",
-                  "Congratulations",
+                  "identity",
+                  "going",
+                  "lights",
                   "books"
                 ]
               },
@@ -20654,7 +21497,8 @@
                 ]
               }
             ],
-            "titleNative": "کیونکہ"
+            "titleNative": "کیونکہ",
+            "topicId": "ur-a2-if-because"
           },
           {
             "id": "ur-a2-12",
@@ -20824,10 +21668,10 @@
                 "blankedEn": "If you like it, it's ___",
                 "answer": "yours",
                 "options": [
-                  "listens",
+                  "woman",
                   "yours",
-                  "waited",
-                  "told"
+                  "straight",
+                  "glasses"
                 ]
               },
               {
@@ -20852,7 +21696,8 @@
                 ]
               }
             ],
-            "titleNative": "اگر، تو"
+            "titleNative": "اگر، تو",
+            "topicId": "ur-a2-if-because"
           },
           {
             "id": "ur-a2-13",
@@ -21004,10 +21849,10 @@
                 "blankedEn": "Today is colder than ___",
                 "answer": "yesterday",
                 "options": [
-                  "asked",
-                  "says",
+                  "phone",
+                  "grandfather",
                   "yesterday",
-                  "hotter"
+                  "believe"
                 ]
               },
               {
@@ -21066,7 +21911,8 @@
                 ]
               }
             ],
-            "titleNative": "بڑا، چھوٹا"
+            "titleNative": "بڑا، چھوٹا",
+            "topicId": "ur-a2-comparison"
           },
           {
             "id": "ur-a2-14",
@@ -21219,9 +22065,9 @@
                 "answer": "mother",
                 "options": [
                   "mother",
-                  "fifteen",
-                  "goal",
-                  "citizen's"
+                  "only",
+                  "lives",
+                  "happens"
                 ]
               },
               {
@@ -21246,7 +22092,8 @@
                 ]
               }
             ],
-            "titleNative": "سب سے اچھا"
+            "titleNative": "سب سے اچھا",
+            "topicId": "ur-a2-comparison"
           },
           {
             "id": "ur-a2-15",
@@ -21390,9 +22237,9 @@
                 "blankedEn": "He never ___",
                 "answer": "sleeps",
                 "options": [
-                  "shopkeeper",
-                  "Whenever",
-                  "deep",
+                  "look",
+                  "dinner",
+                  "clothes",
                   "sleeps"
                 ]
               },
@@ -21588,9 +22435,9 @@
                 "blankedEn": "___ me.",
                 "answer": "Call",
                 "options": [
-                  "lake's",
-                  "Growing",
-                  "increases",
+                  "steadfastness",
+                  "becoming",
+                  "wrong",
                   "Call"
                 ]
               },
@@ -21790,10 +22637,10 @@
                 "blankedEn": "We will travel ___",
                 "answer": "tomorrow",
                 "options": [
-                  "thought",
-                  "succeeded",
+                  "Neighbors",
+                  "Teachers",
                   "tomorrow",
-                  "another"
+                  "tourists"
                 ]
               },
               {
@@ -21986,10 +22833,10 @@
                 "blankedEn": "This room is ___",
                 "answer": "clean",
                 "options": [
-                  "Rights",
+                  "caravans",
                   "clean",
-                  "wrong",
-                  "Nice"
+                  "exams",
+                  "Energy"
                 ]
               },
               {
@@ -22172,9 +23019,9 @@
                 "blankedEn": "The market is ___ from here.",
                 "answer": "near",
                 "options": [
-                  "touches",
-                  "thanks",
-                  "voice",
+                  "ends",
+                  "Aspiration",
+                  "live",
                   "near"
                 ]
               },
@@ -22364,10 +23211,10 @@
                 "blankedEn": "Now I am ___",
                 "answer": "fine",
                 "options": [
-                  "prays",
-                  "keys",
+                  "heart",
+                  "bird",
                   "fine",
-                  "industries"
+                  "fisherman"
                 ]
               },
               {
@@ -22568,10 +23415,10 @@
                 "blankedEn": "How ___ did you buy it for?",
                 "answer": "much",
                 "options": [
-                  "Understanding",
-                  "nations",
+                  "secrets",
+                  "solve",
                   "much",
-                  "taught"
+                  "window"
                 ]
               },
               {
@@ -22630,7 +23477,8 @@
                 ]
               }
             ],
-            "titleNative": "میں نے خریدا"
+            "titleNative": "میں نے خریدا",
+            "topicId": "ur-a2-ne"
           },
           {
             "id": "ur-a2-22",
@@ -22766,10 +23614,10 @@
                 "blankedEn": "He ___ money from the bank.",
                 "answer": "took",
                 "options": [
-                  "reality",
-                  "Progress",
+                  "energy",
+                  "keep",
                   "took",
-                  "silence"
+                  "Fourteen"
                 ]
               },
               {
@@ -22964,10 +23812,10 @@
                 "blankedEn": "He is in the ___",
                 "answer": "office",
                 "options": [
-                  "desire",
+                  "countryside",
                   "office",
-                  "curry",
-                  "relationship"
+                  "Historical",
+                  "sleeping"
                 ]
               },
               {
@@ -23170,10 +24018,10 @@
                 "blankedEn": "I gave the answer to the ___",
                 "answer": "question",
                 "options": [
-                  "roof",
+                  "upbringing",
                   "question",
-                  "Nothing",
-                  "leaders"
+                  "wishes",
+                  "direction"
                 ]
               },
               {
@@ -23369,9 +24217,9 @@
                 "answer": "friends",
                 "options": [
                   "friends",
-                  "succeed",
-                  "made",
-                  "pride"
+                  "songs",
+                  "village",
+                  "preserved"
                 ]
               },
               {
@@ -23570,9 +24418,9 @@
                 "blankedEn": "I need five ___",
                 "answer": "minutes",
                 "options": [
-                  "building",
-                  "drop",
-                  "Action",
+                  "tailor",
+                  "nature",
+                  "Please",
                   "minutes"
                 ]
               },
@@ -23751,9 +24599,9 @@
                 "answer": "city",
                 "options": [
                   "city",
-                  "world's",
-                  "empty",
-                  "improves"
+                  "Reality",
+                  "sweet",
+                  "Action"
                 ]
               },
               {
@@ -23926,9 +24774,9 @@
                 "blankedEn": "We all meet at the ___",
                 "answer": "festival",
                 "options": [
-                  "said",
-                  "whoever",
-                  "matter",
+                  "peas",
+                  "arrogant",
+                  "order",
                   "festival"
                 ]
               },
@@ -24099,9 +24947,9 @@
                 "answer": "today",
                 "options": [
                   "today",
-                  "cares",
-                  "winter",
-                  "illnesses"
+                  "emptyhanded",
+                  "loses",
+                  "back"
                 ]
               },
               {
@@ -24264,10 +25112,10 @@
                 "blankedEn": "We exercise ___ day.",
                 "answer": "every",
                 "options": [
-                  "Until",
+                  "speaks",
                   "every",
-                  "sleep",
-                  "succeeded"
+                  "finish",
+                  "Teachers"
                 ]
               },
               {
@@ -24437,9 +25285,9 @@
                 "answer": "every",
                 "options": [
                   "every",
-                  "ones",
-                  "hearing",
-                  "obvious"
+                  "wind",
+                  "others",
+                  "sorry"
                 ]
               },
               {
@@ -24602,10 +25450,10 @@
                 "blankedEn": "There are many news in the ___",
                 "answer": "newspaper",
                 "options": [
-                  "Nice",
-                  "road",
+                  "Energy",
+                  "wedding",
                   "newspaper",
-                  "Whenever"
+                  "dinner"
                 ]
               },
               {
@@ -24772,10 +25620,10 @@
                 "blankedEn": "This book is a good ___",
                 "answer": "story",
                 "options": [
-                  "Because",
+                  "Human",
                   "story",
-                  "perspective",
-                  "formal"
+                  "citizen",
+                  "even"
                 ]
               },
               {
@@ -24938,9 +25786,9 @@
                 "blankedEn": "This ___ is old.",
                 "answer": "instrument",
                 "options": [
-                  "desire",
-                  "earn",
-                  "moved",
+                  "countryside",
+                  "acted",
+                  "system",
                   "instrument"
                 ]
               },
@@ -25110,10 +25958,10 @@
                 "blankedEn": "This book is ___ history.",
                 "answer": "about",
                 "options": [
-                  "built",
-                  "brush",
+                  "lying",
+                  "Courage",
                   "about",
-                  "knew"
+                  "sixty"
                 ]
               },
               {
@@ -25282,10 +26130,10 @@
                 "blankedEn": "Every ___ has its own language.",
                 "answer": "country",
                 "options": [
-                  "paints",
+                  "Years",
                   "country",
-                  "festivals",
-                  "shining"
+                  "remain",
+                  "life"
                 ]
               },
               {
@@ -25450,10 +26298,10 @@
                 "blankedEn": "God ___ everyone.",
                 "answer": "sees",
                 "options": [
-                  "Nations",
-                  "Education",
+                  "crying",
+                  "required",
                   "sees",
-                  "injustice"
+                  "country"
                 ]
               },
               {
@@ -25618,10 +26466,10 @@
                 "blankedEn": "The court gave a ___",
                 "answer": "decision",
                 "options": [
-                  "thing",
-                  "crying",
+                  "stability",
+                  "every",
                   "decision",
-                  "earlier"
+                  "student"
                 ]
               },
               {
@@ -25778,9 +26626,9 @@
                 "blankedEn": "She was ___",
                 "answer": "worried",
                 "options": [
-                  "other's",
-                  "effect",
-                  "earth",
+                  "going",
+                  "anger",
+                  "agriculture",
                   "worried"
                 ]
               },
@@ -25983,9 +26831,9 @@
                 "answer": "market",
                 "options": [
                   "market",
-                  "lion",
-                  "solve",
-                  "capital"
+                  "civilization",
+                  "lentils",
+                  "Agriculture"
                 ]
               },
               {
@@ -26150,10 +26998,10 @@
                 "blankedEn": "The ___ here are good.",
                 "answer": "people",
                 "options": [
-                  "teeth",
+                  "worry",
                   "people",
-                  "Tourists",
-                  "whoever"
+                  "rupees",
+                  "arrogant"
                 ]
               },
               {
@@ -26326,10 +27174,10 @@
                 "blankedEn": "I want to succeed in this ___",
                 "answer": "exam",
                 "options": [
-                  "feels",
-                  "coming",
+                  "Whoever",
+                  "city's",
                   "exam",
-                  "customs"
+                  "Happy"
                 ]
               },
               {
@@ -26500,9 +27348,9 @@
                 "blankedEn": "___ problem has a solution.",
                 "answer": "Every",
                 "options": [
-                  "Next",
-                  "Pollution",
-                  "holidays",
+                  "history",
+                  "friendship",
+                  "Progressing",
                   "Every"
                 ]
               },
@@ -26672,10 +27520,10 @@
                 "blankedEn": "He is happy with his ___",
                 "answer": "life",
                 "options": [
-                  "answer",
-                  "Fifty",
+                  "class",
+                  "Elders",
                   "life",
-                  "moment"
+                  "broken"
                 ]
               },
               {
@@ -26848,10 +27696,10 @@
                 "blankedEn": "What is your ___",
                 "answer": "opinion",
                 "options": [
-                  "formal",
+                  "even",
                   "opinion",
-                  "army",
-                  "rides"
+                  "cloth",
+                  "attain"
                 ]
               },
               {
@@ -27012,9 +27860,9 @@
                 "blankedEn": "This is a good ___",
                 "answer": "idea",
                 "options": [
-                  "valley",
-                  "tries",
-                  "minutes",
+                  "successful",
+                  "helps",
+                  "Love",
                   "idea"
                 ]
               },
@@ -27246,9 +28094,9 @@
                 "blankedEn": "We met friends and we ___",
                 "answer": "talked",
                 "options": [
-                  "stuff",
-                  "higher",
-                  "alone",
+                  "friend",
+                  "worries",
+                  "raises",
                   "talked"
                 ]
               },
@@ -27442,10 +28290,10 @@
                 "blankedEn": "I want you to ___ tomorrow.",
                 "answer": "come",
                 "options": [
-                  "nights",
+                  "takes",
                   "come",
-                  "chose",
-                  "cheap"
+                  "aspiration",
+                  "important"
                 ]
               },
               {
@@ -27652,10 +28500,10 @@
                 "blankedEn": "We will go to the market tomorrow and buy new ___",
                 "answer": "books",
                 "options": [
-                  "village",
+                  "galaxies",
                   "books",
-                  "curriculum",
-                  "house's"
+                  "time",
+                  "childhood"
                 ]
               },
               {
@@ -27861,9 +28709,9 @@
                 "answer": "life",
                 "options": [
                   "life",
-                  "know",
-                  "whoever",
-                  "easier"
+                  "basic",
+                  "arrogant",
+                  "proved"
                 ]
               },
               {
@@ -28061,9 +28909,9 @@
                 "answer": "care",
                 "options": [
                   "care",
-                  "adversity",
-                  "found",
-                  "rank"
+                  "courage",
+                  "umbrella",
+                  "raining"
                 ]
               },
               {
@@ -28124,7 +28972,8 @@
                 ]
               }
             ],
-            "titleNative": "اپنا"
+            "titleNative": "اپنا",
+            "topicId": "ur-a2-apna"
           },
           {
             "id": "ur-a2-52",
@@ -28266,9 +29115,9 @@
                 "blankedEn": "Yes, of ___",
                 "answer": "course",
                 "options": [
-                  "boat",
-                  "clock",
-                  "learns",
+                  "Perhaps",
+                  "sings",
+                  "safely",
                   "course"
                 ]
               },
@@ -28322,7 +29171,8 @@
                 ]
               }
             ],
-            "titleNative": "کیا میں؟"
+            "titleNative": "کیا میں؟",
+            "topicId": "ur-a2-can"
           },
           {
             "id": "ur-a2-53",
@@ -28457,9 +29307,9 @@
                 "answer": "idea",
                 "options": [
                   "idea",
-                  "Fourteen",
-                  "white",
-                  "teach"
+                  "best",
+                  "accept",
+                  "soon"
                 ]
               },
               {
@@ -28484,7 +29334,8 @@
                 ]
               }
             ],
-            "titleNative": "چلو چلیں"
+            "titleNative": "چلو چلیں",
+            "topicId": "ur-a2-commands"
           },
           {
             "id": "ur-a2-54",
@@ -28648,9 +29499,9 @@
                 "blankedEn": "We didn't go because it was ___",
                 "answer": "raining",
                 "options": [
-                  "presented",
-                  "slept",
-                  "alive",
+                  "wouldn't",
+                  "relatives",
+                  "Pakistan",
                   "raining"
                 ]
               },
@@ -28676,7 +29527,8 @@
                 ]
               }
             ],
-            "titleNative": "کیونکہ میں"
+            "titleNative": "کیونکہ میں",
+            "topicId": "ur-a2-if-because"
           },
           {
             "id": "ur-a2-55",
@@ -28822,10 +29674,10 @@
                 "blankedEn": "My ___ is old but strong.",
                 "answer": "grandfather",
                 "options": [
-                  "accepted",
+                  "flag",
                   "grandfather",
-                  "Business",
-                  "Teachers"
+                  "higher",
+                  "subjects"
                 ]
               },
               {
@@ -29064,10 +29916,10 @@
                 "blankedEn": "In the evening I come home and meet my ___",
                 "answer": "family",
                 "options": [
-                  "real",
+                  "fields",
                   "family",
-                  "headache",
-                  "civilization"
+                  "dark",
+                  "gets"
                 ]
               },
               {
@@ -29275,9 +30127,9 @@
                 "answer": "sunny",
                 "options": [
                   "sunny",
-                  "talk",
-                  "medicine",
-                  "bicycle"
+                  "Compassion",
+                  "Nations",
+                  "exists"
                 ]
               },
               {
@@ -29302,7 +30154,8 @@
                 ]
               }
             ],
-            "titleNative": "کل کا موسم"
+            "titleNative": "کل کا موسم",
+            "topicId": "ur-a2-future"
           },
           {
             "id": "ur-a2-58",
@@ -29446,10 +30299,10 @@
                 "blankedEn": "We ___ tickets.",
                 "answer": "bought",
                 "options": [
-                  "known",
-                  "Some",
+                  "swims",
+                  "eight",
                   "bought",
-                  "separate"
+                  "Respecting"
                 ]
               },
               {
@@ -29474,7 +30327,8 @@
                 ]
               }
             ],
-            "titleNative": "سفر کا منصوبہ"
+            "titleNative": "سفر کا منصوبہ",
+            "topicId": "ur-a2-future"
           },
           {
             "id": "ur-a2-59",
@@ -29624,10 +30478,10 @@
                 "blankedEn": "The food was very ___",
                 "answer": "delicious",
                 "options": [
-                  "days",
+                  "taller",
                   "delicious",
-                  "neighbor",
-                  "truth"
+                  "Alas",
+                  "dreams"
                 ]
               },
               {
@@ -29652,7 +30506,8 @@
                 ]
               }
             ],
-            "titleNative": "ہم نے ہوٹل میں کھایا"
+            "titleNative": "ہم نے ہوٹل میں کھایا",
+            "topicId": "ur-a2-ne"
           },
           {
             "id": "ur-a2-60",
@@ -29805,9 +30660,9 @@
                 "answer": "together",
                 "options": [
                   "together",
-                  "Unity",
-                  "nature",
-                  "left"
+                  "boat",
+                  "price",
+                  "summer"
                 ]
               },
               {
@@ -29832,7 +30687,8 @@
                 ]
               }
             ],
-            "titleNative": "میری ماں نے پکایا"
+            "titleNative": "میری ماں نے پکایا",
+            "topicId": "ur-a2-ne"
           },
           {
             "id": "ur-a2-61",
@@ -29992,10 +30848,10 @@
                 "blankedEn": "We talked to the ___ and got a lower price.",
                 "answer": "shopkeeper",
                 "options": [
-                  "friend",
-                  "light",
+                  "wanted",
+                  "closes",
                   "shopkeeper",
-                  "Anger"
+                  "studying"
                 ]
               },
               {
@@ -30174,9 +31030,9 @@
                 "blankedEn": "This trip was very ___",
                 "answer": "good",
                 "options": [
-                  "centuries",
-                  "unity",
-                  "thirteen",
+                  "standing",
+                  "finished",
+                  "want",
                   "good"
                 ]
               },
@@ -30356,9 +31212,9 @@
                 "blankedEn": "The garden is visible from the ___",
                 "answer": "window",
                 "options": [
-                  "moment",
-                  "remembered",
-                  "doesn't",
+                  "broken",
+                  "Give",
+                  "bought",
                   "window"
                 ]
               },
@@ -30534,10 +31390,10 @@
                 "blankedEn": "I ___ him.",
                 "answer": "trust",
                 "options": [
-                  "front",
-                  "kingdom",
+                  "express",
+                  "enough",
                   "trust",
-                  "lion"
+                  "civilization"
                 ]
               },
               {
@@ -30704,9 +31560,9 @@
                 "blankedEn": "See you ___",
                 "answer": "soon",
                 "options": [
-                  "cupboard",
-                  "Compassion",
-                  "themself",
+                  "drunk",
+                  "happened",
+                  "present",
                   "soon"
                 ]
               },
@@ -30888,9 +31744,9 @@
                 "blankedEn": "I also like learning ___",
                 "answer": "music",
                 "options": [
-                  "himself",
-                  "Friendship",
-                  "pictures",
+                  "Look",
+                  "foundation",
+                  "regret",
                   "music"
                 ]
               },
@@ -31060,10 +31916,10 @@
                 "blankedEn": "My colleagues are ___",
                 "answer": "good",
                 "options": [
-                  "breaking",
-                  "building",
+                  "elephant",
+                  "tailor",
                   "good",
-                  "invited"
+                  "prayer"
                 ]
               },
               {
@@ -31241,9 +32097,9 @@
                 "answer": "exam",
                 "options": [
                   "exam",
-                  "yesterday",
-                  "head",
-                  "keeps"
+                  "mango",
+                  "mountains",
+                  "habit"
                 ]
               },
               {
@@ -31416,10 +32272,10 @@
                 "blankedEn": "Every problem has a ___",
                 "answer": "solution",
                 "options": [
-                  "wound",
-                  "forecast",
+                  "minutes",
+                  "week",
                   "solution",
-                  "regret"
+                  "bright"
                 ]
               },
               {
@@ -31592,10 +32448,10 @@
                 "blankedEn": "Everyone needs ___",
                 "answer": "advice",
                 "options": [
-                  "drawing",
+                  "after",
                   "advice",
-                  "Tonight's",
-                  "turns"
+                  "interesting",
+                  "ease"
                 ]
               },
               {
@@ -31764,10 +32620,10 @@
                 "blankedEn": "Next time I will ___ on time.",
                 "answer": "come",
                 "options": [
-                  "studies",
+                  "Never",
                   "come",
-                  "poet's",
-                  "keeps"
+                  "read",
+                  "habit"
                 ]
               },
               {
@@ -31934,9 +32790,9 @@
                 "blankedEn": "May God ___ you more success.",
                 "answer": "give",
                 "options": [
-                  "cultures",
-                  "Grass",
-                  "tree",
+                  "ending",
+                  "height",
+                  "Hello",
                   "give"
                 ]
               },
@@ -32112,10 +32968,10 @@
                 "blankedEn": "You are not ___",
                 "answer": "alone",
                 "options": [
-                  "price",
-                  "Nice",
+                  "become",
+                  "Energy",
                   "alone",
-                  "increasing"
+                  "taught"
                 ]
               },
               {
@@ -32306,10 +33162,10 @@
                 "blankedEn": "This ___ was very memorable.",
                 "answer": "trip",
                 "options": [
-                  "within",
+                  "soul",
                   "trip",
-                  "money",
-                  "because"
+                  "intellect",
+                  "millions"
                 ]
               },
               {
@@ -32495,9 +33351,9 @@
                 "answer": "Take",
                 "options": [
                   "Take",
-                  "unity",
-                  "about",
-                  "women"
+                  "finished",
+                  "taking",
+                  "conscience"
                 ]
               },
               {
@@ -33872,9 +34728,9 @@
                 "blankedEn": "The child who is crying needs ___",
                 "answer": "help",
                 "options": [
-                  "teach",
-                  "courts",
-                  "Workers",
+                  "soon",
+                  "century",
+                  "bloom",
                   "help"
                 ]
               },
@@ -33900,7 +34756,8 @@
                 ]
               }
             ],
-            "titleNative": "جو، وہ"
+            "titleNative": "جو، وہ",
+            "topicId": "ur-b1-relative"
           },
           {
             "id": "ur-b1-2",
@@ -34056,10 +34913,10 @@
                 "blankedEn": "___ works hard succeeds.",
                 "answer": "Whoever",
                 "options": [
-                  "Festivals",
-                  "worries",
+                  "winter",
+                  "make",
                   "Whoever",
-                  "made"
+                  "village"
                 ]
               },
               {
@@ -34084,7 +34941,8 @@
                 ]
               }
             ],
-            "titleNative": "جو میں چاہتا ہوں"
+            "titleNative": "جو میں چاہتا ہوں",
+            "topicId": "ur-b1-relative"
           },
           {
             "id": "ur-b1-3",
@@ -34207,7 +35065,8 @@
                 ]
               }
             ],
-            "titleNative": "جو جگہ"
+            "titleNative": "جو جگہ",
+            "topicId": "ur-b1-relative"
           },
           {
             "id": "ur-b1-4",
@@ -34340,7 +35199,8 @@
                 ]
               }
             ],
-            "titleNative": "وہ دوست جس نے میری مدد کی"
+            "titleNative": "وہ دوست جس نے میری مدد کی",
+            "topicId": "ur-b1-relative"
           },
           {
             "id": "ur-b1-5",
@@ -34459,7 +35319,8 @@
                 ]
               }
             ],
-            "titleNative": "جو میں جانتا ہوں"
+            "titleNative": "جو میں جانتا ہوں",
+            "topicId": "ur-b1-relative"
           },
           {
             "id": "ur-b1-6",
@@ -34586,7 +35447,8 @@
                 ]
               }
             ],
-            "titleNative": "وہ آدمی جس سے میں ملا"
+            "titleNative": "وہ آدمی جس سے میں ملا",
+            "topicId": "ur-b1-relative"
           },
           {
             "id": "ur-b1-7",
@@ -34707,7 +35569,8 @@
                 ]
               }
             ],
-            "titleNative": "جو کوئی، جو کچھ"
+            "titleNative": "جو کوئی، جو کچھ",
+            "topicId": "ur-b1-relative"
           },
           {
             "id": "ur-b1-8",
@@ -34846,7 +35709,8 @@
                 ]
               }
             ],
-            "titleNative": "دہرائی: جو۔۔۔وہ"
+            "titleNative": "دہرائی: جو۔۔۔وہ",
+            "topicId": "ur-b1-relative"
           },
           {
             "id": "ur-b1-9",
@@ -34990,10 +35854,10 @@
                 "blankedEn": "This bread is baked ___ day.",
                 "answer": "every",
                 "options": [
-                  "blue",
+                  "Stay",
                   "every",
-                  "order",
-                  "eighteen"
+                  "hero",
+                  "industries"
                 ]
               },
               {
@@ -35018,7 +35882,8 @@
                 ]
               }
             ],
-            "titleNative": "یہ پڑھی جاتی ہے"
+            "titleNative": "یہ پڑھی جاتی ہے",
+            "topicId": "ur-b1-passive"
           },
           {
             "id": "ur-b1-10",
@@ -35131,7 +35996,8 @@
                 ]
               }
             ],
-            "titleNative": "یہ بنایا گیا"
+            "titleNative": "یہ بنایا گیا",
+            "topicId": "ur-b1-passive"
           },
           {
             "id": "ur-b1-11",
@@ -35240,7 +36106,8 @@
                 ]
               }
             ],
-            "titleNative": "یہ کیا جائے گا"
+            "titleNative": "یہ کیا جائے گا",
+            "topicId": "ur-b1-passive"
           },
           {
             "id": "ur-b1-12",
@@ -35353,7 +36220,8 @@
                 ]
               }
             ],
-            "titleNative": "یہ کیسے بنتا ہے؟"
+            "titleNative": "یہ کیسے بنتا ہے؟",
+            "topicId": "ur-b1-passive"
           },
           {
             "id": "ur-b1-13",
@@ -35466,7 +36334,8 @@
                 ]
               }
             ],
-            "titleNative": "کھیتوں میں"
+            "titleNative": "کھیتوں میں",
+            "topicId": "ur-b1-passive"
           },
           {
             "id": "ur-b1-14",
@@ -35593,7 +36462,8 @@
                 ]
               }
             ],
-            "titleNative": "کہا جاتا ہے"
+            "titleNative": "کہا جاتا ہے",
+            "topicId": "ur-b1-passive"
           },
           {
             "id": "ur-b1-15",
@@ -35702,7 +36572,8 @@
                 ]
               }
             ],
-            "titleNative": "یہ بیچا گیا"
+            "titleNative": "یہ بیچا گیا",
+            "topicId": "ur-b1-passive"
           },
           {
             "id": "ur-b1-16",
@@ -35817,7 +36688,8 @@
                 ]
               }
             ],
-            "titleNative": "دہرائی: مجہول"
+            "titleNative": "دہرائی: مجہول",
+            "topicId": "ur-b1-passive"
           },
           {
             "id": "ur-b1-17",
@@ -35984,9 +36856,9 @@
                 "answer": "sick",
                 "options": [
                   "sick",
-                  "alright",
-                  "rest",
-                  "dinner"
+                  "Come",
+                  "toothache",
+                  "eating"
                 ]
               },
               {
@@ -36011,7 +36883,8 @@
                 ]
               }
             ],
-            "titleNative": "اس نے کہا کہ"
+            "titleNative": "اس نے کہا کہ",
+            "topicId": "ur-b1-reported"
           },
           {
             "id": "ur-b1-18",
@@ -36130,7 +37003,8 @@
                 ]
               }
             ],
-            "titleNative": "مجھے لگتا ہے کہ"
+            "titleNative": "مجھے لگتا ہے کہ",
+            "topicId": "ur-b1-reported"
           },
           {
             "id": "ur-b1-19",
@@ -36251,7 +37125,8 @@
                 ]
               }
             ],
-            "titleNative": "کسی نے مجھے بتایا"
+            "titleNative": "کسی نے مجھے بتایا",
+            "topicId": "ur-b1-reported"
           },
           {
             "id": "ur-b1-20",
@@ -36362,7 +37237,8 @@
                 ]
               }
             ],
-            "titleNative": "پتا نہیں"
+            "titleNative": "پتا نہیں",
+            "topicId": "ur-b1-reported"
           },
           {
             "id": "ur-b1-21",
@@ -36485,7 +37361,8 @@
                 ]
               }
             ],
-            "titleNative": "میرا ایمان ہے"
+            "titleNative": "میرا ایمان ہے",
+            "topicId": "ur-b1-reported"
           },
           {
             "id": "ur-b1-22",
@@ -36600,7 +37477,8 @@
                 ]
               }
             ],
-            "titleNative": "ایسا لگتا ہے کہ"
+            "titleNative": "ایسا لگتا ہے کہ",
+            "topicId": "ur-b1-reported"
           },
           {
             "id": "ur-b1-23",
@@ -36717,7 +37595,8 @@
                 ]
               }
             ],
-            "titleNative": "امید ہے کہ"
+            "titleNative": "امید ہے کہ",
+            "topicId": "ur-b1-reported"
           },
           {
             "id": "ur-b1-24",
@@ -36842,7 +37721,8 @@
                 ]
               }
             ],
-            "titleNative": "دہرائی: نقلِ کلام"
+            "titleNative": "دہرائی: نقلِ کلام",
+            "topicId": "ur-b1-reported"
           },
           {
             "id": "ur-b1-25",
@@ -36953,7 +37833,8 @@
                 ]
               }
             ],
-            "titleNative": "کے بغیر"
+            "titleNative": "کے بغیر",
+            "topicId": "ur-b1-long-postpositions"
           },
           {
             "id": "ur-b1-26",
@@ -37070,7 +37951,8 @@
                 ]
               }
             ],
-            "titleNative": "کے بعد"
+            "titleNative": "کے بعد",
+            "topicId": "ur-b1-long-postpositions"
           },
           {
             "id": "ur-b1-27",
@@ -37181,7 +38063,8 @@
                 ]
               }
             ],
-            "titleNative": "پہلے"
+            "titleNative": "پہلے",
+            "topicId": "ur-b1-long-postpositions"
           },
           {
             "id": "ur-b1-28",
@@ -37298,7 +38181,8 @@
                 ]
               }
             ],
-            "titleNative": "تک"
+            "titleNative": "تک",
+            "topicId": "ur-b1-long-postpositions"
           },
           {
             "id": "ur-b1-29",
@@ -37411,7 +38295,8 @@
                 ]
               }
             ],
-            "titleNative": "کے ساتھ"
+            "titleNative": "کے ساتھ",
+            "topicId": "ur-b1-long-postpositions"
           },
           {
             "id": "ur-b1-30",
@@ -37520,7 +38405,8 @@
                 ]
               }
             ],
-            "titleNative": "کے لیے"
+            "titleNative": "کے لیے",
+            "topicId": "ur-b1-long-postpositions"
           },
           {
             "id": "ur-b1-31",
@@ -37629,7 +38515,8 @@
                 ]
               }
             ],
-            "titleNative": "کرنے کے لیے"
+            "titleNative": "کرنے کے لیے",
+            "topicId": "ur-b1-long-postpositions"
           },
           {
             "id": "ur-b1-32",
@@ -37768,7 +38655,8 @@
                 ]
               }
             ],
-            "titleNative": "دہرائی: حروفِ اضافت"
+            "titleNative": "دہرائی: حروفِ اضافت",
+            "topicId": "ur-b1-long-postpositions"
           },
           {
             "id": "ur-b1-33",
@@ -41370,10 +42258,10 @@
                 "blankedEn": "Yes, I am very ___",
                 "answer": "happy",
                 "options": [
-                  "elders'",
-                  "week",
+                  "stars",
+                  "faces",
                   "happy",
-                  "seas"
+                  "protect"
                 ]
               },
               {
@@ -41548,10 +42436,10 @@
                 "blankedEn": "I am sure you will ___",
                 "answer": "succeed",
                 "options": [
-                  "king",
+                  "forefathers",
                   "succeed",
-                  "wore",
-                  "after"
+                  "memorable",
+                  "happiness"
                 ]
               },
               {
@@ -41718,9 +42606,9 @@
                 "blankedEn": "This is very good ___",
                 "answer": "news",
                 "options": [
-                  "draw",
-                  "science",
-                  "outside",
+                  "upstairs",
+                  "whether",
+                  "result",
                   "news"
                 ]
               },
@@ -41902,9 +42790,9 @@
                 "blankedEn": "This is a good idea, ___ do this.",
                 "answer": "let's",
                 "options": [
-                  "someone",
-                  "Milk",
-                  "movie",
+                  "Trusting",
+                  "ongoing",
+                  "moment",
                   "let's"
                 ]
               },
@@ -43177,9 +44065,9 @@
                 "answer": "future",
                 "options": [
                   "future",
-                  "fresh",
-                  "brokenbad",
-                  "Science"
+                  "leads",
+                  "world's",
+                  "existence"
                 ]
               },
               {
@@ -43549,9 +44437,9 @@
                 "answer": "happy",
                 "options": [
                   "happy",
-                  "decreases",
-                  "rice",
-                  "present"
+                  "fell",
+                  "leaders",
+                  "Four"
                 ]
               },
               {
@@ -43576,7 +44464,8 @@
                 ]
               }
             ],
-            "titleNative": "جب۔۔۔تو"
+            "titleNative": "جب۔۔۔تو",
+            "topicId": "ur-b1p-when"
           },
           {
             "id": "ur-b1plus-2",
@@ -43715,7 +44604,8 @@
                 ]
               }
             ],
-            "titleNative": "جب ایسا ہوا"
+            "titleNative": "جب ایسا ہوا",
+            "topicId": "ur-b1p-when"
           },
           {
             "id": "ur-b1plus-3",
@@ -43844,7 +44734,8 @@
                 ]
               }
             ],
-            "titleNative": "جب بھی"
+            "titleNative": "جب بھی",
+            "topicId": "ur-b1p-when"
           },
           {
             "id": "ur-b1plus-4",
@@ -43987,7 +44878,8 @@
                 ]
               }
             ],
-            "titleNative": "جب سے"
+            "titleNative": "جب سے",
+            "topicId": "ur-b1p-when"
           },
           {
             "id": "ur-b1plus-5",
@@ -44116,7 +45008,8 @@
                 ]
               }
             ],
-            "titleNative": "جب تک"
+            "titleNative": "جب تک",
+            "topicId": "ur-b1p-when"
           },
           {
             "id": "ur-b1plus-6",
@@ -44197,7 +45090,8 @@
                 ]
               }
             ],
-            "titleNative": "جیسے ہی"
+            "titleNative": "جیسے ہی",
+            "topicId": "ur-b1p-when"
           },
           {
             "id": "ur-b1plus-7",
@@ -44294,7 +45188,8 @@
                 ]
               }
             ],
-            "titleNative": "اگر، جب"
+            "titleNative": "اگر، جب",
+            "topicId": "ur-b1p-when"
           },
           {
             "id": "ur-b1plus-8",
@@ -44447,7 +45342,8 @@
                 ]
               }
             ],
-            "titleNative": "دہرائی: جب کے جملے"
+            "titleNative": "دہرائی: جب کے جملے",
+            "topicId": "ur-b1p-when"
           },
           {
             "id": "ur-b1plus-9",
@@ -44554,7 +45450,8 @@
                 ]
               }
             ],
-            "titleNative": "کھا لیا"
+            "titleNative": "کھا لیا",
+            "topicId": "ur-b1p-compound"
           },
           {
             "id": "ur-b1plus-10",
@@ -44671,7 +45568,8 @@
                 ]
               }
             ],
-            "titleNative": "لکھ دیا"
+            "titleNative": "لکھ دیا",
+            "topicId": "ur-b1p-compound"
           },
           {
             "id": "ur-b1plus-11",
@@ -44770,7 +45668,8 @@
                 ]
               }
             ],
-            "titleNative": "چلا گیا"
+            "titleNative": "چلا گیا",
+            "topicId": "ur-b1p-compound"
           },
           {
             "id": "ur-b1plus-12",
@@ -44879,7 +45778,8 @@
                 ]
               }
             ],
-            "titleNative": "لے گیا"
+            "titleNative": "لے گیا",
+            "topicId": "ur-b1p-compound"
           },
           {
             "id": "ur-b1plus-13",
@@ -44982,7 +45882,8 @@
                 ]
               }
             ],
-            "titleNative": "ہو گیا"
+            "titleNative": "ہو گیا",
+            "topicId": "ur-b1p-compound"
           },
           {
             "id": "ur-b1plus-14",
@@ -45095,7 +45996,8 @@
                 ]
               }
             ],
-            "titleNative": "کر دیا"
+            "titleNative": "کر دیا",
+            "topicId": "ur-b1p-compound"
           },
           {
             "id": "ur-b1plus-15",
@@ -45204,7 +46106,8 @@
                 ]
               }
             ],
-            "titleNative": "لے لیا"
+            "titleNative": "لے لیا",
+            "topicId": "ur-b1p-compound"
           },
           {
             "id": "ur-b1plus-16",
@@ -45337,7 +46240,8 @@
                 ]
               }
             ],
-            "titleNative": "دہرائی: مرکب فعل"
+            "titleNative": "دہرائی: مرکب فعل",
+            "topicId": "ur-b1p-compound"
           },
           {
             "id": "ur-b1plus-17",
@@ -52393,9 +53297,9 @@
                 "blankedEn": "The destination of ___ journey is a new beginning.",
                 "answer": "every",
                 "options": [
-                  "kindness",
-                  "solved",
-                  "decide",
+                  "compassion",
+                  "begins",
+                  "stayed",
                   "every"
                 ]
               },
@@ -52719,10 +53623,10 @@
                 "blankedEn": "If only you had ___ me.",
                 "answer": "told",
                 "options": [
-                  "person's",
-                  "future",
+                  "sisters",
+                  "gathered",
                   "told",
-                  "night"
+                  "uncle"
                 ]
               },
               {
@@ -52747,7 +53651,8 @@
                 ]
               }
             ],
-            "titleNative": "کاش"
+            "titleNative": "کاش",
+            "topicId": "ur-b2-kaash"
           },
           {
             "id": "ur-b2-2",
@@ -52850,7 +53755,8 @@
                 ]
               }
             ],
-            "titleNative": "کاش ایسا ہوتا"
+            "titleNative": "کاش ایسا ہوتا",
+            "topicId": "ur-b2-kaash"
           },
           {
             "id": "ur-b2-3",
@@ -52963,7 +53869,8 @@
                 ]
               }
             ],
-            "titleNative": "افسوس"
+            "titleNative": "افسوس",
+            "topicId": "ur-b2-kaash"
           },
           {
             "id": "ur-b2-4",
@@ -53074,7 +53981,8 @@
                 ]
               }
             ],
-            "titleNative": "امید بھری خواہشیں"
+            "titleNative": "امید بھری خواہشیں",
+            "topicId": "ur-b2-kaash"
           },
           {
             "id": "ur-b2-5",
@@ -53197,7 +54105,8 @@
                 ]
               }
             ],
-            "titleNative": "اگر میں ہوتا"
+            "titleNative": "اگر میں ہوتا",
+            "topicId": "ur-b2-unreal-if"
           },
           {
             "id": "ur-b2-6",
@@ -53308,7 +54217,8 @@
                 ]
               }
             ],
-            "titleNative": "تم کیا کرتے؟"
+            "titleNative": "تم کیا کرتے؟",
+            "topicId": "ur-b2-unreal-if"
           },
           {
             "id": "ur-b2-7",
@@ -53403,7 +54313,8 @@
                 ]
               }
             ],
-            "titleNative": "اگر ایسا ہوتا"
+            "titleNative": "اگر ایسا ہوتا",
+            "topicId": "ur-b2-unreal-if"
           },
           {
             "id": "ur-b2-8",
@@ -53536,7 +54447,8 @@
                 ]
               }
             ],
-            "titleNative": "دہرائی: کاش اور اگر"
+            "titleNative": "دہرائی: کاش اور اگر",
+            "topicId": "ur-b2-unreal-if"
           },
           {
             "id": "ur-b2-9",
@@ -53657,7 +54569,8 @@
                 ]
               }
             ],
-            "titleNative": "لہذا"
+            "titleNative": "لہذا",
+            "topicId": "ur-b2-connectors"
           },
           {
             "id": "ur-b2-10",
@@ -53750,7 +54663,8 @@
                 ]
               }
             ],
-            "titleNative": "اس وجہ سے"
+            "titleNative": "اس وجہ سے",
+            "topicId": "ur-b2-connectors"
           },
           {
             "id": "ur-b2-11",
@@ -53837,7 +54751,8 @@
                 ]
               }
             ],
-            "titleNative": "چونکہ"
+            "titleNative": "چونکہ",
+            "topicId": "ur-b2-connectors"
           },
           {
             "id": "ur-b2-12",
@@ -53962,7 +54877,8 @@
                 ]
               }
             ],
-            "titleNative": "تاکہ"
+            "titleNative": "تاکہ",
+            "topicId": "ur-b2-connectors"
           },
           {
             "id": "ur-b2-13",
@@ -54051,7 +54967,8 @@
                 ]
               }
             ],
-            "titleNative": "اگرچہ"
+            "titleNative": "اگرچہ",
+            "topicId": "ur-b2-connectors"
           },
           {
             "id": "ur-b2-14",
@@ -54136,7 +55053,8 @@
                 ]
               }
             ],
-            "titleNative": "چاہے"
+            "titleNative": "چاہے",
+            "topicId": "ur-b2-connectors"
           },
           {
             "id": "ur-b2-15",
@@ -54217,7 +55135,8 @@
                 ]
               }
             ],
-            "titleNative": "ورنہ"
+            "titleNative": "ورنہ",
+            "topicId": "ur-b2-connectors"
           },
           {
             "id": "ur-b2-16",
@@ -54372,7 +55291,8 @@
                 ]
               }
             ],
-            "titleNative": "دہرائی: ربط کے الفاظ"
+            "titleNative": "دہرائی: ربط کے الفاظ",
+            "topicId": "ur-b2-connectors"
           },
           {
             "id": "ur-b2-17",
@@ -59136,10 +60056,10 @@
                 "blankedEn": "This is a ___ idea, I will stay with you.",
                 "answer": "good",
                 "options": [
-                  "homeland",
-                  "places",
+                  "institutions",
+                  "give",
                   "good",
-                  "energy"
+                  "hurry"
                 ]
               },
               {
@@ -60469,10 +61389,10 @@
                 "blankedEn": "Whoever decides with heart and with ___ attains true wisdom.",
                 "answer": "mind",
                 "options": [
-                  "happiness",
-                  "legal",
+                  "perspective",
+                  "greatest",
                   "mind",
-                  "neighboring"
+                  "Since"
                 ]
               },
               {
@@ -68721,9 +69641,9 @@
                 "blankedEn": "Every new generation should carry this ___ forward.",
                 "answer": "wisdom",
                 "options": [
-                  "sixty",
-                  "mentioned",
-                  "Sometimes",
+                  "Doctors",
+                  "question",
+                  "let's",
                   "wisdom"
                 ]
               },

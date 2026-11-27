@@ -93,7 +93,8 @@
           "en": "I am in Pakistan.",
           "translit": "Ma͠i Pākistān mẽ hū̃."
         }
-      ]
+      ],
+      "topicId": "ur-a1-hona"
     },
     {
       "number": 3,
@@ -454,7 +455,8 @@
           "en": "This is cheap and that is expensive.",
           "translit": "Yeh sastā hai aur voh mahangā hai."
         }
-      ]
+      ],
+      "topicId": "ur-a1-adjectives"
     },
     {
       "number": 11,
@@ -496,7 +498,8 @@
           "en": "How much water do you need?",
           "translit": "Tumhẽ kitnā pānī chāhiye?"
         }
-      ]
+      ],
+      "topicId": "ur-a1-questions"
     },
     {
       "number": 12,
@@ -533,7 +536,8 @@
           "en": "These books are mine.",
           "translit": "Yeh kitābẽ merī hain."
         }
-      ]
+      ],
+      "topicId": "ur-a1-this-that"
     },
     {
       "number": 13,
@@ -1066,7 +1070,8 @@
           "en": "The car is in front of the house.",
           "translit": "Gāṛī ghar ke sāmne hai."
         }
-      ]
+      ],
+      "topicId": "ur-a1-postpositions"
     },
     {
       "number": 27,
@@ -1177,7 +1182,8 @@
           "en": "He works every day.",
           "translit": "Voh roz kām kartā hai."
         }
-      ]
+      ],
+      "topicId": "ur-a1-habitual"
     },
     {
       "number": 30,
@@ -1219,7 +1225,8 @@
           "en": "She cleans the house.",
           "translit": "Voh ghar sāf kartī hai."
         }
-      ]
+      ],
+      "topicId": "ur-a1-habitual"
     },
     {
       "number": 31,
@@ -1261,7 +1268,8 @@
           "en": "I am listening to you.",
           "translit": "Ma͠i tumhẽ sun rahā hū̃."
         }
-      ]
+      ],
+      "topicId": "ur-a1-continuous"
     },
     {
       "number": 32,
@@ -1303,7 +1311,8 @@
           "en": "This is my friend's car.",
           "translit": "Yeh mere dost kī gāṛī hai."
         }
-      ]
+      ],
+      "topicId": "ur-a1-possessive"
     },
     {
       "number": 33,
@@ -1493,7 +1502,8 @@
           "en": "What do you like?",
           "translit": "Tumhẽ kyā pasand hai?"
         }
-      ]
+      ],
+      "topicId": "ur-a1-likes"
     },
     {
       "number": 38,
@@ -1572,7 +1582,8 @@
           "en": "We won't come today.",
           "translit": "Ham āj nahī̃ āyẽge."
         }
-      ]
+      ],
+      "topicId": "ur-a1-negation"
     },
     {
       "number": 40,
@@ -1900,7 +1911,8 @@
           "en": "My sisters are good.",
           "translit": "Merī bahanẽ acchī hain."
         }
-      ]
+      ],
+      "topicId": "ur-a1-adjectives"
     },
     {
       "number": 49,
@@ -2736,5 +2748,287 @@
         }
       ]
     }
-  ]
+  ],
+  "grammarTopics": {
+    "ur-a1-hona": {
+      "title": "To Be: am, is, are",
+      "pattern": "میں … ہوں · تم … ہو · وہ … ہے · ہم / آپ … ہیں",
+      "explanation": "In Urdu the verb comes at the END of the sentence, so 'I am fine' is literally 'I fine am': میں ٹھیک ہوں۔ The word for am / is / are changes with the person: میں ہوں (I am), تم ہو (you are, to a friend), آپ ہیں (you are, polite), وہ ہے (he, she or it is), ہم ہیں (we are), وہ ہیں (they are).",
+      "fact": "وہ can mean he, she, it or that. Only the verb and the situation tell you which, so وہ خوش ہے can be 'he is happy' or 'she is happy'.",
+      "dialogue": [
+        {
+          "sp": "A",
+          "native": "میں ٹھیک ہوں۔",
+          "en": "I am fine."
+        },
+        {
+          "sp": "B",
+          "native": "تم اچھے ہو۔",
+          "en": "You are good."
+        },
+        {
+          "sp": "A",
+          "native": "وہ خوش ہے۔",
+          "en": "He/she is happy."
+        },
+        {
+          "sp": "B",
+          "native": "ہم گھر میں ہیں۔",
+          "en": "We are at home."
+        }
+      ]
+    },
+    "ur-a1-questions": {
+      "title": "Asking Questions",
+      "pattern": "کیا · کون · کہاں · کب · کیسے · کتنا",
+      "explanation": "Question words do not jump to the start of the sentence as in English; they sit where the answer would go, usually just before the verb: گھر کہاں ہے؟ is literally 'house where is?'. The question words are کیا (what), کون (who), کہاں (where), کب (when), کیسے (how) and کتنا (how much). For a yes / no question, put کیا at the very start: کیا آپ ٹھیک ہیں؟ (Are you fine?)",
+      "fact": "The same word کیا means 'what' inside a sentence but works like a spoken question mark at the start of one.",
+      "dialogue": [
+        {
+          "sp": "A",
+          "native": "یہ کیا ہے؟",
+          "en": "What is this?"
+        },
+        {
+          "sp": "B",
+          "native": "وہ کون ہے؟",
+          "en": "Who is that?"
+        },
+        {
+          "sp": "A",
+          "native": "گھر کہاں ہے؟",
+          "en": "Where is the house?"
+        },
+        {
+          "sp": "B",
+          "native": "تم کب آؤ گے؟",
+          "en": "When will you come?"
+        }
+      ]
+    },
+    "ur-a1-this-that": {
+      "title": "This and That",
+      "pattern": "یہ (this, near) · وہ (that, far)",
+      "explanation": "یہ points to something near you and وہ to something farther away. Both also mean 'he / she': یہ for a person who is here with you, وہ for someone who isn't. With plural nouns they mean 'these' and 'those': یہ لوگ (these people), وہ لوگ (those people).",
+      "fact": "So the same two words cover English this, that, these, those, he, she and they.",
+      "dialogue": [
+        {
+          "sp": "A",
+          "native": "یہ میری کتاب ہے۔",
+          "en": "This is my book."
+        },
+        {
+          "sp": "B",
+          "native": "وہ اس کا گھر ہے۔",
+          "en": "That is his house."
+        },
+        {
+          "sp": "A",
+          "native": "یہ لوگ اچھے ہیں۔",
+          "en": "These people are good."
+        },
+        {
+          "sp": "B",
+          "native": "وہ لوگ کہاں ہیں؟",
+          "en": "Where are those people?"
+        }
+      ]
+    },
+    "ur-a1-postpositions": {
+      "title": "In, On, Under: words that come after",
+      "pattern": "میز پر (on the table) · کرسی کے نیچے (under the chair) · باغ کے پاس (near the garden)",
+      "explanation": "English puts 'in, on, under' BEFORE the noun; Urdu puts them AFTER it, which is why they are called postpositions: میز پر is literally 'table on'. The short ones are میں (in), پر (on) and سے (from). Longer ones start with کے: کے نیچے (under), کے پاس (near), کے اوپر (above).",
+      "fact": "میں means both 'I' and 'in'. Its place in the sentence tells them apart: at the start it is usually 'I', right after a noun it is 'in'.",
+      "dialogue": [
+        {
+          "sp": "A",
+          "native": "کتاب میز پر ہے۔",
+          "en": "The book is on the table."
+        },
+        {
+          "sp": "B",
+          "native": "بلی کرسی کے نیچے ہے۔",
+          "en": "The cat is under the chair."
+        },
+        {
+          "sp": "A",
+          "native": "گھر باغ کے پاس ہے۔",
+          "en": "The house is near the garden."
+        },
+        {
+          "sp": "B",
+          "native": "اسکول یہاں سے دور ہے۔",
+          "en": "The school is far from here."
+        }
+      ]
+    },
+    "ur-a1-continuous": {
+      "title": "Right Now: the -ing form",
+      "pattern": "کھا رہا ہوں · کھا رہی ہے · کھا رہے ہیں",
+      "explanation": "To say what is happening right now, take the verb's stem (کھا, eat), add رہا, رہی or رہے, then am / is / are: میں کھانا کھا رہا ہوں (I am eating food). رہا is for a man or boy, رہی for a woman or girl, رہے for several people or the polite آپ.",
+      "fact": "A woman says میں کھا رہی ہوں and a man says میں کھا رہا ہوں: in Urdu your own gender shows up in your verbs.",
+      "dialogue": [
+        {
+          "sp": "A",
+          "native": "میں کھانا کھا رہا ہوں۔",
+          "en": "I am eating food."
+        },
+        {
+          "sp": "B",
+          "native": "وہ کتاب پڑھ رہی ہے۔",
+          "en": "She is reading a book."
+        },
+        {
+          "sp": "A",
+          "native": "ہم گھر جا رہے ہیں۔",
+          "en": "We are going home."
+        },
+        {
+          "sp": "B",
+          "native": "تم کیا کر رہے ہو؟",
+          "en": "What are you doing?"
+        }
+      ]
+    },
+    "ur-a1-habitual": {
+      "title": "Every Day: the habit form",
+      "pattern": "جاتا ہوں · جاتی ہوں · جاتے ہیں",
+      "explanation": "For things you do regularly, add تا (man), تی (woman) or تے (plural or polite) to the verb stem, then am / is / are: میں چائے پیتا ہوں (I drink tea, as a habit). Compare with the -ing form: میں چائے پی رہا ہوں is 'I am drinking tea right now'.",
+      "fact": "With نہیں ('not') the final ہے / ہوں is usually dropped: میں اسکول نہیں جاتا (I don't go to school).",
+      "dialogue": [
+        {
+          "sp": "A",
+          "native": "میں صبح اٹھتا ہوں۔",
+          "en": "I wake up in the morning."
+        },
+        {
+          "sp": "B",
+          "native": "میں چائے پیتا ہوں۔",
+          "en": "I drink tea."
+        },
+        {
+          "sp": "A",
+          "native": "میں اسکول جاتا ہوں۔",
+          "en": "I go to school."
+        },
+        {
+          "sp": "B",
+          "native": "وہ کتاب پڑھتی ہے۔",
+          "en": "She reads a book."
+        }
+      ]
+    },
+    "ur-a1-possessive": {
+      "title": "My, Your, His: words that agree",
+      "pattern": "میرا / میری / میرے · تمہارا · اس کا · ہمارا",
+      "explanation": "Possessive words change to match the THING owned, not the owner: میرا قلم (my pen, masculine), میری کتاب (my book, feminine), میرے دوست (my friends, plural). So a woman says میرا بھائی (my brother) just like a man does. For 'his / her' Urdu uses اس کا / اس کی / اس کے.",
+      "fact": "اس کا is literally 'of him / of her': the same words serve for both, so اس کا گھر can be his house or her house.",
+      "dialogue": [
+        {
+          "sp": "A",
+          "native": "یہ میرا قلم ہے۔",
+          "en": "This is my pen."
+        },
+        {
+          "sp": "B",
+          "native": "یہ تمہاری کتاب ہے۔",
+          "en": "This is your book."
+        },
+        {
+          "sp": "A",
+          "native": "اس کا گھر بڑا ہے۔",
+          "en": "His house is big."
+        },
+        {
+          "sp": "B",
+          "native": "ہمارا اسکول اچھا ہے۔",
+          "en": "Our school is good."
+        }
+      ]
+    },
+    "ur-a1-adjectives": {
+      "title": "Describing Words",
+      "pattern": "بڑا گھر · بڑی گاڑی · بڑے کمرے",
+      "explanation": "Describing words that end in ا change their ending to match the noun: ا for masculine (بڑا گھر, big house), ی for feminine (نئی کتاب, new book) and ے for plural (اچھے لوگ, good people). Describing words that don't end in ا, like خوش (happy) or لال (red), never change.",
+      "fact": "Every Urdu noun is masculine or feminine, even objects: گھر (house) is masculine, کتاب (book) is feminine. You learn it with the word.",
+      "dialogue": [
+        {
+          "sp": "A",
+          "native": "یہ گھر بڑا ہے۔",
+          "en": "This house is big."
+        },
+        {
+          "sp": "B",
+          "native": "یہ کمرہ چھوٹا ہے۔",
+          "en": "This room is small."
+        },
+        {
+          "sp": "A",
+          "native": "میری کتاب نئی ہے۔",
+          "en": "My book is new."
+        },
+        {
+          "sp": "B",
+          "native": "اس کی گاڑی پرانی ہے۔",
+          "en": "His car is old."
+        }
+      ]
+    },
+    "ur-a1-negation": {
+      "title": "Saying No",
+      "pattern": "نہیں (not) · نہ / مت (don't, in a request)",
+      "explanation": "Put نہیں right before the verb: یہ اچھا نہیں ہے (this is not good), وہ گھر میں نہیں ہے (he isn't at home). In the habit form the final ہے / ہوں is usually left out: میں اسکول نہیں جاتا. To ask someone not to do something, use نہ (gentle) or مت (firmer) before the verb.",
+      "fact": "نہیں alone also answers 'no' to a question, the opposite of ہاں (yes).",
+      "dialogue": [
+        {
+          "sp": "A",
+          "native": "میں اسکول نہیں جاتا۔",
+          "en": "I don't go to school."
+        },
+        {
+          "sp": "B",
+          "native": "یہ اچھا نہیں ہے۔",
+          "en": "This is not good."
+        },
+        {
+          "sp": "A",
+          "native": "مجھے یہ پسند نہیں ہے۔",
+          "en": "I don't like this."
+        },
+        {
+          "sp": "B",
+          "native": "وہ گھر میں نہیں ہے۔",
+          "en": "He/she is not at home."
+        }
+      ]
+    },
+    "ur-a1-likes": {
+      "title": "I Like: 'to me it is pleasing'",
+      "pattern": "مجھے … پسند ہے · اسے … پسند ہے · ہمیں … پسند ہے",
+      "explanation": "Urdu doesn't say 'I like tea'; it says 'to me tea is pleasing': مجھے چائے پسند ہے. The person who likes goes into the 'to …' form: مجھے (to me), تمہیں (to you), اسے (to him / her), ہمیں (to us). The thing that is liked is the subject, so the verb ہے agrees with it.",
+      "fact": "The same 'to me' pattern is used for needing and knowing: مجھے معلوم ہے (I know, literally 'to me it is known').",
+      "dialogue": [
+        {
+          "sp": "A",
+          "native": "مجھے چائے پسند ہے۔",
+          "en": "I like tea."
+        },
+        {
+          "sp": "B",
+          "native": "مجھے یہ کتاب پسند ہے۔",
+          "en": "I like this book."
+        },
+        {
+          "sp": "A",
+          "native": "اسے موسیقی پسند ہے۔",
+          "en": "He/she likes music."
+        },
+        {
+          "sp": "B",
+          "native": "ہمیں کرکٹ پسند ہے۔",
+          "en": "We like cricket."
+        }
+      ]
+    }
+  }
 }
