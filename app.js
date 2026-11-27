@@ -2019,7 +2019,7 @@
     sheet.innerHTML = `
       <div class="jump-card place-sheet" role="dialog" aria-modal="true">
         ${PATH_STAR.replace('class="path-star"', 'class="jump-star"')}
-        <h3>Welcome to ${course.title || "your new course"}</h3>
+        <h3>Welcome to ${(COURSES.find(c => c.id === activeCourseId) || {}).en || course.title || "your new course"}</h3>
         <p>Where would you like to start?</p>
         <button class="place-choice" id="placeNew"><b>I'm new to this language</b><span>Start from the very first lesson</span></button>
         <button class="place-choice" id="placeTest"><b>I already know some</b><span>A short test (about ${Math.min(course.levels.length, 6) * PLACE_PER_LEVEL} questions) finds your level</span></button>
@@ -2652,9 +2652,20 @@
     GLOSSARY.forEach(([re, term, def]) => { if (re.test(text) && !seen.has(term)) { seen.add(term); out.push({ term, def }); } });
     return out.slice(0, 10);
   }
+  // The unit's own grammar topic; failing that, the most recent topic taught
+  // earlier in the same level (most courses attach a topic to one lesson and
+  // keep using it in the lessons after).
   function guideTopicOf(ch) {
-    const tid = ch.lessons.map(l => l.topicId).find(id => id && course.grammarTopics && course.grammarTopics[id]);
-    return tid ? course.grammarTopics[tid] : null;
+    const has = id => id && course.grammarTopics && course.grammarTopics[id];
+    const tid = ch.lessons.map(l => l.topicId).find(has);
+    if (tid) return { ...course.grammarTopics[tid], own: true };
+    const first = flatLessons.indexOf(ch.lessons[0]);
+    for (let i = first - 1; i >= 0; i--) {
+      const l = flatLessons[i];
+      if (l.levelId !== ch.lessons[0].levelId) break;
+      if (has(l.topicId)) return { ...course.grammarTopics[l.topicId], own: false };
+    }
+    return null;
   }
   let _guideReturn = null;
   function showGuidebook(ch) {
@@ -2682,7 +2693,7 @@
           <span class="guide-emblem">${chapterEmblem(ch.stem)}</span>
           <h2>${ch.stem}</h2>
           ${ch.native ? `<p class="guide-native" dir="auto">${ch.native}</p>` : ""}
-          <p class="guide-goal">In this chapter you'll learn <b>${phrases.length} key phrases</b>${topic ? ` and one grammar idea: <b>${topic.title}</b>` : ""}. ${done ? `You've done ${done} of ${ch.lessons.length} lessons.` : "Read this first, or come back whenever you're stuck."}</p>
+          <p class="guide-goal">In this chapter you'll learn <b>${phrases.length} key phrases</b>${topic && topic.own ? ` and one grammar idea: <b>${topic.title}</b>` : ""}. ${done ? `You've done ${done} of ${ch.lessons.length} lessons.` : "Read this first, or come back whenever you're stuck."}</p>
         </header>
 
         <section class="guide-sec">
@@ -2696,7 +2707,8 @@
         </section>
 
         ${topic ? `<section class="guide-sec">
-          <h3><span class="gs-num">2</span> How it works</h3>
+          <h3><span class="gs-num">2</span> ${topic.own ? "How it works" : "Grammar you're still using"}</h3>
+          ${topic.own ? "" : `<p class="guide-help">This unit keeps practising grammar from a little earlier: <b>${topic.title}</b>.</p>`}
           ${topic.pattern ? `<div class="guide-pattern"><span>The pattern</span><div dir="auto">${topic.pattern}</div></div>` : ""}
           ${topic.explanation ? `<p class="guide-expl">${topic.explanation}</p>` : ""}
           ${topic.fact ? `<p class="guide-fact"><b>Good to know</b> ${topic.fact}</p>` : ""}
@@ -3068,14 +3080,31 @@
       const key = keyOf(lesson);
       const last = runs[runs.length - 1];
       if (last && last.key === key) last.lessons.push(lesson);
+      // a reading slipped in between lessons (Arabic, Tajik) stays inside the
+      // unit around it instead of breaking it into one-lesson chapters
+      else if (key === "§reading" && last) { last.lessons.push(lesson); last.hasReading = true; }
       else runs.push({ key, lessons: [lesson] });
+    });
+    // re-join a topic that a reading split ("verbs, reading, verbs")
+    runs = runs.reduce((acc, r) => { const p = acc[acc.length - 1]; if (p && p.key === r.key) p.lessons.push(...r.lessons); else acc.push(r); return acc; }, []);
+    // very long topics become several units of ~6
+    runs = runs.flatMap(r => {
+      if (r.lessons.length <= 10 || r.key === "§reading") return [r];
+      const parts = [];
+      for (let i = 0; i < r.lessons.length; i += 6) parts.push({ key: r.key, lessons: r.lessons.slice(i, i + 6), part: parts.length + 1 });
+      if (parts.length > 1 && parts[parts.length - 1].lessons.length < 3) { const tail = parts.pop(); parts[parts.length - 1].lessons.push(...tail.lessons); }
+      return parts;
     });
     const chapters = [];
     let pool = [];
     const flushPool = () => {
       while (pool.length) {
         const take = pool.splice(0, pool.length <= 7 ? pool.length : 5);
-        chapters.push({ stem: `Lessons ${take[0].number}–${take[take.length - 1].number}`, native: "", lessons: take, merged: true });
+        // Courses with a unique title per lesson: name the unit after its
+        // first lesson ("Waking Up"), like a Duolingo unit.
+        const lead = take.find(l => !l.readingPassage) || take[0];
+        const clean = s => String(s || "").replace(/\s*\(Part \d+\)\s*$/i, "").replace(/^(Grammar|Conversation|Practice|Review):\s*/i, "").trim();
+        chapters.push({ stem: clean(lead.title) || `Lessons ${take[0].number}–${take[take.length - 1].number}`, native: clean(lead.titleNative), lessons: take, merged: true });
       }
     };
     runs.forEach(run => {
@@ -3084,15 +3113,19 @@
         const l0 = run.lessons[0];
         chapters.push(run.key === "§reading"
           ? { stem: "Reading", native: "", lessons: run.lessons }
-          : { stem: run.key.startsWith("s:") ? stemOf(l0.title) : (course.grammarTopics && course.grammarTopics[l0.topicId] ? course.grammarTopics[l0.topicId].title : stemOf(l0.title)),
+          : { stem: (run.key.startsWith("s:") ? stemOf(l0.title) : (course.grammarTopics && course.grammarTopics[l0.topicId] ? course.grammarTopics[l0.topicId].title : stemOf(l0.title))) + (run.part > 1 ? ` ${run.part}` : ""),
               native: run.key.startsWith("s:") ? stemOf(l0.titleNative) : "", lessons: run.lessons });
       } else pool.push(...run.lessons);
     });
     flushPool();
     // Levels with no numbered lesson families (alphabet levels: Hebrew and
     // Arabic letters) read best as one uninterrupted path.
-    const hasFamilies = runs.some(r => r.key.startsWith("s:") && r.lessons.length >= 2 && /\d+\s*$/.test(r.lessons[0].title || ""));
-    if (!hasFamilies && chapters.length > 1) {
+    // Alphabet levels (Hebrew, Georgian, Pashto letters) read best as one
+    // uninterrupted path; every other level is split into units.
+    const alphaRe = /alphabet|\bletters?\b|alef|vowel|nikkud|niqqud|harakat|consonant|reading practice|^practice:/i;
+    const alphabetLevel = /letter|alphabet|script|alef/i.test(`${level.id} ${level.label || ""} ${level.title || ""}`)
+      || levelLessons.filter(l => alphaRe.test(l.title || "")).length >= levelLessons.length * 0.5;
+    if (alphabetLevel && chapters.length > 1) {
       const all = chapters.flatMap(c => c.lessons);
       chapters.length = 0;
       chapters.push({ stem: "", native: "", lessons: all, single: true });
@@ -3149,7 +3182,7 @@
             <span class="cd-line" aria-hidden="true"></span>
           </div>`}
           <div class="path-steps">${nodes}</div>
-          ${!ch.single && !ch.merged && ch.stem !== "Reading" && ch.lessons.length >= 3 && buildStory(ch).lines.length >= 3 ? (() => {
+          ${!ch.single && ch.stem !== "Reading" && ch.lessons.length >= 3 && buildStory(ch).lines.length >= 3 ? (() => {
             const sdone = (progress.storiesDone || []).includes(chapterStoryKey(ch));
             return `<div class="path-step"><button class="story-node ${chDone ? (sdone ? "done" : "ready") : "locked"}" data-story="${ch.lessons[0].id}" ${chDone ? "" : "disabled"} aria-label="Story: ${ch.stem}${chDone ? "" : " (finish the chapter to unlock)"}">
               <svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true"><path d="M6 4h10a2 2 0 012 2v12a2 2 0 01-2 2H8a2 2 0 01-2-2z" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M9 8.5h6M9 12h6M9 15.5h4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
