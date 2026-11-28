@@ -1978,7 +1978,7 @@
         <p class="q-kicker">Did you notice?</p>
         <h3 class="notice-title">${tp.title}</h3>
         ${ex.length ? `<div class="notice-ex">${ex.map(pr => `<p><span dir="${course.dir}" lang="${course.lang}">${pr.native}</span><small>${pr.en}</small></p>`).join("")}</div>` : ""}
-        ${tp.pattern ? `<div class="notes-pattern" dir="auto">${tp.pattern}</div>` : ""}
+        ${tp.pattern ? `<div class="notes-pattern" dir="${/[A-Za-z]/.test(tp.pattern) ? "ltr" : "auto"}">${/[A-Za-z]/.test(tp.pattern) ? isolateRtl(tp.pattern) : tp.pattern}</div>` : ""}
         ${tp.explanation ? `<p class="notes-expl">${isolateRtl(tp.explanation)}</p>` : ""}
         <button class="btn btn-primary btn-block" id="noticeOk">Got it</button>
       </div>`);
@@ -2682,7 +2682,8 @@
     for (let i = first - 1; i >= 0; i--) {
       const l = flatLessons[i];
       if (l.levelId !== ch.lessons[0].levelId) break;
-      if (has(l.topicId)) return { ...course.grammarTopics[l.topicId], own: false };
+      // alphabet / script topics describe letters, not grammar to keep using
+      if (has(l.topicId) && !/script|letter|alphabet|alef/i.test(l.topicId + " " + course.grammarTopics[l.topicId].title)) return { ...course.grammarTopics[l.topicId], own: false };
     }
     return null;
   }
@@ -2731,7 +2732,7 @@
           ${topic.own ? "" : `<p class="guide-help">This unit keeps practising grammar from a little earlier: <b>${topic.title}</b>.</p>`}
           ${topics.map((tp, ti) => `
           ${topics.length > 1 ? `<h4 class="guide-sub">${ti + 1}. ${tp.title}</h4>` : ""}
-          ${tp.pattern ? `<div class="guide-pattern"><span>The pattern</span><div dir="auto">${tp.pattern}</div></div>` : ""}
+          ${tp.pattern ? `<div class="guide-pattern"><span>The pattern</span><div dir="${/[A-Za-z]/.test(tp.pattern) ? "ltr" : "auto"}">${/[A-Za-z]/.test(tp.pattern) ? isolateRtl(tp.pattern) : tp.pattern}</div></div>` : ""}
           ${tp.explanation ? `<p class="guide-expl">${isolateRtl(tp.explanation)}</p>` : ""}
           ${tp.fact ? `<p class="guide-fact"><b>Good to know</b> ${isolateRtl(tp.fact)}</p>` : ""}`).join("")}
           ${gloss.length ? `<details class="guide-gloss" open><summary>New to grammar words? Here's what they mean</summary>

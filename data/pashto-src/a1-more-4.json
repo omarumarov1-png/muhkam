@@ -111,7 +111,8 @@
         { "pashto": "دا کوم دی؟", "en": "Which one is this?" },
         { "pashto": "ته څنګه یې؟", "en": "How are you?" },
         { "pashto": "دا د چا دی؟", "en": "Whose is this?" }
-      ]
+      ],
+      "topicId": "ps-a1-questions"
     },
     {
       "number": 39,
@@ -125,7 +126,8 @@
         { "pashto": "دا غر دی؟ نه، دا غر نه دی.", "en": "Is this a mountain? No, this is not a mountain." },
         { "pashto": "ته پیسې لرې؟ نه، زه پیسې نه لرم.", "en": "Do you have money? No, I do not have money." },
         { "pashto": "ته زما ملګری یې؟ هو، زه ستا ملګری یم.", "en": "Are you my friend? Yes, I am your friend." }
-      ]
+      ],
+      "topicId": "ps-a1-tobe"
     },
     {
       "number": 40,
@@ -141,5 +143,91 @@
         { "pashto": "زه ناروغ نه یم، زه ښه یم.", "en": "I am not sick, I am well." }
       ]
     }
-  ]
+  ],
+  "grammarTopics": {
+    "ps-a1-tobe": {
+      "title": "Am, Is, Are",
+      "pattern": "زه ناروغ یم · ته ناروغ یې · دا غر دی · هوا سوړه ده",
+      "explanation": "'To be' comes last too: یم (I am), یې (you are), یو (we are), دي (they are). For he / she / it there are two words: دی for a masculine word (دا غر دی, this is a mountain) and ده for a feminine one (هوا سوړه ده, the weather is cold).",
+      "fact": "Every Pashto noun is masculine or feminine, and the describing word often changes to match: هوا سوړه ده but دا لرې دی.",
+      "dialogue": [
+        {
+          "sp": "A",
+          "native": "ته ناروغ یې؟ هو، زه ناروغ یم.",
+          "en": "Are you sick? Yes, I am sick."
+        },
+        {
+          "sp": "B",
+          "native": "ته مرسته غواړې؟ نه، زه مرسته نه غواړم.",
+          "en": "Do you want help? No, I do not want help."
+        },
+        {
+          "sp": "A",
+          "native": "دا ستا کتاب دی؟ هو، دا زما کتاب دی.",
+          "en": "Is this your book? Yes, this is my book."
+        },
+        {
+          "sp": "B",
+          "native": "ته ښوونځي ته ځې؟ هو، زه ښوونځي ته ځم.",
+          "en": "Do you go to school? Yes, I go to school."
+        }
+      ]
+    },
+    "ps-a1-questions": {
+      "title": "Asking Questions",
+      "pattern": "څه · څوک · چېرته · کله · کوم · څنګه",
+      "explanation": "Question words sit where the answer would go, usually just before the verb: دا چېرته دی؟ (where is this?), ته کله ځې؟ (when do you go?). The words are څه (what), څوک (who), چېرته (where), کله (when), کوم (which) and څنګه (how). A yes / no question needs no special word: ته ناروغ یې؟ is 'are you sick?' just by the rising voice and the question mark.",
+      "fact": "Answer with هو (yes) or نه (no).",
+      "dialogue": [
+        {
+          "sp": "A",
+          "native": "دا څه دی؟",
+          "en": "What is this?"
+        },
+        {
+          "sp": "B",
+          "native": "ته څوک یې؟",
+          "en": "Who are you?"
+        },
+        {
+          "sp": "A",
+          "native": "دا چېرته دی؟",
+          "en": "Where is this?"
+        },
+        {
+          "sp": "B",
+          "native": "ته کله ځې؟",
+          "en": "When do you go?"
+        }
+      ]
+    },
+    "ps-a1-negation": {
+      "title": "Saying No: نه",
+      "pattern": "نه غواړم · نه ځم · نه دی",
+      "explanation": "Put نه right before the verb: زه مرسته نه غواړم (I do not want help), زه پیسې نه لرم (I do not have money), دا غر نه دی (this is not a mountain). نه on its own is also the answer 'no'.",
+      "fact": "In a command, 'don't' is مه instead: مه ځه! (don't go!).",
+      "dialogue": [
+        {
+          "sp": "A",
+          "native": "ته ناروغ یې؟ هو، زه ناروغ یم.",
+          "en": "Are you sick? Yes, I am sick."
+        },
+        {
+          "sp": "B",
+          "native": "ته مرسته غواړې؟ نه، زه مرسته نه غواړم.",
+          "en": "Do you want help? No, I do not want help."
+        },
+        {
+          "sp": "A",
+          "native": "دا ستا کتاب دی؟ هو، دا زما کتاب دی.",
+          "en": "Is this your book? Yes, this is my book."
+        },
+        {
+          "sp": "B",
+          "native": "ته ښوونځي ته ځې؟ هو، زه ښوونځي ته ځم.",
+          "en": "Do you go to school? Yes, I go to school."
+        }
+      ]
+    }
+  }
 }

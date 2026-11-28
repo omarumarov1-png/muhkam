@@ -16,6 +16,118 @@
       "didYouKnow": "پوښتنه"
     },
     "grammarTopics": {
+      "ps-a1-present": {
+        "title": "I Go, I Read: verb endings",
+        "pattern": "زه ځم · ته ځې · هغه ځي · موږ ځو",
+        "explanation": "The verb comes at the END of a Pashto sentence, and its ending shows who is doing it: زه ښوونځي ته ځم (I go to school), ته بازار ته ځې؟ (do you go to the market?), هغوی ښار ته ځي (they go to the city), موږ کور ته ځو (we go home). The same endings appear on every verb: لولم (I read), خورم (I eat), غواړم (I want).",
+        "fact": "ته after a place means 'to': کور ته = to the house. On its own at the start of a sentence, ته means 'you'.",
+        "dialogue": [
+          {
+            "sp": "A",
+            "native": "زه کتاب لولم.",
+            "en": "I read a book."
+          },
+          {
+            "sp": "B",
+            "native": "زه ډوډۍ خورم.",
+            "en": "I eat food."
+          },
+          {
+            "sp": "A",
+            "native": "زه ښوونځي ته ځم.",
+            "en": "I go to school."
+          },
+          {
+            "sp": "B",
+            "native": "زه کور ته ځم.",
+            "en": "I go home."
+          }
+        ]
+      },
+      "ps-a1-tobe": {
+        "title": "Am, Is, Are",
+        "pattern": "زه ناروغ یم · ته ناروغ یې · دا غر دی · هوا سوړه ده",
+        "explanation": "'To be' comes last too: یم (I am), یې (you are), یو (we are), دي (they are). For he / she / it there are two words: دی for a masculine word (دا غر دی, this is a mountain) and ده for a feminine one (هوا سوړه ده, the weather is cold).",
+        "fact": "Every Pashto noun is masculine or feminine, and the describing word often changes to match: هوا سوړه ده but دا لرې دی.",
+        "dialogue": [
+          {
+            "sp": "A",
+            "native": "ته ناروغ یې؟ هو، زه ناروغ یم.",
+            "en": "Are you sick? Yes, I am sick."
+          },
+          {
+            "sp": "B",
+            "native": "ته مرسته غواړې؟ نه، زه مرسته نه غواړم.",
+            "en": "Do you want help? No, I do not want help."
+          },
+          {
+            "sp": "A",
+            "native": "دا ستا کتاب دی؟ هو، دا زما کتاب دی.",
+            "en": "Is this your book? Yes, this is my book."
+          },
+          {
+            "sp": "B",
+            "native": "ته ښوونځي ته ځې؟ هو، زه ښوونځي ته ځم.",
+            "en": "Do you go to school? Yes, I go to school."
+          }
+        ]
+      },
+      "ps-a1-questions": {
+        "title": "Asking Questions",
+        "pattern": "څه · څوک · چېرته · کله · کوم · څنګه",
+        "explanation": "Question words sit where the answer would go, usually just before the verb: دا چېرته دی؟ (where is this?), ته کله ځې؟ (when do you go?). The words are څه (what), څوک (who), چېرته (where), کله (when), کوم (which) and څنګه (how). A yes / no question needs no special word: ته ناروغ یې؟ is 'are you sick?' just by the rising voice and the question mark.",
+        "fact": "Answer with هو (yes) or نه (no).",
+        "dialogue": [
+          {
+            "sp": "A",
+            "native": "دا څه دی؟",
+            "en": "What is this?"
+          },
+          {
+            "sp": "B",
+            "native": "ته څوک یې؟",
+            "en": "Who are you?"
+          },
+          {
+            "sp": "A",
+            "native": "دا چېرته دی؟",
+            "en": "Where is this?"
+          },
+          {
+            "sp": "B",
+            "native": "ته کله ځې؟",
+            "en": "When do you go?"
+          }
+        ]
+      },
+      "ps-a1-negation": {
+        "title": "Saying No: نه",
+        "pattern": "نه غواړم · نه ځم · نه دی",
+        "explanation": "Put نه right before the verb: زه مرسته نه غواړم (I do not want help), زه پیسې نه لرم (I do not have money), دا غر نه دی (this is not a mountain). نه on its own is also the answer 'no'.",
+        "fact": "In a command, 'don't' is مه instead: مه ځه! (don't go!).",
+        "dialogue": [
+          {
+            "sp": "A",
+            "native": "ته ناروغ یې؟ هو، زه ناروغ یم.",
+            "en": "Are you sick? Yes, I am sick."
+          },
+          {
+            "sp": "B",
+            "native": "ته مرسته غواړې؟ نه، زه مرسته نه غواړم.",
+            "en": "Do you want help? No, I do not want help."
+          },
+          {
+            "sp": "A",
+            "native": "دا ستا کتاب دی؟ هو، دا زما کتاب دی.",
+            "en": "Is this your book? Yes, this is my book."
+          },
+          {
+            "sp": "B",
+            "native": "ته ښوونځي ته ځې؟ هو، زه ښوونځي ته ځم.",
+            "en": "Do you go to school? Yes, I go to school."
+          }
+        ]
+      },
       "script-retroflex-stops": {
         "title": "Extra Letters: ټ ډ ڼ",
         "pattern": "ت → ټ    د → ډ    ن → ڼ",
@@ -77,6 +189,258 @@
           {
             "native": "افغانستان زما هېواد دی.",
             "en": "Afghanistan is my country."
+          }
+        ]
+      },
+      "ps-a2-was": {
+        "title": "Was and Were",
+        "pattern": "زه … وم · ته … وې · هغه … و · هغه … وه · موږ … وو",
+        "explanation": "The past of 'to be': وم (I was), وې (you were), وو (we / they were). For he / she / it the word follows the gender again: و for masculine (زما نیکه ښوونکی و, my grandfather was a teacher) and وه for feminine (زما انا ښوونکې وه, my grandmother was a teacher).",
+        "fact": "Look at the noun too: ښوونکی (a man teacher) and ښوونکې (a woman teacher) differ only in the last letter.",
+        "dialogue": [
+          {
+            "sp": "A",
+            "native": "زه ښوونکی وم.",
+            "en": "I was a teacher."
+          },
+          {
+            "sp": "B",
+            "native": "زه ښوونکې وم.",
+            "en": "I was a teacher."
+          },
+          {
+            "sp": "A",
+            "native": "ته زما ملګری وې.",
+            "en": "You were my friend."
+          },
+          {
+            "sp": "B",
+            "native": "دا زما کتاب و.",
+            "en": "This was my book."
+          }
+        ]
+      },
+      "ps-a2-going": {
+        "title": "Was Going: the ongoing past",
+        "pattern": "زه تلم · ته تلې · موږ تلو · هغوی تلل",
+        "explanation": "For an action that was going on in the past, Pashto uses a past verb with the same kind of endings: پرون زه ښار ته تلم (yesterday I was going to the city), موږ کور ته تلو (we were going home), هغوی ښوونځي ته تلل (they were going to school). For he / she the ending shows the gender: زما ملګری بازار ته تلۀ (my friend, a man, was going) but زما مور بازار ته تله (my mother was going).",
+        "fact": "Pashto treats a past action that went on for a while differently from one that was finished; this lesson practises the 'going on' kind.",
+        "dialogue": [
+          {
+            "sp": "A",
+            "native": "پرون زه ښار ته تلم.",
+            "en": "Yesterday I was going to the city."
+          },
+          {
+            "sp": "B",
+            "native": "زما ملګری بازار ته تلۀ.",
+            "en": "My friend was going to the market."
+          },
+          {
+            "sp": "A",
+            "native": "موږ کور ته تلو.",
+            "en": "We were going home."
+          },
+          {
+            "sp": "B",
+            "native": "هغوی ښوونځي ته تلل.",
+            "en": "They were going to school."
+          }
+        ]
+      },
+      "ps-a2-future": {
+        "title": "Will: به",
+        "pattern": "زه به ځم · ته به څه کوې؟",
+        "explanation": "To talk about the future, add the small word به to an ordinary present sentence, usually right after the person: زه به سبا ښوونځي ته ځم (I will go to school tomorrow), موږ به کور ته ځو (we will go home). Nothing else changes.",
+        "fact": "With نه the order is به … نه + verb: زه به سبا کار نه کوم (I will not work tomorrow).",
+        "dialogue": [
+          {
+            "sp": "A",
+            "native": "زه به سبا ښوونځي ته ځم.",
+            "en": "I will go to school tomorrow."
+          },
+          {
+            "sp": "B",
+            "native": "ته به څه کوې؟",
+            "en": "What will you do?"
+          },
+          {
+            "sp": "A",
+            "native": "موږ به کور ته ځو.",
+            "en": "We will go home."
+          },
+          {
+            "sp": "B",
+            "native": "زما ملګری به بازار ته ځي.",
+            "en": "My friend will go to the market."
+          }
+        ]
+      },
+      "ps-a2-comparison": {
+        "title": "Bigger, the Biggest: تر",
+        "pattern": "تر ستا کور لوی · تر ټولو لوی",
+        "explanation": "Pashto has no -er ending. Put تر ('than') before the thing you compare with: زما کور تر ستا کور ډېر لوی دی (my house is much bigger than your house). For 'the most', compare with everything, تر ټولو: دا کتاب تر ټولو ارزان دی (this book is the cheapest).",
+        "fact": "ډېر ('much, very') often comes before the describing word to make the comparison stronger.",
+        "dialogue": [
+          {
+            "sp": "A",
+            "native": "زما کور تر ستا کور ډېر لوی دی.",
+            "en": "My house is much bigger than your house."
+          },
+          {
+            "sp": "B",
+            "native": "دا موټر تر هغه موټر ډېر ارزان دی.",
+            "en": "This car is much cheaper than that car."
+          },
+          {
+            "sp": "A",
+            "native": "زما ورور تر زما خور ډېر لوی دی.",
+            "en": "My brother is much bigger than my sister."
+          },
+          {
+            "sp": "B",
+            "native": "دا غر تر سيند ډېر لوی دی.",
+            "en": "This mountain is much bigger than the river."
+          }
+        ]
+      },
+      "ps-a2-possession": {
+        "title": "Mine, Yours, Whose: زما، ستا، د",
+        "pattern": "زما · ستا · زموږ · د چا",
+        "explanation": "زما means my / mine, ستا your / yours and زموږ our / ours: دا کتاب زما دی (this book is mine), دا کور زموږ دی (this house is ours). د means 'of' and goes BEFORE the owner: د چا کتاب = whose book (literally 'of whom book').",
+        "fact": "The owner comes first and the thing owned second, the opposite of English 'the book of …'.",
+        "dialogue": [
+          {
+            "sp": "A",
+            "native": "دا کتاب زما دی.",
+            "en": "This book is mine."
+          },
+          {
+            "sp": "B",
+            "native": "دا موټر ستا دی که زما؟",
+            "en": "Is this car yours or mine?"
+          },
+          {
+            "sp": "A",
+            "native": "دا کور زموږ دی.",
+            "en": "This house is ours."
+          },
+          {
+            "sp": "B",
+            "native": "دا جامې ستا دي.",
+            "en": "These clothes are yours."
+          }
+        ]
+      },
+      "ps-a2-want": {
+        "title": "I Want: غواړم",
+        "pattern": "زه … غواړم · ته … غواړې · هغه … غواړي",
+        "explanation": "غواړم means 'I want', and like any verb it comes at the end and changes its ending for the person: زه یو نوی موټر غواړم (I want a new car), ته څه غواړې؟ (what do you want?), موږ ارزانه جامې غواړو (we want cheap clothes).",
+        "fact": "یو before a noun means 'a / one': یو نوی موټر = a new car.",
+        "dialogue": [
+          {
+            "sp": "A",
+            "native": "زه یو نوی موټر غواړم.",
+            "en": "I want a new car."
+          },
+          {
+            "sp": "B",
+            "native": "زما ملګری نوی تيلفون غواړي.",
+            "en": "My friend wants a new phone."
+          },
+          {
+            "sp": "A",
+            "native": "موږ ارزانه جامې غواړو.",
+            "en": "We want cheap clothes."
+          },
+          {
+            "sp": "B",
+            "native": "ته څه غواړې؟ زه اوبه غواړم.",
+            "en": "What do you want? I want water."
+          }
+        ]
+      },
+      "ps-b1-because-but": {
+        "title": "Because and But",
+        "pattern": "… ځکه چې … · … اما …",
+        "explanation": "ځکه چې means 'because' and comes before the reason, as in English: زه خوشحاله یم، ځکه چې زما کورنۍ ښه ده (I am happy because my family is good). اما means 'but': زما کور کوچنی دی، اما ښه دی (my house is small, but it is good).",
+        "fact": "A comma usually comes before ځکه چې and اما, which helps you see where the second half starts.",
+        "dialogue": [
+          {
+            "sp": "A",
+            "native": "زه خوشحاله یم، ځکه چې زما کورنۍ ښه ده.",
+            "en": "I am happy because my family is good."
+          },
+          {
+            "sp": "B",
+            "native": "زه خفه یم، ځکه چې زما ملګری ناروغ دی.",
+            "en": "I am sad because my friend is sick."
+          },
+          {
+            "sp": "A",
+            "native": "زه کار کوم، ځکه چې پیسې غواړم.",
+            "en": "I work because I want money."
+          },
+          {
+            "sp": "B",
+            "native": "زما ملګری خوشحاله دی، ځکه چې نوی کور لري.",
+            "en": "My friend is happy because he has a new house."
+          }
+        ]
+      },
+      "ps-b1-can": {
+        "title": "I Can: کولای شم",
+        "pattern": "کولای شم · کولای شې · کولای شي · کولای شو",
+        "explanation": "'Can' is کولای plus a short verb that carries the person: زه دا کولای شم (I can do this), ته دا کولای شې؟ (can you do this?), موږ دا کولای شو (we can do this). The thing you can do comes before it: زه دا کار کولای شم (I can do this work).",
+        "fact": "Notice the endings -م, -ې, -ي, -و again: they are the same person endings as in ځم, ځې, ځي, ځو.",
+        "dialogue": [
+          {
+            "sp": "A",
+            "native": "زه دا کولای شم.",
+            "en": "I can do this."
+          },
+          {
+            "sp": "B",
+            "native": "ته دا کولای شې؟",
+            "en": "Can you do this?"
+          },
+          {
+            "sp": "A",
+            "native": "زما ملګری دا کولای شي.",
+            "en": "My friend can do this."
+          },
+          {
+            "sp": "B",
+            "native": "موږ دا کولای شو.",
+            "en": "We can do this."
+          }
+        ]
+      },
+      "ps-b1p-commands": {
+        "title": "Come! Go! Don't!",
+        "pattern": "راځه! · ځه! · مه ځه!",
+        "explanation": "To tell one person to do something, use the command form: ځه! (go!), راځه! (come!). Add a place before it: کور ته ځه! (go home!), دلته راځه! (come here!). To say 'don't', put مه in front: مه ځه! (don't go!), دلته مه راځه! (don't come here!).",
+        "fact": "ځه and راځه are a pair: ځه is going away from the speaker, راځه is coming towards the speaker.",
+        "dialogue": [
+          {
+            "sp": "A",
+            "native": "راځه!",
+            "en": "Come!"
+          },
+          {
+            "sp": "B",
+            "native": "ځه!",
+            "en": "Go!"
+          },
+          {
+            "sp": "A",
+            "native": "مه راځه!",
+            "en": "Don't come!"
+          },
+          {
+            "sp": "B",
+            "native": "مه ځه!",
+            "en": "Don't go!"
           }
         ]
       }
@@ -196,9 +560,9 @@
                 "blankedEn": "___",
                 "answer": "pool",
                 "options": [
-                  "comes",
-                  "shopkeeper",
-                  "each",
+                  "clouds",
+                  "teacher",
+                  "Hello",
                   "pool"
                 ]
               },
@@ -616,10 +980,10 @@
                 "blankedEn": "___",
                 "answer": "side",
                 "options": [
-                  "able",
-                  "Thank",
+                  "bird",
+                  "places",
                   "side",
-                  "aunt"
+                  "autumn"
                 ]
               },
               {
@@ -838,9 +1202,9 @@
                 "answer": "number",
                 "options": [
                   "number",
-                  "grandfather",
-                  "daughter",
-                  "Winter"
+                  "uncle",
+                  "needs",
+                  "wise"
                 ]
               },
               {
@@ -1068,9 +1432,9 @@
                 "blankedEn": "___ you.",
                 "answer": "Thank",
                 "options": [
-                  "other",
-                  "respect",
-                  "medicine",
+                  "brother",
+                  "English",
+                  "Yesterday",
                   "Thank"
                 ]
               },
@@ -1312,9 +1676,9 @@
                 "blankedEn": "What is your ___",
                 "answer": "name",
                 "options": [
+                  "star",
+                  "Government",
                   "fire",
-                  "Because",
-                  "close",
                   "name"
                 ]
               },
@@ -1560,10 +1924,10 @@
                 "blankedEn": "I have one ___",
                 "answer": "brother",
                 "options": [
-                  "ocean",
+                  "because",
                   "brother",
-                  "places",
-                  "goes"
+                  "drink",
+                  "tree"
                 ]
               },
               {
@@ -1808,10 +2172,10 @@
                 "blankedEn": "I have one ___",
                 "answer": "friend",
                 "options": [
-                  "tree",
+                  "moon",
                   "friend",
-                  "society",
-                  "Hope"
+                  "work",
+                  "Head"
                 ]
               },
               {
@@ -2048,10 +2412,10 @@
                 "blankedEn": "The sky is ___",
                 "answer": "blue",
                 "options": [
-                  "world",
-                  "piece",
+                  "smaller",
+                  "Pashto",
                   "blue",
-                  "kitchen"
+                  "close"
                 ]
               },
               {
@@ -2287,10 +2651,10 @@
                 "blankedEn": "I have ten ___",
                 "answer": "books",
                 "options": [
-                  "clothes",
+                  "something",
                   "books",
-                  "Science",
-                  "speak"
+                  "year",
+                  "people"
                 ]
               },
               {
@@ -2531,9 +2895,9 @@
                 "answer": "school",
                 "options": [
                   "school",
-                  "fish",
-                  "it's",
-                  "year"
+                  "apples",
+                  "soul",
+                  "place"
                 ]
               },
               {
@@ -2769,9 +3133,9 @@
                 "blankedEn": "Thursday and ___",
                 "answer": "Friday",
                 "options": [
-                  "watch",
-                  "tradition",
-                  "flower",
+                  "thousand",
+                  "Fourteen",
+                  "market",
                   "Friday"
                 ]
               },
@@ -3020,10 +3384,10 @@
                 "blankedEn": "We want ___",
                 "answer": "water",
                 "options": [
-                  "trees",
-                  "Hello",
+                  "Respect",
+                  "person",
                   "water",
-                  "building"
+                  "proverb"
                 ]
               },
               {
@@ -3267,9 +3631,9 @@
                 "blankedEn": "There is a ___ in the house.",
                 "answer": "garden",
                 "options": [
-                  "weather",
-                  "land",
-                  "trees",
+                  "mountains",
+                  "most",
+                  "Respect",
                   "garden"
                 ]
               },
@@ -3509,9 +3873,9 @@
                 "answer": "hand",
                 "options": [
                   "hand",
-                  "fine",
-                  "Last",
-                  "family"
+                  "night",
+                  "color",
+                  "Monday"
                 ]
               },
               {
@@ -3751,10 +4115,10 @@
                 "blankedEn": "I want new ___",
                 "answer": "clothes",
                 "options": [
-                  "time",
-                  "fifty",
+                  "Religion",
+                  "forever",
                   "clothes",
-                  "nine"
+                  "read"
                 ]
               },
               {
@@ -3990,10 +4354,10 @@
                 "blankedEn": "It is ___",
                 "answer": "snowing",
                 "options": [
-                  "smallest",
-                  "color",
+                  "school",
+                  "lives",
                   "snowing",
-                  "number"
+                  "Nose"
                 ]
               },
               {
@@ -4221,10 +4585,10 @@
                 "blankedEn": "This is a ___",
                 "answer": "horse",
                 "options": [
-                  "friend",
+                  "train",
                   "horse",
-                  "coming",
-                  "coldest"
+                  "Fatima",
+                  "yours"
                 ]
               },
               {
@@ -4458,9 +4822,9 @@
                 "blankedEn": "I go ___",
                 "answer": "home",
                 "options": [
-                  "market",
-                  "places",
-                  "doctors",
+                  "each",
+                  "drink",
+                  "water",
                   "home"
                 ]
               },
@@ -4571,7 +4935,8 @@
                 ]
               }
             ],
-            "titleNative": "ورځنۍ کارونه"
+            "titleNative": "ورځنۍ کارونه",
+            "topicId": "ps-a1-present"
           },
           {
             "id": "ps-a1-20",
@@ -4699,9 +5064,9 @@
                 "blankedEn": "I ___ a doctor.",
                 "answer": "want",
                 "options": [
-                  "doesn't",
-                  "Value",
-                  "needs",
+                  "beautiful",
+                  "mine",
+                  "during",
                   "want"
                 ]
               },
@@ -4940,9 +5305,9 @@
                 "blankedEn": "I go to the ___",
                 "answer": "city",
                 "options": [
-                  "daughter",
-                  "give",
-                  "business",
+                  "needs",
+                  "discussion",
+                  "newspaper",
                   "city"
                 ]
               },
@@ -5178,9 +5543,9 @@
                 "answer": "city",
                 "options": [
                   "city",
-                  "days",
-                  "night",
-                  "food"
+                  "stars",
+                  "chair",
+                  "darkness"
                 ]
               },
               {
@@ -5424,10 +5789,10 @@
                 "blankedEn": "This child is ___",
                 "answer": "small",
                 "options": [
-                  "dreams",
+                  "sick",
                   "small",
-                  "Value",
-                  "House"
+                  "mine",
+                  "world"
                 ]
               },
               {
@@ -5671,9 +6036,9 @@
                 "blankedEn": "This is my maternal ___",
                 "answer": "uncle",
                 "options": [
-                  "Hand",
-                  "thousand",
-                  "star",
+                  "seven",
+                  "number",
+                  "Sunday",
                   "uncle"
                 ]
               },
@@ -5917,9 +6282,9 @@
                 "answer": "time",
                 "options": [
                   "time",
-                  "fifty",
-                  "drinks",
-                  "colder"
+                  "forever",
+                  "university",
+                  "better"
                 ]
               },
               {
@@ -6156,9 +6521,9 @@
                 "answer": "want",
                 "options": [
                   "want",
-                  "comes",
-                  "country",
-                  "dear"
+                  "clouds",
+                  "mother",
+                  "outlets"
                 ]
               },
               {
@@ -6399,9 +6764,9 @@
                 "answer": "home",
                 "options": [
                   "home",
-                  "important",
-                  "angry",
-                  "media"
+                  "it's",
+                  "chairs",
+                  "Whose"
                 ]
               },
               {
@@ -6648,9 +7013,9 @@
                 "answer": "maternal",
                 "options": [
                   "maternal",
-                  "news",
-                  "star",
-                  "truth"
+                  "colder",
+                  "Sunday",
+                  "child"
                 ]
               },
               {
@@ -6896,10 +7261,10 @@
                 "blankedEn": "My car is ___",
                 "answer": "small",
                 "options": [
-                  "live",
+                  "Eleven",
                   "small",
-                  "think",
-                  "spring"
+                  "Because",
+                  "trees"
                 ]
               },
               {
@@ -7145,9 +7510,9 @@
                 "blankedEn": "They go to the ___",
                 "answer": "city",
                 "options": [
-                  "place",
-                  "horse",
-                  "minutes",
+                  "aunt",
+                  "learns",
+                  "sells",
                   "city"
                 ]
               },
@@ -7268,7 +7633,8 @@
                 ]
               }
             ],
-            "titleNative": "چېرته ځې؟"
+            "titleNative": "چېرته ځې؟",
+            "topicId": "ps-a1-present"
           },
           {
             "id": "ps-a1-31",
@@ -7396,10 +7762,10 @@
                 "blankedEn": "Is your ___ sick?",
                 "answer": "mother",
                 "options": [
-                  "yellow",
+                  "more",
                   "mother",
-                  "Health",
-                  "moon"
+                  "Tuesday",
+                  "twenty"
                 ]
               },
               {
@@ -7631,10 +7997,10 @@
                 "blankedEn": "The ___ is big.",
                 "answer": "mountain",
                 "options": [
-                  "family",
-                  "clothes",
+                  "Monday",
+                  "something",
                   "mountain",
-                  "winter"
+                  "give"
                 ]
               },
               {
@@ -7865,9 +8231,9 @@
                 "answer": "good",
                 "options": [
                   "good",
-                  "Mountains",
-                  "don't",
-                  "chairs"
+                  "Every",
+                  "back",
+                  "airplane"
                 ]
               },
               {
@@ -8103,10 +8469,10 @@
                 "blankedEn": "Is this ___",
                 "answer": "expensive",
                 "options": [
-                  "full",
+                  "rivers",
                   "expensive",
-                  "Knowledge",
-                  "restaurant"
+                  "friends",
+                  "country"
                 ]
               },
               {
@@ -8346,10 +8712,10 @@
                 "blankedEn": "We want ___",
                 "answer": "help",
                 "options": [
-                  "winter",
+                  "give",
                   "help",
-                  "stones",
-                  "ninety"
+                  "nurse",
+                  "minute"
                 ]
               },
               {
@@ -8595,9 +8961,9 @@
                 "blankedEn": "Spring is my ___",
                 "answer": "season",
                 "options": [
-                  "Winter",
-                  "year",
-                  "money",
+                  "wise",
+                  "place",
+                  "Today",
                   "season"
                 ]
               },
@@ -8873,9 +9239,9 @@
                 "answer": "family",
                 "options": [
                   "family",
-                  "river",
-                  "brother",
-                  "windy"
+                  "sunny",
+                  "friend",
+                  "Fifty"
                 ]
               },
               {
@@ -9218,7 +9584,8 @@
                 ]
               }
             ],
-            "titleNative": "پوښتنې"
+            "titleNative": "پوښتنې",
+            "topicId": "ps-a1-questions"
           },
           {
             "id": "ps-a1-39",
@@ -9383,9 +9750,9 @@
                 "answer": "school",
                 "options": [
                   "school",
-                  "community",
-                  "discussion",
-                  "life"
+                  "ninety",
+                  "young",
+                  "Music"
                 ]
               },
               {
@@ -9523,7 +9890,8 @@
                 ]
               }
             ],
-            "titleNative": "هو او نه"
+            "titleNative": "هو او نه",
+            "topicId": "ps-a1-tobe"
           },
           {
             "id": "ps-a1-40",
@@ -9675,10 +10043,10 @@
                 "blankedEn": "Your grandmother and grandfather are ___",
                 "answer": "good",
                 "options": [
-                  "things",
+                  "patience",
                   "good",
-                  "newspaper",
-                  "music"
+                  "handsome",
+                  "nose"
                 ]
               },
               {
@@ -9935,9 +10303,9 @@
                 "answer": "children",
                 "options": [
                   "children",
-                  "think",
-                  "bicycle",
-                  "Yesterday"
+                  "Because",
+                  "land",
+                  "raining"
                 ]
               },
               {
@@ -10190,9 +10558,9 @@
                 "answer": "work",
                 "options": [
                   "work",
-                  "Justice",
-                  "ours",
-                  "Fast"
+                  "bigger",
+                  "helps",
+                  "good"
                 ]
               },
               {
@@ -10440,9 +10808,9 @@
                 "blankedEn": "This ___ is old.",
                 "answer": "tree",
                 "options": [
-                  "books",
-                  "colder",
-                  "newer",
+                  "together",
+                  "better",
+                  "doctor",
                   "tree"
                 ]
               },
@@ -10693,10 +11061,10 @@
                 "blankedEn": "There is a ___ in my house.",
                 "answer": "book",
                 "options": [
-                  "house",
-                  "short",
+                  "hospital",
+                  "Autumn",
                   "book",
-                  "pages"
+                  "medicine"
                 ]
               },
               {
@@ -10956,10 +11324,10 @@
                 "blankedEn": "___ I go to the market.",
                 "answer": "Tomorrow",
                 "options": [
-                  "little",
+                  "dream",
                   "Tomorrow",
-                  "lies",
-                  "bigger"
+                  "driver",
+                  "Fast"
                 ]
               },
               {
@@ -11207,9 +11575,9 @@
                 "blankedEn": "This is my ___ Ahmad.",
                 "answer": "friend",
                 "options": [
-                  "Book",
-                  "person",
-                  "sixty",
+                  "road",
+                  "health",
+                  "body",
                   "friend"
                 ]
               },
@@ -11480,9 +11848,9 @@
                 "blankedEn": "My son is ___ My daughter is good.",
                 "answer": "good",
                 "options": [
-                  "number",
-                  "tomorrow",
-                  "knowledge",
+                  "Nose",
+                  "shopkeeper",
+                  "Spring",
                   "good"
                 ]
               },
@@ -11757,10 +12125,10 @@
                 "blankedEn": "The sky is ___ the sun is out.",
                 "answer": "blue",
                 "options": [
-                  "twenty",
-                  "Monday",
+                  "Thank",
+                  "sixteen",
                   "blue",
-                  "culture"
+                  "cheapest"
                 ]
               },
               {
@@ -12020,10 +12388,10 @@
                 "blankedEn": "I go to the market ___",
                 "answer": "tomorrow",
                 "options": [
-                  "tooth",
-                  "bird",
+                  "before",
+                  "piece",
                   "tomorrow",
-                  "together"
+                  "bicycle"
                 ]
               },
               {
@@ -12293,10 +12661,10 @@
                 "blankedEn": "I read a book and eat food ___ day.",
                 "answer": "every",
                 "options": [
-                  "coldest",
-                  "Head",
+                  "yours",
+                  "Tomorrow",
                   "every",
-                  "good"
+                  "room"
                 ]
               },
               {
@@ -12574,9 +12942,9 @@
                 "blankedEn": "Do you have ___ Yes, I have money.",
                 "answer": "money",
                 "options": [
-                  "drink",
-                  "restaurant",
-                  "speak",
+                  "thirty",
+                  "country",
+                  "people",
                   "money"
                 ]
               },
@@ -12855,9 +13223,9 @@
                 "blankedEn": "I go to ___ every day, I read a book.",
                 "answer": "school",
                 "options": [
-                  "goes",
-                  "pages",
-                  "Tuesday",
+                  "tree",
+                  "medicine",
+                  "Work",
                   "school"
                 ]
               },
@@ -13127,9 +13495,9 @@
                 "answer": "sick",
                 "options": [
                   "sick",
-                  "outlets",
-                  "nineteen",
-                  "brave"
+                  "from",
+                  "farmer",
+                  "door"
                 ]
               },
               {
@@ -13242,7 +13610,7 @@
               }
             ],
             "titleNative": "پرون",
-            "topicId": "past-copula"
+            "topicId": "ps-a2-was"
           },
           {
             "id": "ps-a2-2",
@@ -13372,9 +13740,9 @@
                 "blankedEn": "I was sick ___",
                 "answer": "yesterday",
                 "options": [
-                  "house",
-                  "Culture",
-                  "Education",
+                  "hospital",
+                  "mountain",
+                  "angry",
                   "yesterday"
                 ]
               },
@@ -13487,7 +13855,8 @@
                 ]
               }
             ],
-            "titleNative": "تېر وخت"
+            "titleNative": "تېر وخت",
+            "topicId": "ps-a2-was"
           },
           {
             "id": "ps-a2-3",
@@ -13613,10 +13982,10 @@
                 "blankedEn": "This was my ___",
                 "answer": "book",
                 "options": [
-                  "road",
+                  "Media",
                   "book",
-                  "deaf",
-                  "water"
+                  "table",
+                  "little"
                 ]
               },
               {
@@ -13726,7 +14095,8 @@
                 ]
               }
             ],
-            "titleNative": "ګرامر: و او وه"
+            "titleNative": "ګرامر: و او وه",
+            "topicId": "ps-a2-was"
           },
           {
             "id": "ps-a2-4",
@@ -13868,10 +14238,10 @@
                 "blankedEn": "My ___ was here last week.",
                 "answer": "aunt",
                 "options": [
-                  "nurse",
-                  "today",
+                  "season",
+                  "every",
                   "aunt",
-                  "Mouth"
+                  "Truth"
                 ]
               },
               {
@@ -14151,10 +14521,10 @@
                 "blankedEn": "This mountain is big, this tree is ___",
                 "answer": "small",
                 "options": [
-                  "coming",
-                  "many",
+                  "Fatima",
+                  "mouth",
                   "small",
-                  "knowledge"
+                  "Spring"
                 ]
               },
               {
@@ -14451,9 +14821,9 @@
                 "answer": "school",
                 "options": [
                   "school",
+                  "daughter",
                   "four",
-                  "small",
-                  "lots"
+                  "spring"
                 ]
               },
               {
@@ -14720,9 +15090,9 @@
                 "answer": "work",
                 "options": [
                   "work",
-                  "cold",
-                  "Every",
-                  "more"
+                  "restaurant",
+                  "stones",
+                  "Mountains"
                 ]
               },
               {
@@ -14999,10 +15369,10 @@
                 "blankedEn": "My friend is a ___ he works.",
                 "answer": "doctor",
                 "options": [
-                  "Thank",
+                  "places",
                   "doctor",
-                  "yellow",
-                  "Courage"
+                  "more",
+                  "Ahmad"
                 ]
               },
               {
@@ -15266,10 +15636,10 @@
                 "blankedEn": "There are one thousand ___ here.",
                 "answer": "children",
                 "options": [
-                  "garden",
+                  "vegetables",
                   "children",
-                  "much",
-                  "stones"
+                  "true",
+                  "nurse"
                 ]
               },
               {
@@ -15541,9 +15911,9 @@
                 "blankedEn": "This is my ___ she is small.",
                 "answer": "sister",
                 "options": [
+                  "books",
+                  "back",
                   "city",
-                  "don't",
-                  "body",
                   "sister"
                 ]
               },
@@ -15824,9 +16194,9 @@
                 "blankedEn": "Before I was ___ now I am well.",
                 "answer": "sick",
                 "options": [
-                  "hand",
-                  "village",
-                  "well",
+                  "fear",
+                  "tooth",
+                  "Internet",
                   "sick"
                 ]
               },
@@ -16115,10 +16485,10 @@
                 "blankedEn": "My father is a doctor, he works ___ day.",
                 "answer": "every",
                 "options": [
-                  "phone",
-                  "darkness",
+                  "wind",
+                  "Patience",
                   "every",
-                  "building"
+                  "proverb"
                 ]
               },
               {
@@ -16388,9 +16758,9 @@
                 "blankedEn": "Our family speaks ___",
                 "answer": "Pashto",
                 "options": [
-                  "much",
-                  "courage",
-                  "most",
+                  "true",
+                  "After",
+                  "father",
                   "Pashto"
                 ]
               },
@@ -16637,10 +17007,10 @@
                 "blankedEn": "We are at the ___",
                 "answer": "restaurant",
                 "options": [
-                  "wisdom",
-                  "knowledge",
+                  "truth",
+                  "Spring",
                   "restaurant",
-                  "learns"
+                  "Fire"
                 ]
               },
               {
@@ -16914,10 +17284,10 @@
                 "blankedEn": "Is your ___ big or small?",
                 "answer": "room",
                 "options": [
-                  "sells",
-                  "sunny",
+                  "meat",
+                  "eight",
                   "room",
-                  "handsome"
+                  "learning"
                 ]
               },
               {
@@ -17444,10 +17814,10 @@
                 "blankedEn": "My father is a ___ he works.",
                 "answer": "doctor",
                 "options": [
-                  "fire",
+                  "star",
                   "doctor",
-                  "Tomorrow",
-                  "forest"
+                  "coldest",
+                  "closest"
                 ]
               },
               {
@@ -17725,10 +18095,10 @@
                 "blankedEn": "I am sick, I go to the ___",
                 "answer": "doctor",
                 "options": [
-                  "stars",
-                  "small",
+                  "Justice",
+                  "four",
                   "doctor",
-                  "Courage"
+                  "Ahmad"
                 ]
               },
               {
@@ -17999,9 +18369,9 @@
                 "answer": "raining",
                 "options": [
                   "raining",
-                  "hundred",
-                  "Fifty",
-                  "thirty"
+                  "religion",
+                  "wants",
+                  "cities"
                 ]
               },
               {
@@ -18251,10 +18621,10 @@
                 "blankedEn": "The sky is ___ the tree is green.",
                 "answer": "blue",
                 "options": [
-                  "Twenty",
+                  "Family",
                   "blue",
-                  "because",
-                  "nose"
+                  "neighbor",
+                  "Summer"
                 ]
               },
               {
@@ -18510,10 +18880,10 @@
                 "blankedEn": "These clothes are ___",
                 "answer": "yours",
                 "options": [
-                  "aunt",
                   "autumn",
+                  "both",
                   "yours",
-                  "university"
+                  "It's"
                 ]
               },
               {
@@ -18635,7 +19005,8 @@
                 ]
               }
             ],
-            "titleNative": "د چا دی؟"
+            "titleNative": "د چا دی؟",
+            "topicId": "ps-a2-possession"
           },
           {
             "id": "ps-a2-22",
@@ -18789,9 +19160,9 @@
                 "blankedEn": "This ___ is mine, this car is yours.",
                 "answer": "book",
                 "options": [
-                  "Winter",
-                  "yellow",
-                  "words",
+                  "wise",
+                  "more",
+                  "Dari",
                   "book"
                 ]
               },
@@ -19044,10 +19415,10 @@
                 "blankedEn": "This is a ___",
                 "answer": "window",
                 "options": [
-                  "cheaper",
+                  "home",
                   "window",
-                  "Thank",
-                  "Cheap"
+                  "places",
+                  "expensive"
                 ]
               },
               {
@@ -19352,9 +19723,9 @@
                 "answer": "door",
                 "options": [
                   "door",
-                  "speaks",
-                  "clothes",
-                  "Last"
+                  "Afghanistan",
+                  "something",
+                  "color"
                 ]
               },
               {
@@ -19610,10 +19981,10 @@
                 "blankedEn": "We learn at ___",
                 "answer": "school",
                 "options": [
-                  "wind",
-                  "cold",
+                  "going",
+                  "restaurant",
                   "school",
-                  "sees"
+                  "music"
                 ]
               },
               {
@@ -19883,10 +20254,10 @@
                 "blankedEn": "___ is Thursday, I go to the market.",
                 "answer": "Today",
                 "options": [
-                  "friends",
-                  "cheaper",
+                  "weather",
+                  "home",
                   "Today",
-                  "body"
+                  "city"
                 ]
               },
               {
@@ -20173,9 +20544,9 @@
                 "answer": "Monday",
                 "options": [
                   "Monday",
-                  "study",
-                  "word",
-                  "biggest"
+                  "hopes",
+                  "Hand",
+                  "Wednesday"
                 ]
               },
               {
@@ -20427,9 +20798,9 @@
                 "blankedEn": "The ___ is here.",
                 "answer": "fish",
                 "options": [
-                  "best",
-                  "expensive",
-                  "business",
+                  "working",
+                  "Seven",
+                  "newspaper",
                   "fish"
                 ]
               },
@@ -20694,9 +21065,9 @@
                 "blankedEn": "They were ___ to school.",
                 "answer": "going",
                 "options": [
-                  "honor",
-                  "studies",
-                  "Hello",
+                  "eleven",
+                  "seventy",
+                  "person",
                   "going"
                 ]
               },
@@ -20808,7 +21179,7 @@
               }
             ],
             "titleNative": "سفر",
-            "topicId": "imperfective-past"
+            "topicId": "ps-a2-going"
           },
           {
             "id": "ps-a2-30",
@@ -20952,10 +21323,10 @@
                 "blankedEn": "___ night the weather was cold.",
                 "answer": "Last",
                 "options": [
-                  "Fourteen",
+                  "Success",
                   "Last",
-                  "always",
-                  "closest"
+                  "brave",
+                  "eats"
                 ]
               },
               {
@@ -21213,10 +21584,10 @@
                 "blankedEn": "Yesterday I was ___ to the market.",
                 "answer": "going",
                 "options": [
-                  "pages",
+                  "medicine",
                   "going",
-                  "Eleven",
-                  "better"
+                  "live",
+                  "cheap"
                 ]
               },
               {
@@ -21478,10 +21849,10 @@
                 "blankedEn": "Is this dog ___ or slow?",
                 "answer": "fast",
                 "options": [
-                  "Monday",
-                  "other",
+                  "sixteen",
+                  "brother",
                   "fast",
-                  "Education"
+                  "angry"
                 ]
               },
               {
@@ -21980,10 +22351,10 @@
                 "blankedEn": "This food is ___",
                 "answer": "good",
                 "options": [
-                  "ocean",
+                  "because",
                   "good",
-                  "Success",
-                  "Autumn"
+                  "lots",
+                  "hundred"
                 ]
               },
               {
@@ -22251,10 +22622,10 @@
                 "blankedEn": "My ___ will go to the market.",
                 "answer": "friend",
                 "options": [
-                  "education",
-                  "pages",
+                  "help",
+                  "medicine",
                   "friend",
-                  "tradition"
+                  "Fourteen"
                 ]
               },
               {
@@ -22369,7 +22740,7 @@
               }
             ],
             "titleNative": "به",
-            "topicId": "future-ba"
+            "topicId": "ps-a2-future"
           },
           {
             "id": "ps-a2-36",
@@ -22517,10 +22888,10 @@
                 "blankedEn": "Will you go to the ___ or home?",
                 "answer": "market",
                 "options": [
-                  "truth",
-                  "apples",
+                  "child",
+                  "nineteen",
                   "market",
-                  "bravest"
+                  "respect"
                 ]
               },
               {
@@ -22638,7 +23009,8 @@
                 ]
               }
             ],
-            "titleNative": "بیاکتنه: به"
+            "titleNative": "بیاکتنه: به",
+            "topicId": "ps-a2-future"
           },
           {
             "id": "ps-a2-37",
@@ -22772,9 +23144,9 @@
                 "blankedEn": "I ___ a letter.",
                 "answer": "read",
                 "options": [
-                  "Health",
-                  "head",
-                  "cheapest",
+                  "Tuesday",
+                  "doesn't",
+                  "honor",
                   "read"
                 ]
               },
@@ -23071,9 +23443,9 @@
                 "blankedEn": "I will go to the ___ will you also go?",
                 "answer": "market",
                 "options": [
-                  "good",
-                  "coldest",
-                  "internet",
+                  "room",
+                  "yours",
+                  "education",
                   "market"
                 ]
               },
@@ -23361,9 +23733,9 @@
                 "answer": "mountain",
                 "options": [
                   "mountain",
-                  "chairs",
-                  "Eleven",
-                  "Twenty"
+                  "airplane",
+                  "live",
+                  "Family"
                 ]
               },
               {
@@ -23498,7 +23870,7 @@
               }
             ],
             "titleNative": "پرتله",
-            "topicId": "tar-comparative"
+            "topicId": "ps-a2-comparison"
           },
           {
             "id": "ps-a2-40",
@@ -23661,9 +24033,9 @@
                 "answer": "much",
                 "options": [
                   "much",
-                  "summer",
-                  "spring",
-                  "smallest"
+                  "black",
+                  "trees",
+                  "school"
                 ]
               },
               {
@@ -23797,7 +24169,8 @@
                 ]
               }
             ],
-            "titleNative": "بیاکتنه"
+            "titleNative": "بیاکتنه",
+            "topicId": "ps-a2-comparison"
           },
           {
             "id": "ps-a2-41",
@@ -23931,10 +24304,10 @@
                 "blankedEn": "Are these shoes ___ or mine?",
                 "answer": "yours",
                 "options": [
-                  "during",
+                  "Health",
                   "yours",
-                  "three",
-                  "speak"
+                  "window",
+                  "people"
                 ]
               },
               {
@@ -24208,10 +24581,10 @@
                 "blankedEn": "My house is ___ bigger than your house.",
                 "answer": "much",
                 "options": [
-                  "sixteen",
-                  "neighbor",
+                  "wisdom",
+                  "newer",
                   "much",
-                  "yours"
+                  "Today's"
                 ]
               },
               {
@@ -24487,9 +24860,9 @@
                 "blankedEn": "What do you ___? I want water.",
                 "answer": "want",
                 "options": [
-                  "fever",
-                  "society",
-                  "driver",
+                  "days",
+                  "work",
+                  "Cheap",
                   "want"
                 ]
               },
@@ -24608,7 +24981,8 @@
                 ]
               }
             ],
-            "titleNative": "غوښتنې"
+            "titleNative": "غوښتنې",
+            "topicId": "ps-a2-want"
           },
           {
             "id": "ps-a2-44",
@@ -24752,9 +25126,9 @@
                 "blankedEn": "Summer is ___ hotter than winter.",
                 "answer": "much",
                 "options": [
-                  "home",
-                  "it's",
-                  "Truth",
+                  "selling",
+                  "soul",
+                  "don't",
                   "much"
                 ]
               },
@@ -25038,9 +25412,9 @@
                 "answer": "books",
                 "options": [
                   "books",
-                  "community",
-                  "expensive",
-                  "opinion"
+                  "ninety",
+                  "Seven",
+                  "Honor"
                 ]
               },
               {
@@ -25168,7 +25542,8 @@
                 ]
               }
             ],
-            "titleNative": "زما شیان"
+            "titleNative": "زما شیان",
+            "topicId": "ps-a2-possession"
           },
           {
             "id": "ps-a2-46",
@@ -25310,10 +25685,10 @@
                 "blankedEn": "There are a hundred ___ here, a thousand books there.",
                 "answer": "children",
                 "options": [
-                  "speak",
+                  "people",
                   "children",
-                  "Happy",
-                  "Internet"
+                  "news",
+                  "dear"
                 ]
               },
               {
@@ -25588,9 +25963,9 @@
                 "answer": "going",
                 "options": [
                   "going",
-                  "eleven",
-                  "discuss",
-                  "close"
+                  "dreams",
+                  "children",
+                  "fire"
                 ]
               },
               {
@@ -25855,9 +26230,9 @@
                 "answer": "room",
                 "options": [
                   "room",
-                  "from",
-                  "doctors",
-                  "each"
+                  "comes",
+                  "water",
+                  "Hello"
                 ]
               },
               {
@@ -26135,9 +26510,9 @@
                 "blankedEn": "Do you ___ or go to school?",
                 "answer": "work",
                 "options": [
-                  "from",
-                  "garden",
-                  "study",
+                  "comes",
+                  "vegetables",
+                  "hopes",
                   "work"
                 ]
               },
@@ -26443,9 +26818,9 @@
                 "answer": "restaurant",
                 "options": [
                   "restaurant",
-                  "come",
-                  "coldest",
-                  "door"
+                  "earth",
+                  "yours",
+                  "other"
                 ]
               },
               {
@@ -26719,9 +27094,9 @@
                 "blankedEn": "We were ___ to the market yesterday.",
                 "answer": "going",
                 "options": [
-                  "It's",
-                  "work",
-                  "it's",
+                  "culture",
+                  "Peace",
+                  "soul",
                   "going"
                 ]
               },
@@ -27003,9 +27378,9 @@
                 "answer": "house",
                 "options": [
                   "house",
-                  "coming",
-                  "days",
-                  "rainy"
+                  "Fatima",
+                  "stars",
+                  "world"
                 ]
               },
               {
@@ -27541,10 +27916,10 @@
                 "blankedEn": "Is your brother ___ or sad?",
                 "answer": "happy",
                 "options": [
-                  "raining",
+                  "success",
                   "happy",
-                  "justice",
-                  "music"
+                  "phone",
+                  "nose"
                 ]
               },
               {
@@ -27792,9 +28167,9 @@
                 "blankedEn": "What is your ___",
                 "answer": "country",
                 "options": [
-                  "good",
-                  "Winter",
-                  "give",
+                  "room",
+                  "wise",
+                  "discussion",
                   "country"
                 ]
               },
@@ -28067,9 +28442,9 @@
                 "blankedEn": "Are there ___ people in your city?",
                 "answer": "many",
                 "options": [
-                  "fear",
-                  "tooth",
-                  "Culture",
+                  "tradition",
+                  "before",
+                  "mountain",
                   "many"
                 ]
               },
@@ -28329,9 +28704,9 @@
                 "answer": "forest",
                 "options": [
                   "forest",
-                  "bird",
-                  "paternal",
-                  "Because"
+                  "piece",
+                  "Saturday",
+                  "Government"
                 ]
               },
               {
@@ -28580,9 +28955,9 @@
                 "answer": "sports",
                 "options": [
                   "sports",
-                  "fast",
-                  "true",
-                  "Patience"
+                  "Come",
+                  "foot",
+                  "technology"
                 ]
               },
               {
@@ -28867,9 +29242,9 @@
                 "answer": "because",
                 "options": [
                   "because",
-                  "profession",
-                  "it's",
-                  "earth"
+                  "reads",
+                  "soul",
+                  "woman"
                 ]
               },
               {
@@ -29004,7 +29379,7 @@
               }
             ],
             "titleNative": "ځکه چې",
-            "topicId": "because-clause"
+            "topicId": "ps-b1-because-but"
           },
           {
             "id": "ps-b1-8",
@@ -29156,10 +29531,10 @@
                 "blankedEn": "I think that ___ is a good language.",
                 "answer": "Pashto",
                 "options": [
-                  "daughter",
-                  "Fast",
+                  "needs",
+                  "good",
                   "Pashto",
-                  "Wednesday"
+                  "snowing"
                 ]
               },
               {
@@ -29419,9 +29794,9 @@
                 "blankedEn": "This book is ___",
                 "answer": "important",
                 "options": [
-                  "ocean",
-                  "Value",
-                  "true",
+                  "because",
+                  "mine",
+                  "foot",
                   "important"
                 ]
               },
@@ -29700,9 +30075,9 @@
                 "blankedEn": "My ___ thinks that school is important.",
                 "answer": "friend",
                 "options": [
-                  "city",
-                  "culture",
-                  "discuss",
+                  "books",
+                  "cheapest",
+                  "children",
                   "friend"
                 ]
               },
@@ -29843,7 +30218,8 @@
                 ]
               }
             ],
-            "titleNative": "بیاکتنه"
+            "titleNative": "بیاکتنه",
+            "topicId": "ps-b1-because-but"
           },
           {
             "id": "ps-b1-11",
@@ -29975,10 +30351,10 @@
                 "blankedEn": "My country has good ___",
                 "answer": "history",
                 "options": [
-                  "Twenty",
+                  "Family",
                   "history",
-                  "Brother",
-                  "friends"
+                  "gives",
+                  "weather"
                 ]
               },
               {
@@ -30254,9 +30630,9 @@
                 "blankedEn": "Music is good to me, ___ is also good to me.",
                 "answer": "sports",
                 "options": [
-                  "cheapest",
-                  "House",
-                  "want",
+                  "honor",
+                  "world",
+                  "name",
                   "sports"
                 ]
               },
@@ -30515,9 +30891,9 @@
                 "blankedEn": "Art is ___",
                 "answer": "important",
                 "options": [
-                  "success",
-                  "education",
-                  "more",
+                  "always",
+                  "help",
+                  "Mountains",
                   "important"
                 ]
               },
@@ -30799,9 +31175,9 @@
                 "answer": "peace",
                 "options": [
                   "peace",
-                  "sees",
-                  "Happy",
-                  "both"
+                  "music",
+                  "news",
+                  "yesterday"
                 ]
               },
               {
@@ -31063,9 +31439,9 @@
                 "blankedEn": "My ___ is new.",
                 "answer": "computer",
                 "options": [
-                  "After",
-                  "thinks",
-                  "always",
+                  "Book",
+                  "tomorrow",
+                  "brave",
                   "computer"
                 ]
               },
@@ -31357,9 +31733,9 @@
                 "answer": "important",
                 "options": [
                   "important",
-                  "wind",
-                  "drink",
-                  "Dari"
+                  "going",
+                  "thirty",
+                  "eyes"
                 ]
               },
               {
@@ -31619,10 +31995,10 @@
                 "blankedEn": "I think that ___ is important.",
                 "answer": "culture",
                 "options": [
-                  "summer",
+                  "black",
                   "culture",
-                  "Pashto",
-                  "star"
+                  "fish",
+                  "Sunday"
                 ]
               },
               {
@@ -31904,10 +32280,10 @@
                 "blankedEn": "Peace and health are both ___",
                 "answer": "important",
                 "options": [
-                  "hand",
-                  "rivers",
+                  "fear",
+                  "finger",
                   "important",
-                  "health"
+                  "Science"
                 ]
               },
               {
@@ -32182,10 +32558,10 @@
                 "blankedEn": "My ___ is the biggest.",
                 "answer": "house",
                 "options": [
-                  "hopes",
+                  "grandfather",
                   "house",
-                  "fast",
-                  "profession"
+                  "Come",
+                  "reads"
                 ]
               },
               {
@@ -32310,7 +32686,7 @@
               }
             ],
             "titleNative": "تر ټولو ښه",
-            "topicId": "superlative"
+            "topicId": "ps-a2-comparison"
           },
           {
             "id": "ps-b1-20",
@@ -32465,9 +32841,9 @@
                 "answer": "good",
                 "options": [
                   "good",
-                  "eleven",
-                  "Knowledge",
-                  "expensive"
+                  "dreams",
+                  "friends",
+                  "Seven"
                 ]
               },
               {
@@ -32599,7 +32975,8 @@
                 ]
               }
             ],
-            "titleNative": "اما"
+            "titleNative": "اما",
+            "topicId": "ps-b1-because-but"
           },
           {
             "id": "ps-b1-21",
@@ -32841,7 +33218,7 @@
               }
             ],
             "titleNative": "کولای شم",
-            "topicId": "ability-modal"
+            "topicId": "ps-b1-can"
           },
           {
             "id": "ps-b1-22",
@@ -33009,10 +33386,10 @@
                 "blankedEn": "We can do this ___ it is important.",
                 "answer": "because",
                 "options": [
-                  "nature",
+                  "sports",
                   "because",
-                  "journey",
-                  "selling"
+                  "full",
+                  "hope"
                 ]
               },
               {
@@ -33146,7 +33523,8 @@
                 ]
               }
             ],
-            "titleNative": "بیاکتنه"
+            "titleNative": "بیاکتنه",
+            "topicId": "ps-b1-can"
           },
           {
             "id": "ps-b1-23",
@@ -33274,10 +33652,10 @@
                 "blankedEn": "I want ___",
                 "answer": "medicine",
                 "options": [
-                  "life",
-                  "white",
+                  "Music",
+                  "hungry",
                   "medicine",
-                  "Respect"
+                  "money"
                 ]
               },
               {
@@ -33560,9 +33938,9 @@
                 "answer": "important",
                 "options": [
                   "important",
-                  "Technology",
-                  "Success",
-                  "light"
+                  "able",
+                  "lots",
+                  "business"
                 ]
               },
               {
@@ -33819,9 +34197,9 @@
                 "answer": "important",
                 "options": [
                   "important",
-                  "Good",
-                  "village",
-                  "Knowledge"
+                  "thinks",
+                  "tooth",
+                  "friends"
                 ]
               },
               {
@@ -34101,10 +34479,10 @@
                 "blankedEn": "My university is much ___ than your university.",
                 "answer": "bigger",
                 "options": [
-                  "each",
-                  "true",
+                  "Hello",
+                  "foot",
                   "bigger",
-                  "fifteen"
+                  "garden"
                 ]
               },
               {
@@ -34617,9 +34995,9 @@
                 "answer": "house",
                 "options": [
                   "house",
-                  "sixteen",
-                  "because",
-                  "live"
+                  "wisdom",
+                  "neighbor",
+                  "Eleven"
                 ]
               },
               {
@@ -34739,7 +35117,8 @@
                 ]
               }
             ],
-            "titleNative": "بیاکتنه"
+            "titleNative": "بیاکتنه",
+            "topicId": "ps-b1-can"
           },
           {
             "id": "ps-b1-29",
@@ -34867,10 +35246,10 @@
                 "blankedEn": "We are ___ to your house.",
                 "answer": "coming",
                 "options": [
-                  "handsome",
+                  "learning",
                   "coming",
-                  "dark",
-                  "discuss"
+                  "shoes",
+                  "children"
                 ]
               },
               {
@@ -35132,9 +35511,9 @@
                 "answer": "come",
                 "options": [
                   "come",
-                  "before",
-                  "tree",
-                  "places"
+                  "Education",
+                  "moon",
+                  "drink"
                 ]
               },
               {
@@ -35440,10 +35819,10 @@
                 "blankedEn": "We go to the ___ we come back tomorrow.",
                 "answer": "city",
                 "options": [
-                  "darkness",
+                  "Patience",
                   "city",
-                  "stone",
-                  "news"
+                  "works",
+                  "colder"
                 ]
               },
               {
@@ -35720,9 +36099,9 @@
                 "answer": "think",
                 "options": [
                   "think",
-                  "coldest",
-                  "patience",
-                  "true"
+                  "yours",
+                  "Eighty",
+                  "foot"
                 ]
               },
               {
@@ -35972,10 +36351,10 @@
                 "blankedEn": "I see ___",
                 "answer": "news",
                 "options": [
-                  "Media",
+                  "opinion",
                   "news",
-                  "bicycle",
-                  "learning"
+                  "land",
+                  "Mouth"
                 ]
               },
               {
@@ -36235,10 +36614,10 @@
                 "blankedEn": "My friend ___ on the internet.",
                 "answer": "works",
                 "options": [
-                  "hopes",
-                  "friends",
+                  "grandfather",
+                  "weather",
                   "works",
-                  "expensive"
+                  "Seven"
                 ]
               },
               {
@@ -36486,10 +36865,10 @@
                 "blankedEn": "I want a ___",
                 "answer": "business",
                 "options": [
-                  "news",
+                  "colder",
                   "business",
-                  "society",
-                  "sunny"
+                  "work",
+                  "eight"
                 ]
               },
               {
@@ -36776,9 +37155,9 @@
                 "answer": "father",
                 "options": [
                   "father",
-                  "watch",
-                  "health",
-                  "Dari"
+                  "thousand",
+                  "Science",
+                  "eyes"
                 ]
               },
               {
@@ -37044,10 +37423,10 @@
                 "blankedEn": "Religion is ___ in my country.",
                 "answer": "important",
                 "options": [
-                  "brother",
+                  "friend",
                   "important",
-                  "books",
-                  "pages"
+                  "together",
+                  "medicine"
                 ]
               },
               {
@@ -37323,10 +37702,10 @@
                 "blankedEn": "My country has a ___ government.",
                 "answer": "good",
                 "options": [
-                  "nature",
-                  "society",
+                  "sports",
+                  "work",
                   "good",
-                  "Family"
+                  "letter"
                 ]
               },
               {
@@ -37627,9 +38006,9 @@
                 "answer": "because",
                 "options": [
                   "because",
-                  "bigger",
-                  "needs",
-                  "faster"
+                  "Fast",
+                  "during",
+                  "best"
                 ]
               },
               {
@@ -37951,10 +38330,10 @@
                 "blankedEn": "What do you think? I think ___ is important.",
                 "answer": "health",
                 "options": [
-                  "Come",
+                  "Value",
                   "health",
-                  "Thank",
-                  "House"
+                  "places",
+                  "world"
                 ]
               },
               {
@@ -38240,9 +38619,9 @@
                 "blankedEn": "We go there, they ___ here.",
                 "answer": "come",
                 "options": [
-                  "going",
-                  "young",
-                  "opinion",
+                  "studies",
+                  "dark",
+                  "Honor",
                   "come"
                 ]
               },
@@ -38491,10 +38870,10 @@
                 "blankedEn": "Peace, art, ___ history.",
                 "answer": "science",
                 "options": [
-                  "discuss",
-                  "near",
+                  "children",
+                  "many",
                   "science",
-                  "faster"
+                  "best"
                 ]
               },
               {
@@ -38780,10 +39159,10 @@
                 "blankedEn": "___ I was sick.",
                 "answer": "Yesterday",
                 "options": [
-                  "proverb",
+                  "Four",
                   "Yesterday",
-                  "Don't",
-                  "earth"
+                  "fifteen",
+                  "woman"
                 ]
               },
               {
@@ -39047,10 +39426,10 @@
                 "blankedEn": "This is the ___",
                 "answer": "best",
                 "options": [
-                  "Hand",
+                  "seven",
                   "best",
-                  "comes",
-                  "phone"
+                  "clouds",
+                  "wind"
                 ]
               },
               {
@@ -39338,10 +39717,10 @@
                 "blankedEn": "Which one is this? ___ is this?",
                 "answer": "Whose",
                 "options": [
-                  "fruit",
+                  "knowledge",
                   "Whose",
-                  "language",
-                  "learning"
+                  "green",
+                  "Mouth"
                 ]
               },
               {
@@ -39615,9 +39994,9 @@
                 "blankedEn": "My country is the ___",
                 "answer": "best",
                 "options": [
-                  "mother",
-                  "raining",
-                  "mine",
+                  "time",
+                  "success",
+                  "learn",
                   "best"
                 ]
               },
@@ -39884,10 +40263,10 @@
                 "blankedEn": "I am ___ science and history.",
                 "answer": "learning",
                 "options": [
-                  "daughter",
+                  "needs",
                   "learning",
-                  "summer",
-                  "five"
+                  "black",
+                  "discusses"
                 ]
               },
               {
@@ -40183,10 +40562,10 @@
                 "blankedEn": "My village and my ___ are both in my country.",
                 "answer": "city",
                 "options": [
-                  "Brother",
+                  "gives",
                   "city",
-                  "things",
-                  "neighbors"
+                  "patience",
+                  "white"
                 ]
               },
               {
@@ -40494,10 +40873,10 @@
                 "blankedEn": "I work, learn, and do sports ___ day.",
                 "answer": "every",
                 "options": [
-                  "clothes",
-                  "media",
+                  "something",
+                  "Whose",
                   "every",
-                  "computer"
+                  "winter"
                 ]
               },
               {
@@ -40802,9 +41181,9 @@
                 "answer": "country",
                 "options": [
                   "country",
-                  "four",
-                  "near",
-                  "mine"
+                  "daughter",
+                  "many",
+                  "learn"
                 ]
               },
               {
@@ -41071,9 +41450,9 @@
                 "answer": "Don't",
                 "options": [
                   "Don't",
-                  "happy",
-                  "yours",
-                  "moon"
+                  "hour",
+                  "Today's",
+                  "twenty"
                 ]
               },
               {
@@ -41174,7 +41553,7 @@
               }
             ],
             "titleNative": "راځه!",
-            "topicId": "imperative-mood"
+            "topicId": "ps-b1p-commands"
           },
           {
             "id": "ps-b1plus-2",
@@ -41298,10 +41677,10 @@
                 "blankedEn": "___ to my house!",
                 "answer": "Come",
                 "options": [
-                  "discussion",
-                  "dear",
+                  "young",
+                  "outlets",
                   "Come",
-                  "important"
+                  "it's"
                 ]
               },
               {
@@ -41403,7 +41782,8 @@
                 ]
               }
             ],
-            "titleNative": "بیاکتنه"
+            "titleNative": "بیاکتنه",
+            "topicId": "ps-b1p-commands"
           },
           {
             "id": "ps-b1plus-3",
@@ -41527,9 +41907,9 @@
                 "blankedEn": "We drink ___",
                 "answer": "water",
                 "options": [
-                  "sixteen",
-                  "Music",
-                  "eyes",
+                  "wisdom",
+                  "twelve",
+                  "paternal",
                   "water"
                 ]
               },
@@ -41777,10 +42157,10 @@
                 "blankedEn": "Do you drink tea or ___",
                 "answer": "water",
                 "options": [
-                  "comes",
-                  "before",
+                  "clouds",
+                  "Education",
                   "water",
-                  "neighbor"
+                  "newer"
                 ]
               },
               {
@@ -42035,9 +42415,9 @@
                 "answer": "kitchen",
                 "options": [
                   "kitchen",
-                  "proverb",
-                  "fifty",
-                  "dark"
+                  "Four",
+                  "forever",
+                  "shoes"
                 ]
               },
               {
@@ -42301,10 +42681,10 @@
                 "blankedEn": "I ___ tea in the kitchen.",
                 "answer": "drink",
                 "options": [
-                  "Fire",
-                  "child",
+                  "history",
+                  "apple",
                   "drink",
-                  "room"
+                  "stone"
                 ]
               },
               {
@@ -42566,10 +42946,10 @@
                 "blankedEn": "We sell ___",
                 "answer": "shoes",
                 "options": [
-                  "Justice",
+                  "bigger",
                   "shoes",
-                  "pages",
-                  "reads"
+                  "medicine",
+                  "profession"
                 ]
               },
               {
@@ -42834,10 +43214,10 @@
                 "blankedEn": "Are you selling this or do you ___ it?",
                 "answer": "want",
                 "options": [
-                  "truth",
-                  "fish",
+                  "child",
+                  "apples",
                   "want",
-                  "forever"
+                  "clothes"
                 ]
               },
               {
@@ -43109,10 +43489,10 @@
                 "blankedEn": "I have ___ I want vegetables.",
                 "answer": "money",
                 "options": [
-                  "apples",
-                  "window",
+                  "nineteen",
+                  "society",
                   "money",
-                  "seven"
+                  "hair"
                 ]
               },
               {
@@ -43384,9 +43764,9 @@
                 "blankedEn": "This ___ is the biggest.",
                 "answer": "market",
                 "options": [
-                  "thinks",
-                  "lies",
-                  "back",
+                  "tomorrow",
+                  "driver",
+                  "minutes",
                   "market"
                 ]
               },
@@ -43697,9 +44077,9 @@
                 "blankedEn": "My ___ are the best.",
                 "answer": "clothes",
                 "options": [
-                  "thirteen",
-                  "Book",
-                  "clouds",
+                  "river",
+                  "road",
+                  "Technology",
                   "clothes"
                 ]
               },
@@ -44004,9 +44384,9 @@
                 "blankedEn": "Today it is raining ___ the weather is cold.",
                 "answer": "because",
                 "options": [
-                  "eighteen",
-                  "cheaper",
-                  "justice",
+                  "Tonight",
+                  "home",
+                  "phone",
                   "because"
                 ]
               },
@@ -44323,9 +44703,9 @@
                 "blankedEn": "My paternal ___ is a shopkeeper, he sells at the market.",
                 "answer": "uncle",
                 "options": [
-                  "Every",
-                  "meat",
-                  "Yesterday's",
+                  "stones",
+                  "Hope",
+                  "head",
                   "uncle"
                 ]
               },
@@ -44642,9 +45022,9 @@
                 "blankedEn": "My sister is a nurse, she goes to the hospital ___ day.",
                 "answer": "every",
                 "options": [
-                  "Yesterday",
-                  "proverb",
-                  "outlets",
+                  "raining",
+                  "Four",
+                  "from",
                   "every"
                 ]
               },
@@ -44934,9 +45314,9 @@
                 "answer": "wants",
                 "options": [
                   "wants",
-                  "house",
-                  "slow",
-                  "Honor"
+                  "hospital",
+                  "hottest",
+                  "Yesterday's"
                 ]
               },
               {
@@ -45237,9 +45617,9 @@
                 "answer": "near",
                 "options": [
                   "near",
-                  "hour",
-                  "love",
-                  "environment"
+                  "short",
+                  "morning",
+                  "Culture"
                 ]
               },
               {
@@ -45542,9 +45922,9 @@
                 "answer": "coming",
                 "options": [
                   "coming",
-                  "short",
-                  "proverb",
-                  "much"
+                  "Autumn",
+                  "Four",
+                  "true"
                 ]
               },
               {
@@ -45830,10 +46210,10 @@
                 "blankedEn": "I think this ___ is the best.",
                 "answer": "restaurant",
                 "options": [
-                  "comes",
-                  "Pashto",
+                  "clouds",
+                  "fish",
                   "restaurant",
-                  "Trees"
+                  "yellow"
                 ]
               },
               {
@@ -46133,10 +46513,10 @@
                 "blankedEn": "Do you want these ___ — No, they are expensive.",
                 "answer": "clothes",
                 "options": [
-                  "nine",
+                  "read",
                   "clothes",
-                  "farmer",
-                  "fine"
+                  "value",
+                  "night"
                 ]
               },
               {
@@ -46456,9 +46836,9 @@
                 "blankedEn": "We are at the ___ they are at the market.",
                 "answer": "restaurant",
                 "options": [
-                  "hundred",
-                  "lots",
-                  "nature",
+                  "religion",
+                  "spring",
+                  "sports",
                   "restaurant"
                 ]
               },
@@ -46781,10 +47161,10 @@
                 "blankedEn": "I think our garden is the ___",
                 "answer": "best",
                 "options": [
-                  "wise",
-                  "clouds",
+                  "sees",
+                  "Technology",
                   "best",
-                  "mountains"
+                  "building"
                 ]
               },
               {
@@ -47050,10 +47430,10 @@
                 "blankedEn": "My eyes are black, my hair is ___",
                 "answer": "black",
                 "options": [
-                  "drink",
+                  "thirty",
                   "black",
-                  "yesterday",
-                  "Friday"
+                  "horse",
+                  "Happy"
                 ]
               },
               {
@@ -47343,10 +47723,10 @@
                 "blankedEn": "My house has a ___ I am there.",
                 "answer": "garden",
                 "options": [
-                  "Music",
+                  "twelve",
                   "garden",
-                  "clothes",
-                  "cheaper"
+                  "something",
+                  "home"
                 ]
               },
               {
@@ -47642,10 +48022,10 @@
                 "blankedEn": "You are sick, do you want ___",
                 "answer": "medicine",
                 "options": [
-                  "home",
-                  "Fourteen",
+                  "selling",
+                  "Success",
                   "medicine",
-                  "word"
+                  "Hand"
                 ]
               },
               {
@@ -47948,9 +48328,9 @@
                 "answer": "friend",
                 "options": [
                   "friend",
-                  "language",
-                  "door",
-                  "every"
+                  "green",
+                  "other",
+                  "nine"
                 ]
               },
               {
@@ -48263,9 +48643,9 @@
                 "answer": "sick",
                 "options": [
                   "sick",
-                  "Ahmad",
-                  "books",
-                  "Religion"
+                  "environment",
+                  "together",
+                  "villages"
                 ]
               },
               {
@@ -48562,9 +48942,9 @@
                 "answer": "children",
                 "options": [
                   "children",
-                  "stones",
-                  "fever",
-                  "working"
+                  "nurse",
+                  "days",
+                  "fifty"
                 ]
               },
               {
@@ -48873,9 +49253,9 @@
                 "answer": "home",
                 "options": [
                   "home",
-                  "hair",
-                  "people",
-                  "child"
+                  "fine",
+                  "kitchen",
+                  "apple"
                 ]
               },
               {
@@ -49191,10 +49571,10 @@
                 "blankedEn": "My paternal uncle and maternal uncle work at the ___",
                 "answer": "market",
                 "options": [
-                  "both",
+                  "yesterday",
                   "market",
-                  "side",
-                  "works"
+                  "language",
+                  "Courage"
                 ]
               },
               {
@@ -49526,10 +49906,10 @@
                 "blankedEn": "My ___ has a kitchen, rooms, and a garden, my house is the best.",
                 "answer": "house",
                 "options": [
-                  "fire",
+                  "star",
                   "house",
-                  "Monday",
-                  "fish"
+                  "sixteen",
+                  "apples"
                 ]
               },
               {
@@ -49851,9 +50231,9 @@
                 "blankedEn": "I ___ that education is the most important.",
                 "answer": "think",
                 "options": [
-                  "family",
-                  "father",
-                  "Come",
+                  "Monday",
+                  "eighteen",
+                  "Value",
                   "think"
                 ]
               },
@@ -50146,10 +50526,10 @@
                 "blankedEn": "My friend thinks that knowledge is the ___ important.",
                 "answer": "most",
                 "options": [
-                  "farmer",
+                  "value",
                   "most",
-                  "nature",
-                  "Courage"
+                  "sports",
+                  "Ahmad"
                 ]
               },
               {
@@ -50459,10 +50839,10 @@
                 "blankedEn": "I think education and knowledge are ___ important.",
                 "answer": "both",
                 "options": [
-                  "mouth",
-                  "sell",
+                  "Trees",
+                  "five",
                   "both",
-                  "land"
+                  "most"
                 ]
               },
               {
@@ -50738,10 +51118,10 @@
                 "blankedEn": "My ___ is new.",
                 "answer": "newspaper",
                 "options": [
-                  "table",
+                  "slow",
                   "newspaper",
-                  "child",
-                  "going"
+                  "apple",
+                  "studies"
                 ]
               },
               {
@@ -51021,10 +51401,10 @@
                 "blankedEn": "I think that discussion is ___",
                 "answer": "important",
                 "options": [
-                  "Truth",
+                  "don't",
                   "important",
-                  "Mouth",
-                  "doesn't"
+                  "Truth",
+                  "beautiful"
                 ]
               },
               {
@@ -51315,9 +51695,9 @@
                 "answer": "think",
                 "options": [
                   "think",
-                  "earth",
-                  "Hello",
-                  "hope"
+                  "woman",
+                  "person",
+                  "forest"
                 ]
               },
               {
@@ -51613,10 +51993,10 @@
                 "blankedEn": "Is the air ___ or bad in my city?",
                 "answer": "good",
                 "options": [
-                  "twenty",
+                  "Thank",
                   "good",
-                  "bird",
-                  "light"
+                  "piece",
+                  "business"
                 ]
               },
               {
@@ -51916,10 +52296,10 @@
                 "blankedEn": "Is there ___ or much water in my country?",
                 "answer": "little",
                 "options": [
-                  "fifteen",
+                  "garden",
                   "little",
-                  "before",
-                  "working"
+                  "Education",
+                  "fifty"
                 ]
               },
               {
@@ -52223,9 +52603,9 @@
                 "blankedEn": "Our environment is the most ___",
                 "answer": "important",
                 "options": [
-                  "place",
-                  "close",
-                  "works",
+                  "aunt",
+                  "fire",
+                  "Courage",
                   "important"
                 ]
               },
@@ -52514,9 +52894,9 @@
                 "blankedEn": "My ___ phone, and internet are all technology.",
                 "answer": "computer",
                 "options": [
-                  "thirty",
-                  "fire",
-                  "discuss",
+                  "cities",
+                  "star",
+                  "children",
                   "computer"
                 ]
               },
@@ -52804,9 +53184,9 @@
                 "answer": "works",
                 "options": [
                   "works",
-                  "stone",
-                  "reads",
-                  "Technology"
+                  "able",
+                  "smallest",
+                  "profession"
                 ]
               },
               {
@@ -53114,10 +53494,10 @@
                 "blankedEn": "Technology is new in my country, media is also ___",
                 "answer": "good",
                 "options": [
-                  "much",
+                  "true",
                   "good",
-                  "piece",
-                  "ours"
+                  "Pashto",
+                  "helps"
                 ]
               },
               {
@@ -53403,10 +53783,10 @@
                 "blankedEn": "There are ___ people in our community.",
                 "answer": "many",
                 "options": [
-                  "full",
+                  "rivers",
                   "many",
-                  "lots",
-                  "gives"
+                  "spring",
+                  "bravest"
                 ]
               },
               {
@@ -53672,10 +54052,10 @@
                 "blankedEn": "I think that help is ___",
                 "answer": "important",
                 "options": [
-                  "Afghanistan",
+                  "coming",
                   "important",
-                  "maternal",
-                  "bigger"
+                  "sister",
+                  "Fast"
                 ]
               },
               {
@@ -53978,9 +54358,9 @@
                 "answer": "help",
                 "options": [
                   "help",
-                  "university",
-                  "light",
-                  "brave"
+                  "It's",
+                  "business",
+                  "door"
                 ]
               },
               {
@@ -54256,10 +54636,10 @@
                 "blankedEn": "Justice is ___",
                 "answer": "important",
                 "options": [
-                  "Don't",
-                  "kitchen",
+                  "fifteen",
+                  "close",
                   "important",
-                  "smallest"
+                  "school"
                 ]
               },
               {
@@ -54572,9 +54952,9 @@
                 "answer": "society",
                 "options": [
                   "society",
-                  "darkness",
-                  "Knowledge",
-                  "black"
+                  "Patience",
+                  "friends",
+                  "neighbors"
                 ]
               },
               {
@@ -54868,10 +55248,10 @@
                 "blankedEn": "My friend ___ well.",
                 "answer": "lives",
                 "options": [
-                  "study",
+                  "hopes",
                   "lives",
-                  "clothes",
-                  "success"
+                  "something",
+                  "always"
                 ]
               },
               {
@@ -55189,9 +55569,9 @@
                 "blankedEn": "My ___ lives well, he thinks justice is important.",
                 "answer": "friend",
                 "options": [
-                  "world",
-                  "grandfather",
-                  "Patience",
+                  "smaller",
+                  "uncle",
+                  "technology",
                   "friend"
                 ]
               },
@@ -55506,10 +55886,10 @@
                 "blankedEn": "I am learning ___ my friend works in technology.",
                 "answer": "technology",
                 "options": [
-                  "raining",
+                  "success",
                   "technology",
-                  "goes",
-                  "sick"
+                  "tree",
+                  "heart"
                 ]
               },
               {
@@ -55817,10 +56197,10 @@
                 "blankedEn": "I think patience is the ___ important.",
                 "answer": "most",
                 "options": [
-                  "time",
+                  "Religion",
                   "most",
-                  "back",
-                  "brother"
+                  "minutes",
+                  "friend"
                 ]
               },
               {
@@ -56089,9 +56469,9 @@
                 "answer": "both",
                 "options": [
                   "both",
-                  "Twenty",
-                  "food",
-                  "small"
+                  "Family",
+                  "darkness",
+                  "four"
                 ]
               },
               {
@@ -56380,9 +56760,9 @@
                 "answer": "value",
                 "options": [
                   "value",
-                  "uncle",
-                  "tables",
-                  "nature"
+                  "near",
+                  "peace",
+                  "sports"
                 ]
               },
               {
@@ -56674,9 +57054,9 @@
                 "blankedEn": "I ___ hope is the most important.",
                 "answer": "think",
                 "options": [
-                  "Eighty",
-                  "forest",
-                  "respect",
+                  "House",
+                  "closest",
+                  "English",
                   "think"
                 ]
               },
@@ -56949,10 +57329,10 @@
                 "blankedEn": "My friend thinks dreams are ___",
                 "answer": "important",
                 "options": [
-                  "tree",
-                  "name",
+                  "moon",
+                  "faster",
                   "important",
-                  "help"
+                  "nature"
                 ]
               },
               {
@@ -57256,9 +57636,9 @@
                 "blankedEn": "I think hope, ___ and patience are all important.",
                 "answer": "dreams",
                 "options": [
-                  "eleven",
-                  "clouds",
-                  "moon",
+                  "Truth",
+                  "Technology",
+                  "twenty",
                   "dreams"
                 ]
               },
@@ -57530,9 +57910,9 @@
                 "answer": "honor",
                 "options": [
                   "honor",
-                  "needs",
-                  "hopes",
-                  "mountain"
+                  "during",
+                  "grandfather",
+                  "windy"
                 ]
               },
               {
@@ -57802,9 +58182,9 @@
                 "blankedEn": "___ has value.",
                 "answer": "Patience",
                 "options": [
-                  "eats",
-                  "community",
-                  "much",
+                  "sell",
+                  "ninety",
+                  "true",
                   "Patience"
                 ]
               },
@@ -58120,9 +58500,9 @@
                 "answer": "value",
                 "options": [
                   "value",
-                  "it's",
-                  "Truth",
-                  "yours"
+                  "soul",
+                  "don't",
+                  "Today's"
                 ]
               },
               {
@@ -58404,10 +58784,10 @@
                 "blankedEn": "I think ___ is good.",
                 "answer": "courage",
                 "options": [
-                  "journey",
-                  "hotter",
+                  "full",
+                  "pages",
                   "courage",
-                  "table"
+                  "slow"
                 ]
               },
               {
@@ -58691,10 +59071,10 @@
                 "blankedEn": "My ___ is brave, he doesn't have fear.",
                 "answer": "friend",
                 "options": [
-                  "media",
-                  "mountains",
+                  "Whose",
+                  "building",
                   "friend",
-                  "Twenty"
+                  "Family"
                 ]
               },
               {
@@ -58990,10 +59370,10 @@
                 "blankedEn": "My ___ was brave, my grandmother was also brave.",
                 "answer": "grandfather",
                 "options": [
-                  "cheap",
-                  "Sunday",
+                  "goes",
+                  "drinks",
                   "grandfather",
-                  "eyes"
+                  "paternal"
                 ]
               },
               {
@@ -59269,10 +59649,10 @@
                 "blankedEn": "I think success is the ___ important.",
                 "answer": "most",
                 "options": [
-                  "spring",
+                  "trees",
                   "most",
-                  "Religion",
-                  "lives"
+                  "villages",
+                  "tables"
                 ]
               },
               {
@@ -59558,9 +59938,9 @@
                 "blankedEn": "In my heart there is both patience and ___",
                 "answer": "love",
                 "options": [
-                  "season",
-                  "deaf",
-                  "word",
+                  "last",
+                  "table",
+                  "Hand",
                   "love"
                 ]
               },
@@ -59859,9 +60239,9 @@
                 "blankedEn": "My friend has success, he is ___",
                 "answer": "happy",
                 "options": [
-                  "Before",
-                  "Media",
-                  "words",
+                  "family",
+                  "opinion",
+                  "Dari",
                   "happy"
                 ]
               },
@@ -60148,10 +60528,10 @@
                 "blankedEn": "Good ___ are important, lies are bad.",
                 "answer": "words",
                 "options": [
-                  "doctor",
+                  "come",
                   "words",
-                  "after",
-                  "stone"
+                  "journey",
+                  "works"
                 ]
               },
               {
@@ -60479,10 +60859,10 @@
                 "blankedEn": "I think that in our ___ respect, value, and love are all important.",
                 "answer": "society",
                 "options": [
-                  "moon",
-                  "places",
+                  "twenty",
+                  "drink",
                   "society",
-                  "well"
+                  "Internet"
                 ]
               },
               {
@@ -60784,10 +61164,10 @@
                 "blankedEn": "My grandfather was ___ he was also wise.",
                 "answer": "brave",
                 "options": [
-                  "room",
-                  "thirteen",
+                  "stone",
+                  "river",
                   "brave",
-                  "Seventeen"
+                  "house"
                 ]
               },
               {
@@ -61352,10 +61732,10 @@
                 "blankedEn": "In my country the night is very dark, but there are ___ stars.",
                 "answer": "many",
                 "options": [
-                  "bicycle",
+                  "land",
                   "many",
-                  "goes",
-                  "truth"
+                  "tree",
+                  "child"
                 ]
               },
               {
@@ -61645,10 +62025,10 @@
                 "blankedEn": "At night there is ___ during the day there is light.",
                 "answer": "darkness",
                 "options": [
-                  "it's",
-                  "fruit",
+                  "soul",
+                  "knowledge",
                   "darkness",
-                  "university"
+                  "It's"
                 ]
               },
               {
@@ -61915,9 +62295,9 @@
                 "answer": "light",
                 "options": [
                   "light",
-                  "Internet",
-                  "something",
-                  "Spring"
+                  "dear",
+                  "fruit",
+                  "science"
                 ]
               },
               {
@@ -62193,10 +62573,10 @@
                 "blankedEn": "It is ___ but light also comes.",
                 "answer": "dark",
                 "options": [
-                  "food",
+                  "darkness",
                   "dark",
-                  "Last",
-                  "thinks"
+                  "color",
+                  "tomorrow"
                 ]
               },
               {
@@ -62500,10 +62880,10 @@
                 "blankedEn": "There is light in my room, I am ___",
                 "answer": "happy",
                 "options": [
-                  "peace",
-                  "language",
+                  "life",
+                  "green",
                   "happy",
-                  "help"
+                  "nature"
                 ]
               },
               {
@@ -62777,9 +63157,9 @@
                 "blankedEn": "I see ___",
                 "answer": "mountains",
                 "options": [
-                  "internet",
-                  "Hand",
-                  "history",
+                  "education",
+                  "seven",
+                  "fast",
                   "mountains"
                 ]
               },
@@ -63050,10 +63430,10 @@
                 "blankedEn": "I see the ___ it is big.",
                 "answer": "river",
                 "options": [
-                  "education",
+                  "help",
                   "river",
-                  "days",
-                  "truth"
+                  "stars",
+                  "child"
                 ]
               },
               {
@@ -63359,9 +63739,9 @@
                 "blankedEn": "This mountain is big, this ___ is big.",
                 "answer": "river",
                 "options": [
-                  "patience",
-                  "light",
-                  "child",
+                  "Eighty",
+                  "business",
+                  "apple",
                   "river"
                 ]
               },
@@ -63650,10 +64030,10 @@
                 "blankedEn": "I see the ___ it is very big.",
                 "answer": "ocean",
                 "options": [
-                  "Dari",
-                  "hair",
+                  "eyes",
+                  "fine",
                   "ocean",
-                  "learns"
+                  "Fire"
                 ]
               },
               {
@@ -63906,9 +64286,9 @@
                 "answer": "land",
                 "options": [
                   "land",
-                  "community",
-                  "winter",
-                  "internet"
+                  "ninety",
+                  "give",
+                  "education"
                 ]
               },
               {
@@ -64186,10 +64566,10 @@
                 "blankedEn": "Our land is good, we have ___",
                 "answer": "trees",
                 "options": [
-                  "language",
-                  "train",
+                  "green",
+                  "Thursday",
                   "trees",
-                  "Fifty"
+                  "wants"
                 ]
               },
               {
@@ -64477,10 +64857,10 @@
                 "blankedEn": "I see stones, these stones are in the ___",
                 "answer": "mountain",
                 "options": [
-                  "forest",
-                  "proverbs",
+                  "closest",
+                  "speaks",
                   "mountain",
-                  "Fourteen"
+                  "Success"
                 ]
               },
               {
@@ -64815,9 +65195,9 @@
                 "answer": "value",
                 "options": [
                   "value",
-                  "child",
-                  "sells",
-                  "eats"
+                  "apple",
+                  "meat",
+                  "sell"
                 ]
               },
               {
@@ -65137,10 +65517,10 @@
                 "blankedEn": "I think ocean, ___ and earth are all our nature.",
                 "answer": "fire",
                 "options": [
-                  "hundred",
-                  "window",
+                  "religion",
+                  "society",
                   "fire",
-                  "Peace"
+                  "small"
                 ]
               },
               {
@@ -65470,10 +65850,10 @@
                 "blankedEn": "I want ___ and wisdom.",
                 "answer": "knowledge",
                 "options": [
-                  "Hello",
-                  "government",
+                  "person",
+                  "after",
                   "knowledge",
-                  "tooth"
+                  "before"
                 ]
               },
               {
@@ -65745,10 +66125,10 @@
                 "blankedEn": "I think truth is the ___ important.",
                 "answer": "most",
                 "options": [
-                  "Summer",
-                  "wisdom",
+                  "doctors",
+                  "truth",
                   "most",
-                  "house"
+                  "hospital"
                 ]
               },
               {
@@ -66026,9 +66406,9 @@
                 "blankedEn": "My grandfather ___ that lies are bad.",
                 "answer": "thinks",
                 "options": [
-                  "windy",
-                  "wants",
-                  "peace",
+                  "Fifty",
+                  "week",
+                  "life",
                   "thinks"
                 ]
               },
@@ -66345,10 +66725,10 @@
                 "blankedEn": "I ___ knowledge and truth both have value.",
                 "answer": "think",
                 "options": [
-                  "world",
-                  "before",
+                  "smaller",
+                  "Education",
                   "think",
-                  "books"
+                  "together"
                 ]
               },
               {
@@ -66662,10 +67042,10 @@
                 "blankedEn": "My ___ has patience, he is wise and brave.",
                 "answer": "grandfather",
                 "options": [
-                  "nose",
-                  "English",
+                  "Summer",
+                  "smallest",
                   "grandfather",
-                  "going"
+                  "studies"
                 ]
               },
               {
@@ -66975,9 +67355,9 @@
                 "blankedEn": "There is light in my ___",
                 "answer": "heart",
                 "options": [
-                  "needs",
-                  "rainy",
-                  "much",
+                  "during",
+                  "ocean",
+                  "true",
                   "heart"
                 ]
               },
@@ -67269,9 +67649,9 @@
                 "answer": "three",
                 "options": [
                   "three",
-                  "morning",
-                  "maternal",
-                  "Happy"
+                  "People",
+                  "sister",
+                  "news"
                 ]
               },
               {
@@ -67581,9 +67961,9 @@
                 "blankedEn": "I think nature ___ light to our soul.",
                 "answer": "gives",
                 "options": [
-                  "clouds",
-                  "Hello",
-                  "small",
+                  "Technology",
+                  "person",
+                  "four",
                   "gives"
                 ]
               },
@@ -67924,10 +68304,10 @@
                 "blankedEn": "My family thinks that in our society, respect and ___ are tradition.",
                 "answer": "honor",
                 "options": [
-                  "Courage",
-                  "clouds",
+                  "Ahmad",
+                  "Technology",
                   "honor",
-                  "medicine"
+                  "Yesterday"
                 ]
               },
               {
@@ -68259,9 +68639,9 @@
                 "blankedEn": "My opinion is that hope and ___ work together.",
                 "answer": "love",
                 "options": [
-                  "nose",
-                  "health",
-                  "Respect",
+                  "Summer",
+                  "Science",
+                  "money",
                   "love"
                 ]
               },
@@ -68610,9 +68990,9 @@
                 "blankedEn": "I ___ every proverb has truth.",
                 "answer": "think",
                 "options": [
-                  "finger",
-                  "body",
-                  "best",
+                  "Friday",
+                  "city",
+                  "working",
                   "think"
                 ]
               },
@@ -68961,10 +69341,10 @@
                 "blankedEn": "In my heart there is love, hope, and ___",
                 "answer": "patience",
                 "options": [
-                  "farmer",
-                  "Success",
+                  "value",
+                  "lots",
                   "patience",
-                  "history"
+                  "fast"
                 ]
               },
               {
@@ -69318,9 +69698,9 @@
                 "blankedEn": "I think education, justice, ___ and truth have value for our society.",
                 "answer": "help",
                 "options": [
-                  "Tomorrow",
-                  "grandfather",
-                  "stones",
+                  "coldest",
+                  "uncle",
+                  "nurse",
                   "help"
                 ]
               },

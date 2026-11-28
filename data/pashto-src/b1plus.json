@@ -5,7 +5,7 @@
       "number": 1,
       "title": "Commands",
       "titleNative": "راځه!",
-      "topicId": "imperative-mood",
+      "topicId": "ps-b1p-commands",
       "items": [
         {
           "pashto": "راځه!",
@@ -70,7 +70,8 @@
           "pashto": "سبا راځه!",
           "en": "Come tomorrow!"
         }
-      ]
+      ],
+      "topicId": "ps-b1p-commands"
     },
     {
       "number": 3,
@@ -1054,5 +1055,35 @@
         }
       ]
     }
-  ]
+  ],
+  "grammarTopics": {
+    "ps-b1p-commands": {
+      "title": "Come! Go! Don't!",
+      "pattern": "راځه! · ځه! · مه ځه!",
+      "explanation": "To tell one person to do something, use the command form: ځه! (go!), راځه! (come!). Add a place before it: کور ته ځه! (go home!), دلته راځه! (come here!). To say 'don't', put مه in front: مه ځه! (don't go!), دلته مه راځه! (don't come here!).",
+      "fact": "ځه and راځه are a pair: ځه is going away from the speaker, راځه is coming towards the speaker.",
+      "dialogue": [
+        {
+          "sp": "A",
+          "native": "راځه!",
+          "en": "Come!"
+        },
+        {
+          "sp": "B",
+          "native": "ځه!",
+          "en": "Go!"
+        },
+        {
+          "sp": "A",
+          "native": "مه راځه!",
+          "en": "Don't come!"
+        },
+        {
+          "sp": "B",
+          "native": "مه ځه!",
+          "en": "Don't go!"
+        }
+      ]
+    }
+  }
 }

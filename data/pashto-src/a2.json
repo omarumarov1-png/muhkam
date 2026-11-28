@@ -5,7 +5,7 @@
       "number": 1,
       "title": "Yesterday",
       "titleNative": "پرون",
-      "topicId": "past-copula",
+      "topicId": "ps-a2-was",
       "items": [
         { "pashto": "پرون زه کور کې وم.", "en": "Yesterday I was at home." },
         { "pashto": "پرون هوا ګرمه وه.", "en": "Yesterday the weather was hot." },
@@ -28,7 +28,8 @@
         { "pashto": "ته پرون کور کې وې؟", "en": "Were you at home yesterday?" },
         { "pashto": "زموږ کور زوړ و.", "en": "Our house was old." },
         { "pashto": "دا ښه و؟", "en": "Was this good?" }
-      ]
+      ],
+      "topicId": "ps-a2-was"
     },
     {
       "number": 3,
@@ -42,7 +43,8 @@
         { "pashto": "دا زما مڼه وه.", "en": "This was my apple." },
         { "pashto": "موږ ماشومان وو.", "en": "We were children." },
         { "pashto": "هغوی زما ملګري وو.", "en": "They were my friends." }
-      ]
+      ],
+      "topicId": "ps-a2-was"
     },
     {
       "number": 4,
@@ -295,7 +297,8 @@
         { "pashto": "دا د چا کتاب دی؟ زما دی.", "en": "Whose book is this? It's mine." },
         { "pashto": "دا مڼه ستا ده که زما؟", "en": "Is this apple yours or mine?" },
         { "pashto": "دا زموږ کورنۍ ده.", "en": "This is our family." }
-      ]
+      ],
+      "topicId": "ps-a2-possession"
     },
     {
       "number": 22,
@@ -399,7 +402,7 @@
       "number": 29,
       "title": "A Trip (Imperfective Past)",
       "titleNative": "سفر",
-      "topicId": "imperfective-past",
+      "topicId": "ps-a2-going",
       "items": [
         { "pashto": "پرون زه ښار ته تلم.", "en": "Yesterday I was going to the city." },
         { "pashto": "زما ملګری بازار ته تلۀ.", "en": "My friend was going to the market." },
@@ -484,7 +487,7 @@
       "number": 35,
       "title": "Talking About the Future",
       "titleNative": "به",
-      "topicId": "future-ba",
+      "topicId": "ps-a2-future",
       "items": [
         { "pashto": "زه به سبا ښوونځي ته ځم.", "en": "I will go to school tomorrow." },
         { "pashto": "ته به څه کوې؟", "en": "What will you do?" },
@@ -507,7 +510,8 @@
         { "pashto": "زه به کتاب لولم.", "en": "I will read a book." },
         { "pashto": "هغه به ښوونځي کې زده کوي.", "en": "He will learn at school." },
         { "pashto": "موږ به سبا ډوډۍ خورو.", "en": "We will eat food tomorrow." }
-      ]
+      ],
+      "topicId": "ps-a2-future"
     },
     {
       "number": 37,
@@ -541,7 +545,7 @@
       "number": 39,
       "title": "Comparisons",
       "titleNative": "پرتله",
-      "topicId": "tar-comparative",
+      "topicId": "ps-a2-comparison",
       "items": [
         { "pashto": "زما کور تر ستا کور ډېر لوی دی.", "en": "My house is much bigger than your house." },
         { "pashto": "دا موټر تر هغه موټر ډېر ارزان دی.", "en": "This car is much cheaper than that car." },
@@ -564,7 +568,8 @@
         { "pashto": "نن هوا تر پرون ډېره ګرمه ده.", "en": "Today's weather is much hotter than yesterday." },
         { "pashto": "زما موټر تر ستا موټر ډېر تېز دی.", "en": "My car is much faster than your car." },
         { "pashto": "دا ونه تر هغه ونه ډېره لویه ده.", "en": "This tree is much bigger than that tree." }
-      ]
+      ],
+      "topicId": "ps-a2-comparison"
     },
     {
       "number": 41,
@@ -606,7 +611,8 @@
         { "pashto": "زما مور نوي پڼي غواړي.", "en": "My mother wants new shoes." },
         { "pashto": "هغوی لوی کور غواړي.", "en": "They want a big house." },
         { "pashto": "زه به سبا نوی کتاب غواړم.", "en": "I will want a new book tomorrow." }
-      ]
+      ],
+      "topicId": "ps-a2-want"
     },
     {
       "number": 44,
@@ -634,7 +640,8 @@
         { "pashto": "زما پڼي ارزان دي.", "en": "My shoes are cheap." },
         { "pashto": "زما کور کې مېز، چوکۍ، ور او کړکۍ دي.", "en": "My house has a table, chair, door, and window." },
         { "pashto": "زما کتابونه، پڼي او تيلفون ښه دي.", "en": "My books, shoes, and phone are good." }
-      ]
+      ],
+      "topicId": "ps-a2-possession"
     },
     {
       "number": 46,
@@ -734,5 +741,175 @@
         { "pashto": "ستا اونۍ څنګه وه؟ زما اونۍ ښه وه.", "en": "How was your week? My week was good." }
       ]
     }
-  ]
+  ],
+  "grammarTopics": {
+    "ps-a2-was": {
+      "title": "Was and Were",
+      "pattern": "زه … وم · ته … وې · هغه … و · هغه … وه · موږ … وو",
+      "explanation": "The past of 'to be': وم (I was), وې (you were), وو (we / they were). For he / she / it the word follows the gender again: و for masculine (زما نیکه ښوونکی و, my grandfather was a teacher) and وه for feminine (زما انا ښوونکې وه, my grandmother was a teacher).",
+      "fact": "Look at the noun too: ښوونکی (a man teacher) and ښوونکې (a woman teacher) differ only in the last letter.",
+      "dialogue": [
+        {
+          "sp": "A",
+          "native": "زه ښوونکی وم.",
+          "en": "I was a teacher."
+        },
+        {
+          "sp": "B",
+          "native": "زه ښوونکې وم.",
+          "en": "I was a teacher."
+        },
+        {
+          "sp": "A",
+          "native": "ته زما ملګری وې.",
+          "en": "You were my friend."
+        },
+        {
+          "sp": "B",
+          "native": "دا زما کتاب و.",
+          "en": "This was my book."
+        }
+      ]
+    },
+    "ps-a2-going": {
+      "title": "Was Going: the ongoing past",
+      "pattern": "زه تلم · ته تلې · موږ تلو · هغوی تلل",
+      "explanation": "For an action that was going on in the past, Pashto uses a past verb with the same kind of endings: پرون زه ښار ته تلم (yesterday I was going to the city), موږ کور ته تلو (we were going home), هغوی ښوونځي ته تلل (they were going to school). For he / she the ending shows the gender: زما ملګری بازار ته تلۀ (my friend, a man, was going) but زما مور بازار ته تله (my mother was going).",
+      "fact": "Pashto treats a past action that went on for a while differently from one that was finished; this lesson practises the 'going on' kind.",
+      "dialogue": [
+        {
+          "sp": "A",
+          "native": "پرون زه ښار ته تلم.",
+          "en": "Yesterday I was going to the city."
+        },
+        {
+          "sp": "B",
+          "native": "زما ملګری بازار ته تلۀ.",
+          "en": "My friend was going to the market."
+        },
+        {
+          "sp": "A",
+          "native": "موږ کور ته تلو.",
+          "en": "We were going home."
+        },
+        {
+          "sp": "B",
+          "native": "هغوی ښوونځي ته تلل.",
+          "en": "They were going to school."
+        }
+      ]
+    },
+    "ps-a2-future": {
+      "title": "Will: به",
+      "pattern": "زه به ځم · ته به څه کوې؟",
+      "explanation": "To talk about the future, add the small word به to an ordinary present sentence, usually right after the person: زه به سبا ښوونځي ته ځم (I will go to school tomorrow), موږ به کور ته ځو (we will go home). Nothing else changes.",
+      "fact": "With نه the order is به … نه + verb: زه به سبا کار نه کوم (I will not work tomorrow).",
+      "dialogue": [
+        {
+          "sp": "A",
+          "native": "زه به سبا ښوونځي ته ځم.",
+          "en": "I will go to school tomorrow."
+        },
+        {
+          "sp": "B",
+          "native": "ته به څه کوې؟",
+          "en": "What will you do?"
+        },
+        {
+          "sp": "A",
+          "native": "موږ به کور ته ځو.",
+          "en": "We will go home."
+        },
+        {
+          "sp": "B",
+          "native": "زما ملګری به بازار ته ځي.",
+          "en": "My friend will go to the market."
+        }
+      ]
+    },
+    "ps-a2-comparison": {
+      "title": "Bigger, the Biggest: تر",
+      "pattern": "تر ستا کور لوی · تر ټولو لوی",
+      "explanation": "Pashto has no -er ending. Put تر ('than') before the thing you compare with: زما کور تر ستا کور ډېر لوی دی (my house is much bigger than your house). For 'the most', compare with everything, تر ټولو: دا کتاب تر ټولو ارزان دی (this book is the cheapest).",
+      "fact": "ډېر ('much, very') often comes before the describing word to make the comparison stronger.",
+      "dialogue": [
+        {
+          "sp": "A",
+          "native": "زما کور تر ستا کور ډېر لوی دی.",
+          "en": "My house is much bigger than your house."
+        },
+        {
+          "sp": "B",
+          "native": "دا موټر تر هغه موټر ډېر ارزان دی.",
+          "en": "This car is much cheaper than that car."
+        },
+        {
+          "sp": "A",
+          "native": "زما ورور تر زما خور ډېر لوی دی.",
+          "en": "My brother is much bigger than my sister."
+        },
+        {
+          "sp": "B",
+          "native": "دا غر تر سيند ډېر لوی دی.",
+          "en": "This mountain is much bigger than the river."
+        }
+      ]
+    },
+    "ps-a2-possession": {
+      "title": "Mine, Yours, Whose: زما، ستا، د",
+      "pattern": "زما · ستا · زموږ · د چا",
+      "explanation": "زما means my / mine, ستا your / yours and زموږ our / ours: دا کتاب زما دی (this book is mine), دا کور زموږ دی (this house is ours). د means 'of' and goes BEFORE the owner: د چا کتاب = whose book (literally 'of whom book').",
+      "fact": "The owner comes first and the thing owned second, the opposite of English 'the book of …'.",
+      "dialogue": [
+        {
+          "sp": "A",
+          "native": "دا کتاب زما دی.",
+          "en": "This book is mine."
+        },
+        {
+          "sp": "B",
+          "native": "دا موټر ستا دی که زما؟",
+          "en": "Is this car yours or mine?"
+        },
+        {
+          "sp": "A",
+          "native": "دا کور زموږ دی.",
+          "en": "This house is ours."
+        },
+        {
+          "sp": "B",
+          "native": "دا جامې ستا دي.",
+          "en": "These clothes are yours."
+        }
+      ]
+    },
+    "ps-a2-want": {
+      "title": "I Want: غواړم",
+      "pattern": "زه … غواړم · ته … غواړې · هغه … غواړي",
+      "explanation": "غواړم means 'I want', and like any verb it comes at the end and changes its ending for the person: زه یو نوی موټر غواړم (I want a new car), ته څه غواړې؟ (what do you want?), موږ ارزانه جامې غواړو (we want cheap clothes).",
+      "fact": "یو before a noun means 'a / one': یو نوی موټر = a new car.",
+      "dialogue": [
+        {
+          "sp": "A",
+          "native": "زه یو نوی موټر غواړم.",
+          "en": "I want a new car."
+        },
+        {
+          "sp": "B",
+          "native": "زما ملګری نوی تيلفون غواړي.",
+          "en": "My friend wants a new phone."
+        },
+        {
+          "sp": "A",
+          "native": "موږ ارزانه جامې غواړو.",
+          "en": "We want cheap clothes."
+        },
+        {
+          "sp": "B",
+          "native": "ته څه غواړې؟ زه اوبه غواړم.",
+          "en": "What do you want? I want water."
+        }
+      ]
+    }
+  }
 }

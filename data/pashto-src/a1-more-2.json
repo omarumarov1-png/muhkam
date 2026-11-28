@@ -55,7 +55,8 @@
         { "pashto": "زه اوبه غواړم.", "en": "I want water." },
         { "pashto": "زه کتاب غواړم.", "en": "I want a book." },
         { "pashto": "زه هر ورځ کتاب لولم.", "en": "I read a book every day." }
-      ]
+      ],
+      "topicId": "ps-a1-present"
     },
     {
       "number": 20,
@@ -71,5 +72,35 @@
         { "pashto": "ته کوم مسلک لرې؟", "en": "What profession do you have?" }
       ]
     }
-  ]
+  ],
+  "grammarTopics": {
+    "ps-a1-present": {
+      "title": "I Go, I Read: verb endings",
+      "pattern": "زه ځم · ته ځې · هغه ځي · موږ ځو",
+      "explanation": "The verb comes at the END of a Pashto sentence, and its ending shows who is doing it: زه ښوونځي ته ځم (I go to school), ته بازار ته ځې؟ (do you go to the market?), هغوی ښار ته ځي (they go to the city), موږ کور ته ځو (we go home). The same endings appear on every verb: لولم (I read), خورم (I eat), غواړم (I want).",
+      "fact": "ته after a place means 'to': کور ته = to the house. On its own at the start of a sentence, ته means 'you'.",
+      "dialogue": [
+        {
+          "sp": "A",
+          "native": "زه کتاب لولم.",
+          "en": "I read a book."
+        },
+        {
+          "sp": "B",
+          "native": "زه ډوډۍ خورم.",
+          "en": "I eat food."
+        },
+        {
+          "sp": "A",
+          "native": "زه ښوونځي ته ځم.",
+          "en": "I go to school."
+        },
+        {
+          "sp": "B",
+          "native": "زه کور ته ځم.",
+          "en": "I go home."
+        }
+      ]
+    }
+  }
 }

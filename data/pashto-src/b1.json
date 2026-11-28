@@ -90,7 +90,7 @@
       "number": 7,
       "title": "Because",
       "titleNative": "ځکه چې",
-      "topicId": "because-clause",
+      "topicId": "ps-b1-because-but",
       "items": [
         { "pashto": "زه خوشحاله یم، ځکه چې زما کورنۍ ښه ده.", "en": "I am happy because my family is good." },
         { "pashto": "زه خفه یم، ځکه چې زما ملګری ناروغ دی.", "en": "I am sad because my friend is sick." },
@@ -141,7 +141,8 @@
         { "pashto": "زه خفه یم، ځکه چې زما تيلفون زوړ دی.", "en": "I am sad because my phone is old." },
         { "pashto": "موږ فکر کوو چې دا هېواد مهم دی.", "en": "We think that this country is important." },
         { "pashto": "ته څه فکر کوې؟ زما کورنۍ ماته مهمه ده.", "en": "What do you think? My family is important to me." }
-      ]
+      ],
+      "topicId": "ps-b1-because-but"
     },
     {
       "number": 11,
@@ -260,7 +261,7 @@
       "number": 19,
       "title": "The Best",
       "titleNative": "تر ټولو ښه",
-      "topicId": "superlative",
+      "topicId": "ps-a2-comparison",
       "items": [
         { "pashto": "دا تر ټولو ښه دی.", "en": "This is the best." },
         { "pashto": "زما هېواد تر ټولو ښه دی.", "en": "My country is the best." },
@@ -283,13 +284,14 @@
         { "pashto": "زما هېواد کوچنی دی، اما ښه تاریخ لري.", "en": "My country is small, but it has good history." },
         { "pashto": "زه کار کوم، اما وخت هم لرم.", "en": "I work, but I also have time." },
         { "pashto": "دا کتاب زوړ دی، اما مهم دی.", "en": "This book is old, but it is important." }
-      ]
+      ],
+      "topicId": "ps-b1-because-but"
     },
     {
       "number": 21,
       "title": "Can (Ability)",
       "titleNative": "کولای شم",
-      "topicId": "ability-modal",
+      "topicId": "ps-b1-can",
       "items": [
         { "pashto": "زه دا کولای شم.", "en": "I can do this." },
         { "pashto": "ته دا کولای شې؟", "en": "Can you do this?" },
@@ -312,7 +314,8 @@
         { "pashto": "زه دا کار کولای شم، اما وخت نه لرم.", "en": "I can do this work, but I do not have time." },
         { "pashto": "هغوی دا کولای شي که نه؟", "en": "Can they do this or not?" },
         { "pashto": "زه فکر کوم چې ته دا کولای شې.", "en": "I think that you can do this." }
-      ]
+      ],
+      "topicId": "ps-b1-can"
     },
     {
       "number": 23,
@@ -397,7 +400,8 @@
         { "pashto": "هغوی زما کتاب ويني.", "en": "They see my book." },
         { "pashto": "زه فکر کوم چې ته دا وینې.", "en": "I think that you see this." },
         { "pashto": "ته ولې دا نه وینې؟", "en": "Why do you not see this?" }
-      ]
+      ],
+      "topicId": "ps-b1-can"
     },
     {
       "number": 29,
@@ -708,5 +712,63 @@
         { "pashto": "ستا ژوند څنګه دی؟ زما ژوند ښه دی.", "en": "How is your life? My life is good." }
       ]
     }
-  ]
+  ],
+  "grammarTopics": {
+    "ps-b1-because-but": {
+      "title": "Because and But",
+      "pattern": "… ځکه چې … · … اما …",
+      "explanation": "ځکه چې means 'because' and comes before the reason, as in English: زه خوشحاله یم، ځکه چې زما کورنۍ ښه ده (I am happy because my family is good). اما means 'but': زما کور کوچنی دی، اما ښه دی (my house is small, but it is good).",
+      "fact": "A comma usually comes before ځکه چې and اما, which helps you see where the second half starts.",
+      "dialogue": [
+        {
+          "sp": "A",
+          "native": "زه خوشحاله یم، ځکه چې زما کورنۍ ښه ده.",
+          "en": "I am happy because my family is good."
+        },
+        {
+          "sp": "B",
+          "native": "زه خفه یم، ځکه چې زما ملګری ناروغ دی.",
+          "en": "I am sad because my friend is sick."
+        },
+        {
+          "sp": "A",
+          "native": "زه کار کوم، ځکه چې پیسې غواړم.",
+          "en": "I work because I want money."
+        },
+        {
+          "sp": "B",
+          "native": "زما ملګری خوشحاله دی، ځکه چې نوی کور لري.",
+          "en": "My friend is happy because he has a new house."
+        }
+      ]
+    },
+    "ps-b1-can": {
+      "title": "I Can: کولای شم",
+      "pattern": "کولای شم · کولای شې · کولای شي · کولای شو",
+      "explanation": "'Can' is کولای plus a short verb that carries the person: زه دا کولای شم (I can do this), ته دا کولای شې؟ (can you do this?), موږ دا کولای شو (we can do this). The thing you can do comes before it: زه دا کار کولای شم (I can do this work).",
+      "fact": "Notice the endings -م, -ې, -ي, -و again: they are the same person endings as in ځم, ځې, ځي, ځو.",
+      "dialogue": [
+        {
+          "sp": "A",
+          "native": "زه دا کولای شم.",
+          "en": "I can do this."
+        },
+        {
+          "sp": "B",
+          "native": "ته دا کولای شې؟",
+          "en": "Can you do this?"
+        },
+        {
+          "sp": "A",
+          "native": "زما ملګری دا کولای شي.",
+          "en": "My friend can do this."
+        },
+        {
+          "sp": "B",
+          "native": "موږ دا کولای شو.",
+          "en": "We can do this."
+        }
+      ]
+    }
+  }
 }
