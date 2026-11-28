@@ -31,6 +31,34 @@
           }
         ]
       },
+      "av-a1-pronouns": {
+        "title": "I, You, We, They: and two kinds of 'we'",
+        "pattern": "Дун · Мун · Нилъ / Ниж · Нуж · Эл",
+        "explanation": "The pronouns are Дун (I), Мун (you, one person), Нуж (you, several people) and Эл (they). Avar has TWO words for 'we': Нилъ means 'we, including you' and Ниж means 'we, but not you'. The 'to be' word after them still follows the class system: Дун вуго said by a man, Мун йиго to a woman, and руго for any plural (Нилъ руго, Нуж руго, Эл руго).",
+        "fact": "Many languages of the Caucasus split 'we' like this, and so does Chechen (тхо / вай).",
+        "dialogue": [
+          {
+            "sp": "A",
+            "native": "Дун вуго.",
+            "en": "I am here. (male speaker)"
+          },
+          {
+            "sp": "B",
+            "native": "Мун йиго.",
+            "en": "You are here. (female addressee)"
+          },
+          {
+            "sp": "A",
+            "native": "Нилъ руго.",
+            "en": "We are here. (inclusive)"
+          },
+          {
+            "sp": "B",
+            "native": "Ниж руго.",
+            "en": "We are here. (exclusive)"
+          }
+        ]
+      },
       "a2-possession-dir": {
         "title": "Possession: дир (my)",
         "pattern": "дир (my) + [possessed noun, bare form] + copula (agreeing with the POSSESSED noun's class)",
@@ -189,10 +217,10 @@
                 "blankedEn": "___ day!",
                 "answer": "Good",
                 "options": [
-                  "chin",
-                  "small",
+                  "warrior",
+                  "What's",
                   "Good",
-                  "eighteen"
+                  "water"
                 ]
               },
               {
@@ -298,9 +326,9 @@
                 "answer": "Please",
                 "options": [
                   "Please",
-                  "tree",
-                  "twenty",
-                  "seventeen"
+                  "example",
+                  "addressee",
+                  "country"
                 ]
               },
               {
@@ -409,10 +437,10 @@
                 "blankedEn": "What's your ___",
                 "answer": "name",
                 "options": [
-                  "pencil",
-                  "goose",
+                  "husband",
+                  "squirrel",
                   "name",
-                  "sixteen"
+                  "pepper"
                 ]
               },
               {
@@ -618,10 +646,10 @@
                 "blankedEn": "That is ___",
                 "answer": "four",
                 "options": [
-                  "skin",
+                  "soul",
                   "four",
-                  "Thursday",
-                  "black"
+                  "chin",
+                  "bird"
                 ]
               },
               {
@@ -731,9 +759,9 @@
                 "answer": "eight",
                 "options": [
                   "eight",
-                  "stallion",
-                  "mouse",
-                  "Good"
+                  "Sorry",
+                  "knee",
+                  "falcon"
                 ]
               },
               {
@@ -846,10 +874,10 @@
                 "blankedEn": "That is ___",
                 "answer": "twelve",
                 "options": [
-                  "rice",
-                  "Monday",
+                  "year",
+                  "wind",
                   "twelve",
-                  "white"
+                  "letter"
                 ]
               },
               {
@@ -966,10 +994,10 @@
                 "blankedEn": "That is ___",
                 "answer": "sixteen",
                 "options": [
-                  "foot",
+                  "silver",
                   "sixteen",
-                  "inclusive",
-                  "three"
+                  "family",
+                  "hour"
                 ]
               },
               {
@@ -1084,10 +1112,10 @@
                 "blankedEn": "That is ___",
                 "answer": "twenty",
                 "options": [
-                  "road",
-                  "Friday",
+                  "shop",
+                  "goose",
                   "twenty",
-                  "knee"
+                  "market"
                 ]
               },
               {
@@ -1311,9 +1339,9 @@
                 "answer": "husband",
                 "options": [
                   "husband",
-                  "liver",
-                  "sister",
-                  "fifteen"
+                  "bean",
+                  "trip",
+                  "hedgehog"
                 ]
               },
               {
@@ -1423,9 +1451,9 @@
                 "answer": "woman",
                 "options": [
                   "woman",
-                  "fifty",
-                  "butterfly",
-                  "snake"
+                  "female",
+                  "elephant",
+                  "feather"
                 ]
               },
               {
@@ -1585,9 +1613,9 @@
                 "blankedEn": "There is ___",
                 "answer": "water",
                 "options": [
-                  "snow",
-                  "tiger",
-                  "sugar",
+                  "stallion",
+                  "hand",
+                  "beard",
                   "water"
                 ]
               },
@@ -2027,10 +2055,10 @@
                 "blankedEn": "The dog is ___",
                 "answer": "white",
                 "options": [
-                  "intellect",
-                  "green",
+                  "craftsman",
+                  "bull",
                   "white",
-                  "sixty"
+                  "sister"
                 ]
               },
               {
@@ -2427,9 +2455,9 @@
                 "blankedEn": "There is ___",
                 "answer": "light",
                 "options": [
-                  "strength",
-                  "nineteen",
-                  "well",
+                  "speaker",
+                  "mouse",
+                  "bear",
                   "light"
                 ]
               },
@@ -2539,10 +2567,10 @@
                 "blankedEn": "There is a ___",
                 "answer": "feather",
                 "options": [
-                  "brother",
-                  "cheese",
+                  "Please",
+                  "health",
                   "feather",
-                  "elephant"
+                  "Wednesday"
                 ]
               },
               {
@@ -2651,10 +2679,10 @@
                 "blankedEn": "There is a ___",
                 "answer": "lesson",
                 "options": [
-                  "nineteen",
+                  "mouse",
                   "lesson",
-                  "crow",
-                  "example"
+                  "liver",
+                  "journey"
                 ]
               },
               {
@@ -2860,10 +2888,10 @@
                 "blankedEn": "We are here. ___",
                 "answer": "exclusive",
                 "options": [
-                  "treasure",
-                  "bull",
+                  "mouse",
+                  "human",
                   "exclusive",
-                  "nineteen"
+                  "trip"
                 ]
               },
               {
@@ -2965,7 +2993,8 @@
                 ]
               }
             ],
-            "titleNative": "Гьалбал рагӀаби"
+            "titleNative": "Гьалбал рагӀаби",
+            "topicId": "av-a1-pronouns"
           },
           {
             "id": "av-a1-8",
@@ -3080,9 +3109,9 @@
                 "answer": "water",
                 "options": [
                   "water",
-                  "strength",
-                  "sugar",
-                  "seventeen"
+                  "speaker",
+                  "beard",
+                  "country"
                 ]
               },
               {
@@ -3192,9 +3221,9 @@
                 "answer": "plural",
                 "options": [
                   "plural",
-                  "onion",
-                  "Monday",
-                  "exclusive"
+                  "apple",
+                  "wind",
+                  "moon"
                 ]
               },
               {
@@ -3415,10 +3444,10 @@
                 "blankedEn": "That is ___",
                 "answer": "fifty",
                 "options": [
-                  "hand",
-                  "mouse",
+                  "three",
+                  "knee",
                   "fifty",
-                  "fire"
+                  "seven"
                 ]
               },
               {
@@ -3532,9 +3561,9 @@
                 "answer": "ninety",
                 "options": [
                   "ninety",
-                  "sister",
-                  "Saturday",
-                  "water"
+                  "trip",
+                  "Thank",
+                  "wolf"
                 ]
               },
               {
@@ -3744,10 +3773,10 @@
                 "blankedEn": "It is ___",
                 "answer": "Thursday",
                 "options": [
-                  "year",
-                  "short",
+                  "finger",
+                  "lamp",
                   "Thursday",
-                  "lamp"
+                  "five"
                 ]
               },
               {
@@ -3856,9 +3885,9 @@
                 "blankedEn": "There is a ___",
                 "answer": "week",
                 "options": [
-                  "window",
-                  "onion",
-                  "four",
+                  "eight",
+                  "apple",
+                  "lesson",
                   "week"
                 ]
               },
@@ -4019,10 +4048,10 @@
                 "blankedEn": "There is a ___",
                 "answer": "gate",
                 "options": [
-                  "eleven",
+                  "woman",
                   "gate",
-                  "name",
-                  "full"
+                  "forty",
+                  "snake"
                 ]
               },
               {
@@ -4131,9 +4160,9 @@
                 "blankedEn": "There is a ___",
                 "answer": "yard",
                 "options": [
-                  "neck",
-                  "squirrel",
-                  "cheese",
+                  "book",
+                  "camel",
+                  "health",
                   "yard"
                 ]
               },
@@ -4243,10 +4272,10 @@
                 "blankedEn": "There is a ___",
                 "answer": "country",
                 "options": [
-                  "crow",
-                  "people",
+                  "liver",
+                  "strength",
                   "country",
-                  "cloud"
+                  "fire"
                 ]
               },
               {
@@ -4427,10 +4456,10 @@
                 "blankedEn": "The ___ is here.",
                 "answer": "sister",
                 "options": [
-                  "life",
+                  "yard",
                   "sister",
-                  "strength",
-                  "rice"
+                  "speaker",
+                  "year"
                 ]
               },
               {
@@ -4644,10 +4673,10 @@
                 "blankedEn": "The master ___ is here.",
                 "answer": "craftsman",
                 "options": [
-                  "human",
-                  "fire",
+                  "shovel",
+                  "seven",
                   "craftsman",
-                  "feather"
+                  "goat"
                 ]
               },
               {
@@ -4756,10 +4785,10 @@
                 "blankedEn": "The ___ is here.",
                 "answer": "warrior",
                 "options": [
-                  "silver",
+                  "daughter",
                   "warrior",
-                  "daughterinlaw",
-                  "meat"
+                  "fort",
+                  "response"
                 ]
               },
               {
@@ -4919,9 +4948,9 @@
                 "blankedEn": "There is a ___",
                 "answer": "bear",
                 "options": [
-                  "Monday",
-                  "fourteen",
-                  "heart",
+                  "wind",
+                  "onion",
+                  "fish",
                   "bear"
                 ]
               },
@@ -5131,9 +5160,9 @@
                 "blankedEn": "There is a ___",
                 "answer": "goat",
                 "options": [
-                  "person",
-                  "village",
-                  "long",
+                  "friend",
+                  "sixty",
+                  "people",
                   "goat"
                 ]
               },
@@ -5340,9 +5369,9 @@
                 "blankedEn": "There is a ___",
                 "answer": "shovel",
                 "options": [
-                  "thought",
-                  "country",
-                  "pearl",
+                  "thousand",
+                  "happiness",
+                  "star",
                   "shovel"
                 ]
               },
@@ -5452,10 +5481,10 @@
                 "blankedEn": "There is a ___",
                 "answer": "beard",
                 "options": [
-                  "wire",
+                  "life",
                   "beard",
-                  "camel",
-                  "tree"
+                  "eighteen",
+                  "example"
                 ]
               },
               {
@@ -5564,10 +5593,10 @@
                 "blankedEn": "There is a ___",
                 "answer": "lung",
                 "options": [
-                  "year",
+                  "finger",
                   "lung",
-                  "sugar",
-                  "father"
+                  "beard",
+                  "healthy"
                 ]
               },
               {
@@ -5781,9 +5810,9 @@
                 "blankedEn": "The horse is ___",
                 "answer": "healthy",
                 "options": [
-                  "news",
-                  "long",
-                  "mother",
+                  "mirror",
+                  "people",
+                  "intellect",
                   "healthy"
                 ]
               },
@@ -5901,10 +5930,10 @@
                 "blankedEn": "The ___ is full.",
                 "answer": "glass",
                 "options": [
-                  "response",
-                  "lesson",
+                  "long",
+                  "heart",
                   "glass",
-                  "snake"
+                  "feather"
                 ]
               },
               {
@@ -6072,10 +6101,10 @@
                 "blankedEn": "My ___ is here.",
                 "answer": "mother",
                 "options": [
-                  "yard",
-                  "thousand",
+                  "sixteen",
+                  "Hello",
                   "mother",
-                  "speaker"
+                  "Friday"
                 ]
               },
               {
@@ -6192,10 +6221,10 @@
                 "blankedEn": "My ___ is here. / I have a horse.",
                 "answer": "horse",
                 "options": [
-                  "Friday",
+                  "goose",
                   "horse",
-                  "lion",
-                  "thirty"
+                  "Tuesday",
+                  "daughterinlaw"
                 ]
               },
               {
@@ -6418,10 +6447,10 @@
                 "blankedEn": "There is a ___",
                 "answer": "mouth",
                 "options": [
-                  "round",
+                  "thought",
                   "mouth",
-                  "Good",
-                  "book"
+                  "falcon",
+                  "moustache"
                 ]
               },
               {
@@ -6630,9 +6659,9 @@
                 "blankedEn": "There is a ___",
                 "answer": "forehead",
                 "options": [
-                  "skin",
                   "soul",
-                  "What's",
+                  "teacher",
+                  "Sunday",
                   "forehead"
                 ]
               },
@@ -6839,10 +6868,10 @@
                 "blankedEn": "There is a ___",
                 "answer": "bean",
                 "options": [
-                  "fast",
+                  "lung",
                   "bean",
-                  "person",
-                  "window"
+                  "friend",
+                  "eight"
                 ]
               },
               {
@@ -6951,10 +6980,10 @@
                 "blankedEn": "There is ___",
                 "answer": "wine",
                 "options": [
-                  "morning",
+                  "neck",
                   "wine",
-                  "What's",
-                  "seven"
+                  "Sunday",
+                  "nine"
                 ]
               },
               {
@@ -7189,9 +7218,9 @@
                 "blankedEn": "There is a ___",
                 "answer": "year",
                 "options": [
-                  "hedgehog",
-                  "intellect",
-                  "Wednesday",
+                  "fast",
+                  "finger",
+                  "brother",
                   "year"
                 ]
               },
@@ -7356,9 +7385,9 @@
                 "blankedEn": "There is a ___",
                 "answer": "journey",
                 "options": [
-                  "week",
-                  "rice",
-                  "brother",
+                  "night",
+                  "year",
+                  "Please",
                   "journey"
                 ]
               },
@@ -7468,10 +7497,10 @@
                 "blankedEn": "There is a ___",
                 "answer": "pocket",
                 "options": [
-                  "book",
+                  "moustache",
                   "pocket",
-                  "five",
-                  "water"
+                  "thirty",
+                  "wolf"
                 ]
               },
               {
@@ -7656,9 +7685,9 @@
                 "blankedEn": "There is a ___",
                 "answer": "thought",
                 "options": [
-                  "water",
-                  "sugar",
-                  "four",
+                  "wolf",
+                  "beard",
+                  "lesson",
                   "thought"
                 ]
               },
@@ -7874,9 +7903,9 @@
                 "answer": "eagle",
                 "options": [
                   "eagle",
-                  "hand",
-                  "falcon",
-                  "butterfly"
+                  "three",
+                  "seventy",
+                  "elephant"
                 ]
               },
               {
@@ -7985,9 +8014,9 @@
                 "blankedEn": "There is a ___",
                 "answer": "hedgehog",
                 "options": [
-                  "addressee",
-                  "field",
-                  "neck",
+                  "cheese",
+                  "blanket",
+                  "book",
                   "hedgehog"
                 ]
               },
@@ -8098,9 +8127,9 @@
                 "answer": "mare",
                 "options": [
                   "mare",
-                  "history",
-                  "stallion",
-                  "white"
+                  "hundred",
+                  "Sorry",
+                  "letter"
                 ]
               },
               {
@@ -8315,9 +8344,9 @@
                 "answer": "mother",
                 "options": [
                   "mother",
-                  "heart",
-                  "news",
-                  "speaker"
+                  "fish",
+                  "mirror",
+                  "Friday"
                 ]
               },
               {
@@ -8434,10 +8463,10 @@
                 "blankedEn": "Your ___ is here.",
                 "answer": "house",
                 "options": [
-                  "field",
+                  "blanket",
                   "house",
-                  "What's",
-                  "cloud"
+                  "Sunday",
+                  "fire"
                 ]
               },
               {
