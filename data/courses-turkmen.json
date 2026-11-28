@@ -15,7 +15,92 @@
       "grammarNote": "Sapak",
       "didYouKnow": "Bilim"
     },
-    "grammarTopics": {},
+    "grammarTopics": {
+      "tk-a1-be": {
+        "title": "This Is …: no word for 'is'",
+        "pattern": "Bu kitap · Ol oglan · Men gowy",
+        "explanation": "Turkmen usually leaves out am / is / are. Bu kitap is literally 'this book' and means 'this is a book'; Ol oglan means 'that is a boy' or 'he is a boy'; Men gowy means 'I am fine'. The little words to know: Men (I), Sen (you), Ol (he, she, it or that), Bu (this).",
+        "fact": "Ol is used for both 'he' and 'she': Turkmen, like Turkish and Tatar, has no gender in its pronouns.",
+        "dialogue": [
+          {
+            "sp": "A",
+            "native": "Bu gyz.",
+            "en": "This is a girl."
+          },
+          {
+            "sp": "B",
+            "native": "Ol oglan.",
+            "en": "That is a boy."
+          },
+          {
+            "sp": "A",
+            "native": "Ol gowy oglan.",
+            "en": "He is a good boy."
+          },
+          {
+            "sp": "B",
+            "native": "Meniň dostum ýaş.",
+            "en": "My friend is young."
+          }
+        ]
+      },
+      "tk-a1-possessive": {
+        "title": "My and Your: an ending on the noun",
+        "pattern": "meniň adym · meniň dostum · adyň",
+        "explanation": "To say 'my', Turkmen adds an ending to the noun itself: ad (name) → adym (my name), dost (friend) → dostum, eje (mother) → ejem. The word meniň ('my') usually comes in front as well, so possession is shown twice: meniň adym. 'Your' is the ending -ň: adyň (your name). The vowel in the ending (-ym, -im, -um, -üm) follows the vowels of the word.",
+        "fact": "Words ending in a vowel just add -m: maşgala (family) → maşgalam (my family).",
+        "dialogue": [
+          {
+            "sp": "A",
+            "native": "Meniň adym...",
+            "en": "My name is..."
+          },
+          {
+            "sp": "B",
+            "native": "Adyň näme?",
+            "en": "What is your name?"
+          },
+          {
+            "sp": "A",
+            "native": "Bu meniň ejem.",
+            "en": "This is my mother."
+          },
+          {
+            "sp": "B",
+            "native": "Bu meniň kakam.",
+            "en": "This is my father."
+          }
+        ]
+      },
+      "tk-a1-bar": {
+        "title": "I Have, There Is: bar",
+        "pattern": "Meniň agam bar · Öýde bir kitap bar",
+        "explanation": "Turkmen has no verb 'to have'. It says 'my brother exists' instead: Meniň agam bar = I have an elder brother. The same word bar means 'there is': Öýde bir kitap bar = there is one book in the house (öý = house, -de = in).",
+        "fact": "The opposite of bar is ýok: 'there isn't' or 'I don't have'.",
+        "dialogue": [
+          {
+            "sp": "A",
+            "native": "Meniň agam bar.",
+            "en": "I have an elder brother."
+          },
+          {
+            "sp": "B",
+            "native": "Meniň uýam bar.",
+            "en": "I have a sister."
+          },
+          {
+            "sp": "A",
+            "native": "Meniň bir dostum bar.",
+            "en": "I have one friend."
+          },
+          {
+            "sp": "B",
+            "native": "Öýde bir kitap bar.",
+            "en": "There is one book in the house."
+          }
+        ]
+      }
+    },
     "levels": [
       {
         "id": "a1",
@@ -131,10 +216,10 @@
                 "blankedEn": "I am ___",
                 "answer": "fine",
                 "options": [
-                  "three",
+                  "Hello",
                   "fine",
-                  "young",
-                  "elder"
+                  "sister",
+                  "Seven"
                 ]
               },
               {
@@ -232,7 +317,8 @@
                 ]
               }
             ],
-            "titleNative": "Salamlar"
+            "titleNative": "Salamlar",
+            "topicId": "tk-a1-possessive"
           },
           {
             "id": "tk-a1-2",
@@ -350,10 +436,10 @@
                 "blankedEn": "What is your ___",
                 "answer": "name",
                 "options": [
-                  "nine",
+                  "sisters",
                   "name",
-                  "child",
-                  "good"
+                  "girl",
+                  "father"
                 ]
               },
               {
@@ -455,7 +541,8 @@
                 ]
               }
             ],
-            "titleNative": "Atlar"
+            "titleNative": "Atlar",
+            "topicId": "tk-a1-be"
           },
           {
             "id": "tk-a1-3",
@@ -577,9 +664,9 @@
                 "blankedEn": "I have an elder ___",
                 "answer": "brother",
                 "options": [
-                  "girl",
-                  "Hello",
-                  "sister",
+                  "elder",
+                  "fine",
+                  "good",
                   "brother"
                 ]
               },
@@ -686,7 +773,8 @@
                 ]
               }
             ],
-            "titleNative": "Maşgala"
+            "titleNative": "Maşgala",
+            "topicId": "tk-a1-possessive"
           },
           {
             "id": "tk-a1-4",
@@ -812,10 +900,10 @@
                 "blankedEn": "I have one ___",
                 "answer": "friend",
                 "options": [
-                  "young",
+                  "sister",
                   "friend",
-                  "book",
-                  "family"
+                  "child",
+                  "three"
                 ]
               },
               {
@@ -923,7 +1011,8 @@
                 ]
               }
             ],
-            "titleNative": "Sanlar"
+            "titleNative": "Sanlar",
+            "topicId": "tk-a1-bar"
           }
         ]
       }

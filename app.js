@@ -2667,6 +2667,13 @@
   // The unit's own grammar topic; failing that, the most recent topic taught
   // earlier in the same level (most courses attach a topic to one lesson and
   // keep using it in the lessons after).
+  function guideTopicsOf(ch) {
+    const has = id => id && course.grammarTopics && course.grammarTopics[id];
+    const ids = [...new Set(ch.lessons.map(l => l.topicId).filter(has))].slice(0, 3);
+    if (ids.length) return ids.map(id => ({ ...course.grammarTopics[id], own: true }));
+    const one = guideTopicOf(ch);
+    return one ? [one] : [];
+  }
   function guideTopicOf(ch) {
     const has = id => id && course.grammarTopics && course.grammarTopics[id];
     const tid = ch.lessons.map(l => l.topicId).find(has);
@@ -2683,14 +2690,15 @@
   function showGuidebook(ch) {
     if (!ch) return;
     session = null; story = null;
-    const topic = guideTopicOf(ch);
+    const topics = guideTopicsOf(ch);
+    const topic = topics[0] || null;
     const phrases = [];
     const seen = new Set();
     ch.lessons.forEach(l => lessonPairs(l).forEach(pr => { if (!seen.has(pr.native) && phrases.length < 12) { seen.add(pr.native); phrases.push(pr); } }));
     const done = ch.lessons.filter(l => progress.completedLessons.includes(l.id)).length;
-    const plain = topic ? [topic.pattern, topic.explanation, topic.fact].filter(Boolean).join(" ") : "";
+    const plain = topics.map(tp => [tp.pattern, tp.explanation, tp.fact].filter(Boolean).join(" ")).join(" ");
     const gloss = glossaryFor(plain);
-    const dialogue = topic && topic.dialogue && topic.dialogue.length ? topic.dialogue : null;
+    const dialogue = (() => { const d = topics.flatMap(tp => (tp.dialogue || []).slice(0, topics.length > 1 ? 2 : 6)); return d.length ? d : null; })();
     const check = shuffled(phrases).slice(0, 3);
     const langName = course.languageName || course.title;
     setTab("lesson");
@@ -2705,7 +2713,7 @@
           <span class="guide-emblem">${chapterEmblem(ch.stem)}</span>
           <h2>${ch.stem}</h2>
           ${ch.native ? `<p class="guide-native" dir="auto">${ch.native}</p>` : ""}
-          <p class="guide-goal">In this chapter you'll learn <b>${phrases.length} key phrases</b>${topic && topic.own ? ` and one grammar idea: <b>${topic.title}</b>` : ""}. ${done ? `You've done ${done} of ${ch.lessons.length} lessons.` : "Read this first, or come back whenever you're stuck."}</p>
+          <p class="guide-goal">In this chapter you'll learn <b>${phrases.length} key phrases</b>${topic && topic.own ? (topics.length > 1 ? ` and ${topics.length} grammar ideas` : ` and one grammar idea: <b>${topic.title}</b>`) : ""}. ${done ? `You've done ${done} of ${ch.lessons.length} lessons.` : "Read this first, or come back whenever you're stuck."}</p>
         </header>
 
         <section class="guide-sec">
@@ -2721,9 +2729,11 @@
         ${topic ? `<section class="guide-sec">
           <h3><span class="gs-num">2</span> ${topic.own ? "How it works" : "Grammar you're still using"}</h3>
           ${topic.own ? "" : `<p class="guide-help">This unit keeps practising grammar from a little earlier: <b>${topic.title}</b>.</p>`}
-          ${topic.pattern ? `<div class="guide-pattern"><span>The pattern</span><div dir="auto">${topic.pattern}</div></div>` : ""}
-          ${topic.explanation ? `<p class="guide-expl">${isolateRtl(topic.explanation)}</p>` : ""}
-          ${topic.fact ? `<p class="guide-fact"><b>Good to know</b> ${isolateRtl(topic.fact)}</p>` : ""}
+          ${topics.map((tp, ti) => `
+          ${topics.length > 1 ? `<h4 class="guide-sub">${ti + 1}. ${tp.title}</h4>` : ""}
+          ${tp.pattern ? `<div class="guide-pattern"><span>The pattern</span><div dir="auto">${tp.pattern}</div></div>` : ""}
+          ${tp.explanation ? `<p class="guide-expl">${isolateRtl(tp.explanation)}</p>` : ""}
+          ${tp.fact ? `<p class="guide-fact"><b>Good to know</b> ${isolateRtl(tp.fact)}</p>` : ""}`).join("")}
           ${gloss.length ? `<details class="guide-gloss" open><summary>New to grammar words? Here's what they mean</summary>
             <dl>${gloss.map(g => `<div><dt>${g.term}</dt><dd>${g.def}</dd></div>`).join("")}</dl></details>` : ""}
         </section>` : ""}
