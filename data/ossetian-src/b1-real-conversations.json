@@ -192,7 +192,8 @@
           "os": "Кӕдӕм цӕут?",
           "en": "Where are you going?"
         }
-      ]
+      ],
+      "topicId": "os-b1-questions"
     },
     {
       "number": 110,
@@ -263,7 +264,8 @@
           "os": "Кухтӕ ныхс!",
           "en": "Wash your hands!"
         }
-      ]
+      ],
+      "topicId": "os-b1-commands"
     },
     {
       "number": 111,
@@ -503,7 +505,8 @@
           "os": "Михтӕ фесӕфтысты.",
           "en": "The clouds disappeared."
         }
-      ]
+      ],
+      "topicId": "os-b1-past"
     },
     {
       "number": 115,
@@ -558,7 +561,150 @@
           "os": "Цӕттӕ у.",
           "en": "Done."
         }
+      ],
+      "topicId": "a2-present-full"
+    }
+  ],
+  "grammarTopics": {
+    "os-b1-questions": {
+      "title": "Question Words",
+      "pattern": "Цы? · Чи? · Кӕм? · Кӕдӕм? · Кӕд? · Кӕцы?",
+      "explanation": "The question words are Цы (what), Чи (who), Кӕм (where, at which place), Кӕдӕм (where to), Кӕд (when) and Кӕцы (which one). Ossetian separates 'where' and 'where to': Кӕм? asks about a place, Кӕдӕм? about a direction.",
+      "fact": "Чи у? is 'who is it?' and Чи стут? is 'who are you (several people)?': the 'to be' word after the question changes with the person.",
+      "dialogue": [
+        {
+          "sp": "A",
+          "native": "Цы?",
+          "en": "What?"
+        },
+        {
+          "sp": "B",
+          "native": "Кӕм?",
+          "en": "Where?"
+        },
+        {
+          "sp": "A",
+          "native": "Кӕдӕм?",
+          "en": "Where (to)?"
+        },
+        {
+          "sp": "B",
+          "native": "Кӕд?",
+          "en": "When?"
+        }
+      ]
+    },
+    "os-b1-future": {
+      "title": "I Will: -дзын-",
+      "pattern": "ацӕудзынӕн · кӕндзынӕн · фӕлӕудзыстам",
+      "explanation": "The future is made by putting -дзын- (or -дзыс-) between the verb and its personal ending: Ӕз тӕккӕ ацӕудзынӕн (I'll go now), Теннисӕй хъазгӕ кӕндзынӕн (I will play tennis), Мах ам фӕлӕудзыстам (we'll wait here). Нӕ before the verb makes it negative: Нӕ уын зӕгъдзынӕн (I won't tell you).",
+      "fact": "Listen for the 'dz' sound: when you hear -дзын- inside a verb, it is about the future.",
+      "dialogue": [
+        {
+          "sp": "A",
+          "native": "Ӕз тӕккӕ ацӕудзынӕн.",
+          "en": "I'll go now."
+        },
+        {
+          "sp": "B",
+          "native": "Мах ам фӕлӕудзыстам.",
+          "en": "We'll wait here."
+        },
+        {
+          "sp": "A",
+          "native": "Нӕ уын зӕгъдзынӕн.",
+          "en": "I won't tell you."
+        },
+        {
+          "sp": "B",
+          "native": "Сахаты фӕстӕ фӕуыдзынӕн.",
+          "en": "I'll be done in an hour."
+        }
+      ]
+    },
+    "os-b1-past": {
+      "title": "What Happened: two kinds of past",
+      "pattern": "сарӕзтон · бахордтон · уыдтӕн · фембӕлдтӕн",
+      "explanation": "In the past, 'I' has two different endings. Verbs that act on something (fix it, eat the borsch, break a glass) end in -он: Ӕз ӕй сарӕзтон (I fixed it), Борщ бахордтон (I've eaten the borsch), Агувзӕ асастон (I broke a glass). Verbs that don't act on anything end in -ӕн: Куысты уыдтӕн (I was at work), Хнон Марийӕйыл фембӕлдтӕн (I met Mary yesterday).",
+      "fact": "For he / she the same split shows up as -та (балхӕдта, bought) versus -ди (сыстади, stood up).",
+      "dialogue": [
+        {
+          "sp": "A",
+          "native": "Ӕз ӕй сарӕзтон.",
+          "en": "I fixed it."
+        },
+        {
+          "sp": "B",
+          "native": "Агувзӕ асастон.",
+          "en": "I broke a glass."
+        },
+        {
+          "sp": "A",
+          "native": "Куысты уыдтӕн.",
+          "en": "I was at work."
+        },
+        {
+          "sp": "B",
+          "native": "Уи сыстади.",
+          "en": "He stood up."
+        }
+      ]
+    },
+    "os-b1-commands": {
+      "title": "Get Up! Sit Down! Commands",
+      "pattern": "Сыст! · Ӕрбад! · Бадут! · Радт мын",
+      "explanation": "To tell one person to do something, use the bare verb, often with a little prefix that adds direction: Сыст! (get up!), Ӕрбад! (sit down!), Байхъус! (listen!), Райс! (take it!). Speaking to several people, or politely, add -ут: Бадут! (sit!). мын after the verb means 'to me': Радт мын ӕндӕр (give me another one), Зӕгъ ма мын (tell me).",
+      "fact": "табуафси means 'please': Томмӕ фӕдзурут, табуафси (please call Tom).",
+      "dialogue": [
+        {
+          "sp": "A",
+          "native": "Сыст!",
+          "en": "Get up!"
+        },
+        {
+          "sp": "B",
+          "native": "Ӕрбад!",
+          "en": "Sit down!"
+        },
+        {
+          "sp": "A",
+          "native": "Байхъус!",
+          "en": "Listen!"
+        },
+        {
+          "sp": "B",
+          "native": "Райс!",
+          "en": "Take it!"
+        }
+      ]
+    },
+    "os-b1-this": {
+      "title": "This Is, These Are",
+      "pattern": "Ай … у · Адон … сты",
+      "explanation": "Ай means 'this' and Адон 'these'. 'Is' is у and 'are' is сты, and they usually come at the end: Ай кружка у (this is a cup), Ай фӕрӕт у (this is an ax), Адон Томӕн сты (these are for Tom).",
+      "fact": "у and сты are the same 'to be' words you met with the pronouns: дӕн (I am), дӕ (you are), у (he / she / it is).",
+      "dialogue": [
+        {
+          "sp": "A",
+          "native": "Ай кружка у.",
+          "en": "This is a cup."
+        },
+        {
+          "sp": "B",
+          "native": "Ай фӕрӕт у.",
+          "en": "This is an ax."
+        },
+        {
+          "sp": "A",
+          "native": "Адон Томӕн сты.",
+          "en": "These are for Tom."
+        },
+        {
+          "sp": "B",
+          "native": "Ай мӕнӕн уыди?",
+          "en": "Was this for me?"
+        }
       ]
     }
-  ]
+  }
 }

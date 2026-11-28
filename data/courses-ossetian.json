@@ -276,6 +276,146 @@
             "en": "I need water."
           }
         ]
+      },
+      "os-b1-questions": {
+        "title": "Question Words",
+        "pattern": "Цы? · Чи? · Кӕм? · Кӕдӕм? · Кӕд? · Кӕцы?",
+        "explanation": "The question words are Цы (what), Чи (who), Кӕм (where, at which place), Кӕдӕм (where to), Кӕд (when) and Кӕцы (which one). Ossetian separates 'where' and 'where to': Кӕм? asks about a place, Кӕдӕм? about a direction.",
+        "fact": "Чи у? is 'who is it?' and Чи стут? is 'who are you (several people)?': the 'to be' word after the question changes with the person.",
+        "dialogue": [
+          {
+            "sp": "A",
+            "native": "Цы?",
+            "en": "What?"
+          },
+          {
+            "sp": "B",
+            "native": "Кӕм?",
+            "en": "Where?"
+          },
+          {
+            "sp": "A",
+            "native": "Кӕдӕм?",
+            "en": "Where (to)?"
+          },
+          {
+            "sp": "B",
+            "native": "Кӕд?",
+            "en": "When?"
+          }
+        ]
+      },
+      "os-b1-future": {
+        "title": "I Will: -дзын-",
+        "pattern": "ацӕудзынӕн · кӕндзынӕн · фӕлӕудзыстам",
+        "explanation": "The future is made by putting -дзын- (or -дзыс-) between the verb and its personal ending: Ӕз тӕккӕ ацӕудзынӕн (I'll go now), Теннисӕй хъазгӕ кӕндзынӕн (I will play tennis), Мах ам фӕлӕудзыстам (we'll wait here). Нӕ before the verb makes it negative: Нӕ уын зӕгъдзынӕн (I won't tell you).",
+        "fact": "Listen for the 'dz' sound: when you hear -дзын- inside a verb, it is about the future.",
+        "dialogue": [
+          {
+            "sp": "A",
+            "native": "Ӕз тӕккӕ ацӕудзынӕн.",
+            "en": "I'll go now."
+          },
+          {
+            "sp": "B",
+            "native": "Мах ам фӕлӕудзыстам.",
+            "en": "We'll wait here."
+          },
+          {
+            "sp": "A",
+            "native": "Нӕ уын зӕгъдзынӕн.",
+            "en": "I won't tell you."
+          },
+          {
+            "sp": "B",
+            "native": "Сахаты фӕстӕ фӕуыдзынӕн.",
+            "en": "I'll be done in an hour."
+          }
+        ]
+      },
+      "os-b1-past": {
+        "title": "What Happened: two kinds of past",
+        "pattern": "сарӕзтон · бахордтон · уыдтӕн · фембӕлдтӕн",
+        "explanation": "In the past, 'I' has two different endings. Verbs that act on something (fix it, eat the borsch, break a glass) end in -он: Ӕз ӕй сарӕзтон (I fixed it), Борщ бахордтон (I've eaten the borsch), Агувзӕ асастон (I broke a glass). Verbs that don't act on anything end in -ӕн: Куысты уыдтӕн (I was at work), Хнон Марийӕйыл фембӕлдтӕн (I met Mary yesterday).",
+        "fact": "For he / she the same split shows up as -та (балхӕдта, bought) versus -ди (сыстади, stood up).",
+        "dialogue": [
+          {
+            "sp": "A",
+            "native": "Ӕз ӕй сарӕзтон.",
+            "en": "I fixed it."
+          },
+          {
+            "sp": "B",
+            "native": "Агувзӕ асастон.",
+            "en": "I broke a glass."
+          },
+          {
+            "sp": "A",
+            "native": "Куысты уыдтӕн.",
+            "en": "I was at work."
+          },
+          {
+            "sp": "B",
+            "native": "Уи сыстади.",
+            "en": "He stood up."
+          }
+        ]
+      },
+      "os-b1-commands": {
+        "title": "Get Up! Sit Down! Commands",
+        "pattern": "Сыст! · Ӕрбад! · Бадут! · Радт мын",
+        "explanation": "To tell one person to do something, use the bare verb, often with a little prefix that adds direction: Сыст! (get up!), Ӕрбад! (sit down!), Байхъус! (listen!), Райс! (take it!). Speaking to several people, or politely, add -ут: Бадут! (sit!). мын after the verb means 'to me': Радт мын ӕндӕр (give me another one), Зӕгъ ма мын (tell me).",
+        "fact": "табуафси means 'please': Томмӕ фӕдзурут, табуафси (please call Tom).",
+        "dialogue": [
+          {
+            "sp": "A",
+            "native": "Сыст!",
+            "en": "Get up!"
+          },
+          {
+            "sp": "B",
+            "native": "Ӕрбад!",
+            "en": "Sit down!"
+          },
+          {
+            "sp": "A",
+            "native": "Байхъус!",
+            "en": "Listen!"
+          },
+          {
+            "sp": "B",
+            "native": "Райс!",
+            "en": "Take it!"
+          }
+        ]
+      },
+      "os-b1-this": {
+        "title": "This Is, These Are",
+        "pattern": "Ай … у · Адон … сты",
+        "explanation": "Ай means 'this' and Адон 'these'. 'Is' is у and 'are' is сты, and they usually come at the end: Ай кружка у (this is a cup), Ай фӕрӕт у (this is an ax), Адон Томӕн сты (these are for Tom).",
+        "fact": "у and сты are the same 'to be' words you met with the pronouns: дӕн (I am), дӕ (you are), у (he / she / it is).",
+        "dialogue": [
+          {
+            "sp": "A",
+            "native": "Ай кружка у.",
+            "en": "This is a cup."
+          },
+          {
+            "sp": "B",
+            "native": "Ай фӕрӕт у.",
+            "en": "This is an ax."
+          },
+          {
+            "sp": "A",
+            "native": "Адон Томӕн сты.",
+            "en": "These are for Tom."
+          },
+          {
+            "sp": "B",
+            "native": "Ай мӕнӕн уыди?",
+            "en": "Was this for me?"
+          }
+        ]
       }
     },
     "levels": [
@@ -394,9 +534,9 @@
                 "answer": "Fine",
                 "options": [
                   "Fine",
-                  "arrow",
-                  "Hold",
-                  "deer"
+                  "room",
+                  "Hurry",
+                  "parrot"
                 ]
               },
               {
@@ -729,10 +869,10 @@
                 "blankedEn": "That is ___",
                 "answer": "four",
                 "options": [
-                  "legion",
+                  "monk",
                   "four",
-                  "Thanks",
-                  "rats"
+                  "won't",
+                  "found"
                 ]
               },
               {
@@ -849,9 +989,9 @@
                 "blankedEn": "That is ___",
                 "answer": "eight",
                 "options": [
-                  "You're",
                   "something",
-                  "honor",
+                  "Heshe",
+                  "thick",
                   "eight"
                 ]
               },
@@ -969,10 +1109,10 @@
                 "blankedEn": "That is ___",
                 "answer": "twelve",
                 "options": [
-                  "year",
-                  "wine",
+                  "autumn",
+                  "table",
                   "twelve",
-                  "upset"
+                  "fingernails"
                 ]
               },
               {
@@ -1090,9 +1230,9 @@
                 "answer": "sixteen",
                 "options": [
                   "sixteen",
-                  "tall",
-                  "sheep",
-                  "loves"
+                  "soninlaw",
+                  "insane",
+                  "oath"
                 ]
               },
               {
@@ -1209,10 +1349,10 @@
                 "blankedEn": "That is one ___",
                 "answer": "hundred",
                 "options": [
-                  "sitting",
-                  "language",
+                  "cart",
+                  "knee",
                   "hundred",
-                  "asleep"
+                  "Wash"
                 ]
               },
               {
@@ -1443,10 +1583,10 @@
                 "blankedEn": "He is a ___",
                 "answer": "brother",
                 "options": [
-                  "lovely",
+                  "rooster",
                   "brother",
-                  "voice",
-                  "arrested"
+                  "drinks",
+                  "water"
                 ]
               },
               {
@@ -1563,10 +1703,10 @@
                 "blankedEn": "We are ___",
                 "answer": "children",
                 "options": [
-                  "vacations",
+                  "window",
                   "children",
-                  "eyebrow",
-                  "Listen"
+                  "medicine",
+                  "They're"
                 ]
               },
               {
@@ -1984,9 +2124,9 @@
                 "answer": "long",
                 "options": [
                   "long",
-                  "rats",
-                  "better",
-                  "tranquility"
+                  "found",
+                  "books",
+                  "creek"
                 ]
               },
               {
@@ -2175,10 +2315,10 @@
                 "blankedEn": "Your ___ is here.",
                 "answer": "earth",
                 "options": [
-                  "leopard",
+                  "kittens",
                   "earth",
-                  "coffee",
-                  "shopping"
+                  "happy",
+                  "getting"
                 ]
               },
               {
@@ -2295,10 +2435,10 @@
                 "blankedEn": "I ___ fire.",
                 "answer": "need",
                 "options": [
-                  "buffalo",
+                  "pigeon",
                   "need",
-                  "mirrors",
-                  "water"
+                  "cold",
+                  "good"
                 ]
               },
               {
@@ -2416,9 +2556,9 @@
                 "answer": "donkey",
                 "options": [
                   "donkey",
-                  "sister",
-                  "Wednesday",
-                  "Hold"
+                  "asleep",
+                  "Read",
+                  "Hurry"
                 ]
               },
               {
@@ -2536,9 +2676,9 @@
                 "answer": "sheep",
                 "options": [
                   "sheep",
-                  "Answer",
-                  "Always",
-                  "apple"
+                  "thirteen",
+                  "seventeen",
+                  "same"
                 ]
               },
               {
@@ -2802,10 +2942,10 @@
                 "blankedEn": "Your ___ is here.",
                 "answer": "mouth",
                 "options": [
-                  "Draw",
+                  "cave",
                   "mouth",
-                  "butter",
-                  "That's"
+                  "reading",
+                  "narrow"
                 ]
               },
               {
@@ -2922,9 +3062,9 @@
                 "blankedEn": "I ___ an arm.",
                 "answer": "need",
                 "options": [
-                  "flag",
-                  "Hesheit",
-                  "fatoily",
+                  "call",
+                  "hearts",
+                  "train",
                   "need"
                 ]
               },
@@ -3174,10 +3314,10 @@
                 "blankedEn": "Your ___ is here.",
                 "answer": "door",
                 "options": [
-                  "king",
-                  "It's",
+                  "lives",
+                  "price",
                   "door",
-                  "shopping"
+                  "getting"
                 ]
               },
               {
@@ -3294,9 +3434,9 @@
                 "blankedEn": "I ___ intellect.",
                 "answer": "need",
                 "options": [
-                  "wheel",
-                  "salt",
-                  "needle",
+                  "leopard",
+                  "tree",
+                  "laugh",
                   "need"
                 ]
               },
@@ -3414,10 +3554,10 @@
                 "blankedEn": "My ___ is here.",
                 "answer": "sharp",
                 "options": [
-                  "long",
+                  "breaks",
                   "sharp",
-                  "mare",
-                  "Hello"
+                  "speaks",
+                  "talking"
                 ]
               },
               {
@@ -3633,10 +3773,10 @@
                 "blankedEn": "It is ___",
                 "answer": "Thursday",
                 "options": [
-                  "granary",
-                  "ancient",
+                  "fort",
+                  "called",
                   "Thursday",
-                  "eating"
+                  "tomorrow"
                 ]
               },
               {
@@ -4035,10 +4175,10 @@
                 "blankedEn": "You are ___",
                 "answer": "goodfine",
                 "options": [
-                  "lion",
-                  "sleep",
+                  "live",
+                  "glassbottle",
                   "goodfine",
-                  "lord"
+                  "hotter"
                 ]
               },
               {
@@ -4262,9 +4402,9 @@
                 "answer": "chest",
                 "options": [
                   "chest",
-                  "creek",
-                  "wait",
-                  "from"
+                  "store",
+                  "school",
+                  "show"
                 ]
               },
               {
@@ -4465,9 +4605,9 @@
                 "blankedEn": "Your ___ is here.",
                 "answer": "crow",
                 "options": [
-                  "ancient",
-                  "horse",
-                  "hunter",
+                  "called",
+                  "students",
+                  "fifteen",
                   "crow"
                 ]
               },
@@ -4696,10 +4836,10 @@
                 "blankedEn": "Your ___ is here.",
                 "answer": "spring",
                 "options": [
-                  "It's",
-                  "mice",
+                  "price",
+                  "sorry",
                   "spring",
-                  "black"
+                  "picture"
                 ]
               },
               {
@@ -4900,10 +5040,10 @@
                 "blankedEn": "Your ___ is here.",
                 "answer": "broom",
                 "options": [
-                  "liver",
-                  "Wrong",
+                  "world",
+                  "trousers",
                   "broom",
-                  "spear"
+                  "about"
                 ]
               },
               {
@@ -5104,9 +5244,9 @@
                 "blankedEn": "Yesterday was ___",
                 "answer": "cold",
                 "options": [
-                  "open",
-                  "Tom's",
-                  "Definitely",
+                  "miss",
+                  "death",
+                  "year",
                   "cold"
                 ]
               },
@@ -5308,10 +5448,10 @@
                 "blankedEn": "Your ___ is here.",
                 "answer": "dust",
                 "options": [
-                  "sitting",
-                  "welloff",
+                  "cart",
+                  "tranquility",
                   "dust",
-                  "better"
+                  "books"
                 ]
               },
               {
@@ -5485,10 +5625,10 @@
                 "blankedEn": "Your ___ is here.",
                 "answer": "salmon",
                 "options": [
-                  "fire",
+                  "mace",
                   "salmon",
-                  "sneezed",
-                  "Leave"
+                  "pair",
+                  "agree"
                 ]
               },
               {
@@ -5665,9 +5805,9 @@
                 "answer": "thick",
                 "options": [
                   "thick",
-                  "play",
-                  "daughterinlaw",
-                  "parrot"
+                  "cloud",
+                  "People",
+                  "howls"
                 ]
               },
               {
@@ -5871,9 +6011,9 @@
                 "answer": "wing",
                 "options": [
                   "wing",
-                  "from",
-                  "knee",
-                  "limb"
+                  "show",
+                  "liver",
+                  "weight"
                 ]
               },
               {
@@ -6047,9 +6187,9 @@
                 "blankedEn": "Your ___ is here.",
                 "answer": "cart",
                 "options": [
-                  "needle",
-                  "beer",
-                  "hundred",
+                  "laugh",
+                  "Tuesday",
+                  "tennis",
                   "cart"
                 ]
               },
@@ -6315,9 +6455,9 @@
                 "answer": "shame",
                 "options": [
                   "shame",
-                  "pair",
-                  "leaf",
-                  "brain"
+                  "carpet",
+                  "half",
+                  "more"
                 ]
               },
               {
@@ -6491,10 +6631,10 @@
                 "blankedEn": "Your ___ is here.",
                 "answer": "market",
                 "options": [
-                  "You're",
+                  "something",
                   "market",
-                  "threshing",
-                  "head"
+                  "snail",
+                  "brothers"
                 ]
               },
               {
@@ -6641,9 +6781,9 @@
                 "blankedEn": "Your ___ is here.",
                 "answer": "barn",
                 "options": [
-                  "face",
-                  "meat",
-                  "I'll",
+                  "pedestrian",
+                  "lovely",
+                  "Wrong",
                   "barn"
                 ]
               },
@@ -6791,9 +6931,9 @@
                 "blankedEn": "Your ___ is here.",
                 "answer": "silk",
                 "options": [
-                  "mountain",
-                  "know",
-                  "plough",
+                  "snow",
+                  "edge",
+                  "Give",
                   "silk"
                 ]
               },
@@ -6941,10 +7081,10 @@
                 "blankedEn": "Your ___ is here.",
                 "answer": "garlic",
                 "options": [
-                  "games",
-                  "oath",
+                  "home",
+                  "door",
                   "garlic",
-                  "carrot"
+                  "phone"
                 ]
               },
               {
@@ -7271,10 +7411,10 @@
                 "blankedEn": "Your ___ is here.",
                 "answer": "apricot",
                 "options": [
-                  "honor",
-                  "four",
+                  "thick",
+                  "know",
                   "apricot",
-                  "liver"
+                  "world"
                 ]
               },
               {
@@ -7421,9 +7561,9 @@
                 "blankedEn": "Your ___ is here.",
                 "answer": "otter",
                 "options": [
-                  "anything",
-                  "Think",
-                  "Goodbye",
+                  "read",
+                  "eating",
+                  "shoulder",
                   "otter"
                 ]
               },
@@ -7662,9 +7802,9 @@
                 "answer": "snake",
                 "options": [
                   "snake",
-                  "death",
-                  "laugh",
-                  "Let's"
+                  "foot",
+                  "legs",
+                  "peacehappiness"
                 ]
               },
               {
@@ -7839,9 +7979,9 @@
                 "answer": "tail",
                 "options": [
                   "tail",
-                  "stood",
-                  "call",
-                  "Give"
+                  "dark",
+                  "bush",
+                  "blood"
                 ]
               },
               {
@@ -8015,10 +8155,10 @@
                 "blankedEn": "Your ___ is here.",
                 "answer": "birch",
                 "options": [
-                  "floor",
+                  "heavy",
                   "birch",
-                  "Done",
-                  "frog"
+                  "Excuse",
+                  "intention"
                 ]
               },
               {
@@ -8192,9 +8332,9 @@
                 "blankedEn": "Your ___ is here.",
                 "answer": "wire",
                 "options": [
-                  "Here's",
-                  "branch",
-                  "garments",
+                  "midnight",
+                  "barked",
+                  "snake",
                   "wire"
                 ]
               },
@@ -8423,9 +8563,9 @@
                 "blankedEn": "Your ___ is here.",
                 "answer": "cattlewealth",
                 "options": [
-                  "Tuesday",
-                  "stone",
-                  "woman",
+                  "Friday",
+                  "much",
+                  "Speak",
                   "cattlewealth"
                 ]
               },
@@ -8573,9 +8713,9 @@
                 "blankedEn": "Your ___ is here.",
                 "answer": "grain",
                 "options": [
-                  "ship",
-                  "table",
-                  "leopard",
+                  "luck",
+                  "star",
+                  "kittens",
                   "grain"
                 ]
               },
@@ -8723,10 +8863,10 @@
                 "blankedEn": "Your ___ is here.",
                 "answer": "branch",
                 "options": [
-                  "store",
+                  "thanks",
                   "branch",
-                  "pillow",
-                  "cart"
+                  "sunny",
+                  "write"
                 ]
               },
               {
@@ -8990,9 +9130,9 @@
                 "blankedEn": "Your ___ is here.",
                 "answer": "plough",
                 "options": [
-                  "corns",
-                  "fish",
-                  "pedestrian",
+                  "come",
+                  "hedgehog",
+                  "from",
                   "plough"
                 ]
               },
@@ -9293,10 +9433,10 @@
                 "blankedEn": "Your ___ is here.",
                 "answer": "nail",
                 "options": [
-                  "From",
+                  "taxi",
                   "nail",
-                  "sent",
-                  "nineteen"
+                  "borders",
+                  "Come"
                 ]
               },
               {
@@ -9543,10 +9683,10 @@
                 "blankedEn": "You ___",
                 "answer": "speak",
                 "options": [
-                  "enough",
+                  "cloak",
                   "speak",
-                  "tranquility",
-                  "tail"
+                  "creek",
+                  "bird"
                 ]
               },
               {
@@ -9655,9 +9795,9 @@
                 "blankedEn": "You ___",
                 "answer": "live",
                 "options": [
-                  "upper",
-                  "gravestone",
-                  "dictionary",
+                  "language",
+                  "woman",
+                  "shadow",
                   "live"
                 ]
               },
@@ -10014,10 +10154,10 @@
                 "blankedEn": "We are ___",
                 "answer": "hungry",
                 "options": [
-                  "pigeon",
-                  "Correct",
+                  "fell",
+                  "speak",
                   "hungry",
-                  "speaks"
+                  "hundred"
                 ]
               },
               {
@@ -10136,10 +10276,10 @@
                 "blankedEn": "We are ___",
                 "answer": "wide",
                 "options": [
-                  "Marie",
-                  "borsch",
+                  "Leave",
+                  "Everyone",
                   "wide",
-                  "foot"
+                  "scalebalance"
                 ]
               },
               {
@@ -10384,10 +10524,10 @@
                 "blankedEn": "Your ___ is here.",
                 "answer": "tree",
                 "options": [
-                  "foot",
+                  "scalebalance",
                   "tree",
-                  "phone",
-                  "sack"
+                  "nine",
+                  "coal"
                 ]
               },
               {
@@ -10504,10 +10644,10 @@
                 "blankedEn": "I ___ a fox.",
                 "answer": "need",
                 "options": [
-                  "school",
+                  "turns",
                   "need",
-                  "something",
-                  "garlic"
+                  "Heshe",
+                  "elephant"
                 ]
               },
               {
@@ -10624,9 +10764,9 @@
                 "blankedEn": "My ___ is here.",
                 "answer": "wind",
                 "options": [
-                  "grass",
-                  "call",
-                  "Hello",
+                  "felt",
+                  "bush",
+                  "talking",
                   "wind"
                 ]
               },
@@ -10817,9 +10957,9 @@
                 "answer": "sugar",
                 "options": [
                   "sugar",
-                  "thank",
-                  "yesterday",
-                  "threshing"
+                  "pear",
+                  "radish",
+                  "snail"
                 ]
               },
               {
@@ -10937,9 +11077,9 @@
                 "answer": "need",
                 "options": [
                   "need",
-                  "lives",
-                  "poems",
-                  "cliff"
+                  "anything",
+                  "tail",
+                  "Hesheit"
                 ]
               },
               {
@@ -11134,10 +11274,10 @@
                 "blankedEn": "Your ___ is here.",
                 "answer": "apartment",
                 "options": [
-                  "What's",
-                  "honey",
+                  "Turn",
+                  "hens",
                   "apartment",
-                  "wine"
+                  "table"
                 ]
               },
               {
@@ -11365,10 +11505,10 @@
                 "blankedEn": "Your ___ is here.",
                 "answer": "news",
                 "options": [
-                  "green",
-                  "more",
+                  "quiet",
+                  "Marie",
                   "news",
-                  "throat"
+                  "girl"
                 ]
               },
               {
@@ -11485,9 +11625,9 @@
                 "blankedEn": "I need ___",
                 "answer": "pain",
                 "options": [
-                  "leaf",
-                  "wool",
-                  "found",
+                  "half",
+                  "related",
+                  "goat",
                   "pain"
                 ]
               },
@@ -11648,9 +11788,9 @@
                 "blankedEn": "We ___",
                 "answer": "speak",
                 "options": [
-                  "wage",
-                  "picture",
-                  "hill",
+                  "nose",
+                  "thigh",
+                  "farmer",
                   "speak"
                 ]
               },
@@ -11761,9 +11901,9 @@
                 "answer": "loves",
                 "options": [
                   "loves",
-                  "gesture",
-                  "burns",
-                  "Saturday"
+                  "enough",
+                  "Fire",
+                  "earth"
                 ]
               },
               {
@@ -11872,9 +12012,9 @@
                 "blankedEn": "___ lives.",
                 "answer": "Hesheit",
                 "options": [
-                  "elephant",
-                  "sable",
-                  "skies",
+                  "tent",
+                  "kidney",
+                  "floor",
                   "Hesheit"
                 ]
               },
@@ -12065,9 +12205,9 @@
                 "blankedEn": "Your ___ is here.",
                 "answer": "guest",
                 "options": [
-                  "priest",
-                  "spear",
-                  "fourteen",
+                  "wage",
+                  "about",
+                  "shame",
                   "guest"
                 ]
               },
@@ -12270,9 +12410,9 @@
                 "answer": "soap",
                 "options": [
                   "soap",
-                  "Read",
-                  "okay",
-                  "long"
+                  "I've",
+                  "alone",
+                  "breaks"
                 ]
               },
               {
@@ -12484,10 +12624,10 @@
                 "blankedEn": "Be ___",
                 "answer": "quiet",
                 "options": [
-                  "Read",
+                  "I've",
                   "quiet",
-                  "something",
-                  "He's"
+                  "Heshe",
+                  "Sunday"
                 ]
               },
               {
@@ -12688,10 +12828,10 @@
                 "blankedEn": "Your ___ are good (clean).",
                 "answer": "hands",
                 "options": [
-                  "know",
+                  "edge",
                   "hands",
-                  "corns",
-                  "Friday"
+                  "come",
+                  "night"
                 ]
               },
               {
@@ -12990,10 +13130,10 @@
                 "blankedEn": "That is an ___",
                 "answer": "answer",
                 "options": [
-                  "store",
-                  "happy",
+                  "thanks",
+                  "hears",
                   "answer",
-                  "played"
+                  "flag"
                 ]
               },
               {
@@ -13221,9 +13361,9 @@
                 "blankedEn": "Your ___ is here.",
                 "answer": "squirrel",
                 "options": [
-                  "crypt",
-                  "throat",
-                  "daughterinlaw",
+                  "young",
+                  "girl",
+                  "People",
                   "squirrel"
                 ]
               },
@@ -13398,10 +13538,10 @@
                 "blankedEn": "Your ___ ridge is here.",
                 "answer": "mountain",
                 "options": [
-                  "Aren't",
+                  "finger",
                   "mountain",
-                  "four",
-                  "Done"
+                  "know",
+                  "Excuse"
                 ]
               },
               {
@@ -13540,10 +13680,10 @@
                 "blankedEn": "I ___",
                 "answer": "give",
                 "options": [
-                  "flower",
+                  "afraid",
                   "give",
-                  "lord",
-                  "ringing"
+                  "hotter",
+                  "wide"
                 ]
               },
               {
@@ -13652,9 +13792,9 @@
                 "blankedEn": "He/she ___",
                 "answer": "cooks",
                 "options": [
-                  "done",
-                  "honey",
-                  "informal",
+                  "going",
+                  "hens",
+                  "driver",
                   "cooks"
                 ]
               },
@@ -14016,10 +14156,10 @@
                 "blankedEn": "Your ___ is here.",
                 "answer": "scalebalance",
                 "options": [
-                  "string",
+                  "armies",
                   "scalebalance",
-                  "miss",
-                  "possible"
+                  "honor",
+                  "eleven"
                 ]
               },
               {
@@ -14304,10 +14444,10 @@
                 "blankedEn": "Your ___ is here.",
                 "answer": "death",
                 "options": [
-                  "church",
-                  "home",
+                  "hair",
+                  "hunter",
                   "death",
-                  "remember"
+                  "pipe"
                 ]
               },
               {
@@ -14636,9 +14776,9 @@
                 "blankedEn": "We are That is a ___",
                 "answer": "wheel",
                 "options": [
-                  "doctor",
-                  "winter",
-                  "creek",
+                  "don't",
+                  "knowledge",
+                  "store",
                   "wheel"
                 ]
               },
@@ -14787,9 +14927,9 @@
                 "answer": "hungry",
                 "options": [
                   "hungry",
-                  "Answer",
-                  "secret",
-                  "rooster"
+                  "thirteen",
+                  "sunflowers",
+                  "milks"
                 ]
               },
               {
@@ -14930,9 +15070,9 @@
                 "answer": "hear",
                 "options": [
                   "hear",
-                  "thick",
-                  "newfresh",
-                  "cave"
+                  "money",
+                  "horse",
+                  "sleep"
                 ]
               },
               {
@@ -15879,9 +16019,9 @@
                 "answer": "Drink",
                 "options": [
                   "Drink",
-                  "foam",
-                  "spruce",
-                  "snow"
+                  "goodbye",
+                  "Someone's",
+                  "sneezed"
                 ]
               },
               {
@@ -15982,10 +16122,10 @@
                 "blankedEn": "___",
                 "answer": "Always",
                 "options": [
-                  "monk",
+                  "likes",
                   "Always",
-                  "cherry",
-                  "driver"
+                  "seven",
+                  "starting"
                 ]
               },
               {
@@ -16138,9 +16278,9 @@
                 "answer": "person",
                 "options": [
                   "person",
-                  "guest",
-                  "borsch",
-                  "cotton"
+                  "word",
+                  "Everyone",
+                  "Thursday"
                 ]
               },
               {
@@ -16366,10 +16506,10 @@
                 "blankedEn": "Your ___ is here.",
                 "answer": "edge",
                 "options": [
-                  "eating",
-                  "courtyards",
+                  "tomorrow",
+                  "Tom's",
                   "edge",
-                  "saddle"
+                  "lamb"
                 ]
               },
               {
@@ -16580,9 +16720,9 @@
                 "answer": "country",
                 "options": [
                   "country",
-                  "plural",
-                  "correct",
-                  "again"
+                  "sheep",
+                  "answer",
+                  "That's"
                 ]
               },
               {
@@ -16831,9 +16971,9 @@
                 "answer": "Begin",
                 "options": [
                   "Begin",
-                  "cloud",
-                  "acorn",
-                  "Thursday"
+                  "face",
+                  "Hello",
+                  "It's"
                 ]
               },
               {
@@ -16935,9 +17075,9 @@
                 "answer": "Hurry",
                 "options": [
                   "Hurry",
-                  "granary",
-                  "star",
-                  "mace"
+                  "fort",
+                  "pain",
+                  "sing"
                 ]
               },
               {
@@ -17153,9 +17293,9 @@
                 "blankedEn": "___ calls.",
                 "answer": "Heshe",
                 "options": [
-                  "Leave",
-                  "soninlaw",
-                  "fixed",
+                  "agree",
+                  "cats",
+                  "rifle",
                   "Heshe"
                 ]
               },
@@ -17337,10 +17477,10 @@
                 "blankedEn": "I need a ___",
                 "answer": "dagger",
                 "options": [
-                  "cloak",
+                  "nineteen",
                   "dagger",
-                  "newfresh",
-                  "warm"
+                  "horse",
+                  "Aren't"
                 ]
               },
               {
@@ -17542,9 +17682,9 @@
                 "blankedEn": "Your ___ is here.",
                 "answer": "tendon",
                 "options": [
-                  "sorry",
-                  "kinsman",
-                  "finger",
+                  "stood",
+                  "branch",
+                  "Good",
                   "tendon"
                 ]
               },
@@ -17922,9 +18062,9 @@
                 "blankedEn": "Your ___ is here.",
                 "answer": "sack",
                 "options": [
-                  "students",
-                  "stood",
-                  "help",
+                  "cheese",
+                  "dark",
+                  "dagger",
                   "sack"
                 ]
               },
@@ -18135,10 +18275,10 @@
                 "blankedEn": "Your ___ is here.",
                 "answer": "bottom",
                 "options": [
-                  "smiled",
-                  "wing",
+                  "You're",
+                  "saddle",
                   "bottom",
-                  "sand"
+                  "fever"
                 ]
               },
               {
@@ -18375,9 +18515,9 @@
                 "blankedEn": "Your ___ is here.",
                 "answer": "limb",
                 "options": [
-                  "whole",
-                  "late",
-                  "address",
+                  "weight",
+                  "Thank",
+                  "lights",
                   "limb"
                 ]
               },
@@ -18615,9 +18755,9 @@
                 "blankedEn": "Your ___ is here.",
                 "answer": "sable",
                 "options": [
-                  "Read",
-                  "Tuesday",
-                  "twelve",
+                  "I've",
+                  "Friday",
+                  "plain",
                   "sable"
                 ]
               },
@@ -18882,10 +19022,10 @@
                 "blankedEn": "Your ___ is here.",
                 "answer": "beet",
                 "options": [
-                  "deer",
+                  "parrot",
                   "beet",
-                  "deceit",
-                  "window"
+                  "little",
+                  "fixed"
                 ]
               },
               {
@@ -19466,9 +19606,9 @@
                 "blankedEn": "___ for the meal.",
                 "answer": "Thanks",
                 "options": [
-                  "walnut",
-                  "clock",
-                  "store",
+                  "king",
+                  "brother",
+                  "video",
                   "Thanks"
                 ]
               },
@@ -19576,9 +19716,9 @@
                 "blankedEn": "Goodbye. See you ___",
                 "answer": "tomorrow",
                 "options": [
-                  "borsch",
-                  "Friday",
-                  "Sunday",
+                  "Everyone",
+                  "night",
+                  "living",
                   "tomorrow"
                 ]
               },
@@ -19682,9 +19822,9 @@
                 "blankedEn": "___ you.",
                 "answer": "Thank",
                 "options": [
-                  "light",
-                  "person",
-                  "dagger",
+                  "whole",
+                  "enemy",
+                  "church",
                   "Thank"
                 ]
               },
@@ -19908,10 +20048,10 @@
                 "blankedEn": "___",
                 "answer": "Nope",
                 "options": [
-                  "door",
+                  "make",
                   "Nope",
-                  "rope",
-                  "rarely"
+                  "foggy",
+                  "carrot"
                 ]
               },
               {
@@ -20014,10 +20154,10 @@
                 "blankedEn": "___",
                 "answer": "Certainly",
                 "options": [
-                  "I'll",
-                  "freezing",
+                  "Wrong",
+                  "plum",
                   "Certainly",
-                  "remember"
+                  "pipe"
                 ]
               },
               {
@@ -20120,10 +20260,10 @@
                 "blankedEn": "___",
                 "answer": "Wrong",
                 "options": [
-                  "cherry",
+                  "seven",
                   "Wrong",
-                  "walnut",
-                  "barn"
+                  "video",
+                  "Definitely"
                 ]
               },
               {
@@ -20442,9 +20582,9 @@
                 "blankedEn": "How ___",
                 "answer": "much",
                 "options": [
-                  "young",
-                  "fort",
-                  "fence",
+                  "twelve",
+                  "Always",
+                  "apricot",
                   "much"
                 ]
               },
@@ -20550,9 +20690,9 @@
                 "blankedEn": "What are you ___",
                 "answer": "reading",
                 "options": [
-                  "don't",
-                  "century",
-                  "bush",
+                  "beer",
+                  "Drink",
+                  "acorn",
                   "reading"
                 ]
               },
@@ -20695,7 +20835,8 @@
                 ]
               }
             ],
-            "titleNative": "Алы бонон фарстытӕ"
+            "titleNative": "Алы бонон фарстытӕ",
+            "topicId": "os-b1-questions"
           },
           {
             "id": "os-b1-110",
@@ -20801,10 +20942,10 @@
                 "blankedEn": "___",
                 "answer": "Listen",
                 "options": [
-                  "angers",
-                  "Tuesday",
+                  "Nothing",
+                  "Friday",
                   "Listen",
-                  "disappeared"
+                  "copper"
                 ]
               },
               {
@@ -20905,9 +21046,9 @@
                 "blankedEn": "___ it!",
                 "answer": "Leave",
                 "options": [
-                  "knee",
-                  "happily",
-                  "Think",
+                  "liver",
+                  "four",
+                  "eating",
                   "Leave"
                 ]
               },
@@ -21011,9 +21152,9 @@
                 "blankedEn": "___ me!",
                 "answer": "Answer",
                 "options": [
-                  "playing",
-                  "tall",
-                  "lives",
+                  "hear",
+                  "soninlaw",
+                  "anything",
                   "Answer"
                 ]
               },
@@ -21123,10 +21264,10 @@
                 "blankedEn": "Wash your ___",
                 "answer": "hands",
                 "options": [
-                  "morning",
-                  "otter",
+                  "clock",
+                  "crypt",
                   "hands",
-                  "some"
+                  "dictionary"
                 ]
               },
               {
@@ -21214,7 +21355,8 @@
                 ]
               }
             ],
-            "titleNative": "Бардзырдтӕ ӕмӕ курдиадтӕ"
+            "titleNative": "Бардзырдтӕ ӕмӕ курдиадтӕ",
+            "topicId": "os-b1-commands"
           },
           {
             "id": "os-b1-111",
@@ -21326,10 +21468,10 @@
                 "blankedEn": "___ you afraid?",
                 "answer": "Aren't",
                 "options": [
-                  "Draw",
+                  "cave",
                   "Aren't",
-                  "turkey",
-                  "silk"
+                  "gold",
+                  "fruit"
                 ]
               },
               {
@@ -21436,9 +21578,9 @@
                 "blankedEn": "___ upset.",
                 "answer": "You're",
                 "options": [
-                  "granary",
-                  "Nope",
-                  "door",
+                  "fort",
+                  "tendon",
+                  "make",
                   "You're"
                 ]
               },
@@ -21548,9 +21690,9 @@
                 "blankedEn": "Are you ___",
                 "answer": "insane",
                 "options": [
-                  "camel",
-                  "make",
-                  "father",
+                  "brain",
+                  "mice",
+                  "beautiful",
                   "insane"
                 ]
               },
@@ -21749,9 +21891,9 @@
                 "blankedEn": "It's ___",
                 "answer": "freezing",
                 "options": [
-                  "Nothing",
-                  "turns",
-                  "church",
+                  "Wood",
+                  "Argentina",
+                  "hair",
                   "freezing"
                 ]
               },
@@ -21855,10 +21997,10 @@
                 "blankedEn": "It's ___",
                 "answer": "early",
                 "options": [
-                  "butter",
-                  "mice",
+                  "reading",
+                  "sorry",
                   "early",
-                  "Wednesday"
+                  "Read"
                 ]
               },
               {
@@ -21961,10 +22103,10 @@
                 "blankedEn": "It's getting ___",
                 "answer": "cold",
                 "options": [
-                  "eyebrow",
+                  "medicine",
                   "cold",
-                  "wife",
-                  "honey"
+                  "Mary",
+                  "hens"
                 ]
               },
               {
@@ -22195,10 +22337,10 @@
                 "blankedEn": "Wood ___",
                 "answer": "burns",
                 "options": [
-                  "about",
+                  "Smile",
                   "burns",
-                  "dictionary",
-                  "salt"
+                  "shadow",
+                  "tree"
                 ]
               },
               {
@@ -22307,10 +22449,10 @@
                 "blankedEn": "He writes ___",
                 "answer": "poems",
                 "options": [
-                  "fixed",
+                  "rifle",
                   "poems",
-                  "belt",
-                  "smoke"
+                  "ridge",
+                  "rice"
                 ]
               },
               {
@@ -22419,10 +22561,10 @@
                 "blankedEn": "___ shooting.",
                 "answer": "Someone's",
                 "options": [
-                  "hearts",
+                  "goodfine",
                   "Someone's",
-                  "pedestrian",
-                  "Wait"
+                  "from",
+                  "deceit"
                 ]
               },
               {
@@ -22603,10 +22745,10 @@
                 "blankedEn": "I ___ a glass.",
                 "answer": "broke",
                 "options": [
-                  "pillow",
-                  "brother",
+                  "sunny",
+                  "empty",
                   "broke",
-                  "hedgehog"
+                  "gone"
                 ]
               },
               {
@@ -22716,9 +22858,9 @@
                 "answer": "played",
                 "options": [
                   "played",
-                  "clouds",
-                  "cloak",
-                  "luck"
+                  "Wait",
+                  "nineteen",
+                  "need"
                 ]
               },
               {
@@ -22827,10 +22969,10 @@
                 "blankedEn": "It was a ___",
                 "answer": "dream",
                 "options": [
-                  "fence",
-                  "Thanks",
+                  "apricot",
+                  "won't",
                   "dream",
-                  "bribe"
+                  "burial"
                 ]
               },
               {
@@ -22947,7 +23089,8 @@
                 ]
               }
             ],
-            "titleNative": "Цы ӕрцыди"
+            "titleNative": "Цы ӕрцыди",
+            "topicId": "os-b1-past"
           },
           {
             "id": "os-b1-115",
@@ -23061,10 +23204,10 @@
                 "blankedEn": "I love video ___",
                 "answer": "games",
                 "options": [
-                  "answer",
-                  "meal",
+                  "valley",
+                  "tall",
                   "games",
-                  "often"
+                  "quails"
                 ]
               },
               {
@@ -23273,10 +23416,10 @@
                 "blankedEn": "___",
                 "answer": "Done",
                 "options": [
-                  "eyebrow",
+                  "medicine",
                   "Done",
-                  "salmon",
-                  "belt"
+                  "mountain",
+                  "ridge"
                 ]
               },
               {
@@ -23343,7 +23486,8 @@
                 ]
               }
             ],
-            "titleNative": "Уарзондзинад ӕмӕ ныхас"
+            "titleNative": "Уарзондзинад ӕмӕ ныхас",
+            "topicId": "a2-present-full"
           },
           {
             "id": "os-b1-116",
@@ -23455,10 +23599,10 @@
                 "blankedEn": "Yes, very ___",
                 "answer": "much",
                 "options": [
-                  "talking",
+                  "name",
                   "much",
-                  "onion",
-                  "Heshe"
+                  "soil",
+                  "done"
                 ]
               },
               {
@@ -23599,9 +23743,9 @@
                 "answer": "Okay",
                 "options": [
                   "Okay",
-                  "pass",
-                  "sitting",
-                  "calls"
+                  "leaf",
+                  "cart",
+                  "hide"
                 ]
               },
               {
@@ -23832,10 +23976,10 @@
                 "blankedEn": "Does Tom have ___",
                 "answer": "money",
                 "options": [
-                  "need",
-                  "fixed",
+                  "bathhouse",
+                  "rifle",
                   "money",
-                  "hers"
+                  "fence"
                 ]
               },
               {
@@ -23953,9 +24097,9 @@
                 "answer": "don't",
                 "options": [
                   "don't",
-                  "sleep",
-                  "wheel",
-                  "okay"
+                  "glassbottle",
+                  "leopard",
+                  "alone"
                 ]
               },
               {
@@ -24055,7 +24199,8 @@
                 ]
               }
             ],
-            "titleNative": "Мӕнмӕ ис..."
+            "titleNative": "Мӕнмӕ ис...",
+            "topicId": "b1-conv-possession"
           },
           {
             "id": "os-b1-121",
@@ -24286,9 +24431,9 @@
                 "answer": "picture",
                 "options": [
                   "picture",
-                  "pain",
-                  "taxi",
-                  "seventeen"
+                  "mounds",
+                  "sixteen",
+                  "hers"
                 ]
               },
               {
@@ -24361,7 +24506,8 @@
                 ]
               }
             ],
-            "titleNative": "Ай ӕмӕ уый"
+            "titleNative": "Ай ӕмӕ уый",
+            "topicId": "os-b1-this"
           },
           {
             "id": "os-b1-122",
@@ -24484,9 +24630,9 @@
                 "answer": "Austria",
                 "options": [
                   "Austria",
-                  "girl",
-                  "frog",
-                  "That's"
+                  "lake",
+                  "intention",
+                  "narrow"
                 ]
               },
               {
@@ -24604,9 +24750,9 @@
                 "answer": "related",
                 "options": [
                   "related",
-                  "lake",
-                  "radish",
-                  "black"
+                  "camel",
+                  "wash",
+                  "picture"
                 ]
               },
               {
@@ -24735,7 +24881,8 @@
                 ]
               }
             ],
-            "titleNative": "Адӕм чи сты"
+            "titleNative": "Адӕм чи сты",
+            "topicId": "a1-pronouns-copula"
           },
           {
             "id": "os-b1-123",
@@ -24858,9 +25005,9 @@
                 "answer": "likes",
                 "options": [
                   "likes",
-                  "foot",
-                  "Certainly",
-                  "Tuesday"
+                  "scalebalance",
+                  "spit",
+                  "Friday"
                 ]
               },
               {
@@ -24978,9 +25125,9 @@
                 "answer": "like",
                 "options": [
                   "like",
-                  "living",
-                  "shadow",
-                  "writes"
+                  "apple",
+                  "Prices",
+                  "book"
                 ]
               },
               {
@@ -25097,9 +25244,9 @@
                 "blankedEn": "I ___ do this.",
                 "answer": "often",
                 "options": [
-                  "night",
-                  "angers",
-                  "lamp",
+                  "butter",
+                  "Nothing",
+                  "Please",
                   "often"
                 ]
               },
@@ -25194,7 +25341,8 @@
                 ]
               }
             ],
-            "titleNative": "Алы бонон архайд"
+            "titleNative": "Алы бонон архайд",
+            "topicId": "a2-present-full"
           },
           {
             "id": "os-b1-124",
@@ -25317,9 +25465,9 @@
                 "answer": "I'll",
                 "options": [
                   "I'll",
-                  "again",
-                  "borders",
-                  "tobaccos"
+                  "That's",
+                  "Okay",
+                  "mother"
                 ]
               },
               {
@@ -25437,9 +25585,9 @@
                 "answer": "come",
                 "options": [
                   "come",
-                  "need",
-                  "parrot",
-                  "amazing"
+                  "bathhouse",
+                  "howls",
+                  "flies"
                 ]
               },
               {
@@ -25566,7 +25714,8 @@
                 ]
               }
             ],
-            "titleNative": "Цы уыдзӕни"
+            "titleNative": "Цы уыдзӕни",
+            "topicId": "os-b1-future"
           },
           {
             "id": "os-b1-125",
@@ -25688,10 +25837,10 @@
                 "blankedEn": "We ___ him.",
                 "answer": "arrested",
                 "options": [
-                  "Mary",
+                  "Goodbye",
                   "arrested",
-                  "clock",
-                  "found"
+                  "brother",
+                  "goat"
                 ]
               },
               {
@@ -25808,10 +25957,10 @@
                 "blankedEn": "It was much ___ yesterday than today.",
                 "answer": "hotter",
                 "options": [
-                  "mounds",
-                  "Tuesday",
+                  "cook",
+                  "Friday",
                   "hotter",
-                  "four"
+                  "know"
                 ]
               },
               {
@@ -25928,10 +26077,10 @@
                 "blankedEn": "I had a bad ___",
                 "answer": "dream",
                 "options": [
-                  "around",
+                  "played",
                   "dream",
-                  "moonlight",
-                  "minute"
+                  "rarely",
+                  "praying"
                 ]
               },
               {
@@ -25998,7 +26147,8 @@
                 ]
               }
             ],
-            "titleNative": "Ноджыдӕр ивгъуыд"
+            "titleNative": "Ноджыдӕр ивгъуыд",
+            "topicId": "os-b1-past"
           },
           {
             "id": "os-b1-126",
@@ -26120,10 +26270,10 @@
                 "blankedEn": "How ___ did you pay her?",
                 "answer": "much",
                 "options": [
-                  "something",
-                  "earth",
+                  "Heshe",
+                  "Monday",
                   "much",
-                  "beet"
+                  "hands"
                 ]
               },
               {
@@ -26236,10 +26386,10 @@
                 "blankedEn": "Do you like ___",
                 "answer": "cities",
                 "options": [
-                  "herd",
-                  "ringing",
+                  "Certainly",
+                  "wide",
                   "cities",
-                  "moon"
+                  "sitting"
                 ]
               },
               {
@@ -26486,10 +26636,10 @@
                 "blankedEn": "Wow, ___ a lot.",
                 "answer": "thanks",
                 "options": [
-                  "hunter",
-                  "string",
+                  "fifteen",
+                  "armies",
                   "thanks",
-                  "door"
+                  "make"
                 ]
               },
               {
@@ -26606,10 +26756,10 @@
                 "blankedEn": "___ so bad.",
                 "answer": "You're",
                 "options": [
-                  "language",
-                  "limb",
+                  "knee",
+                  "weight",
                   "You're",
-                  "market"
+                  "eight"
                 ]
               },
               {
@@ -26777,9 +26927,9 @@
                 "blankedEn": "___ me.",
                 "answer": "Tell",
                 "options": [
-                  "something",
-                  "plural",
-                  "woman",
+                  "Heshe",
+                  "sheep",
+                  "Speak",
                   "Tell"
                 ]
               },
@@ -26897,10 +27047,10 @@
                 "blankedEn": "Draw a ___",
                 "answer": "picture",
                 "options": [
-                  "silk",
-                  "plain",
+                  "fruit",
+                  "daughterinlaw",
                   "picture",
-                  "valley"
+                  "crying"
                 ]
               },
               {
@@ -27027,7 +27177,8 @@
                 ]
               }
             ],
-            "titleNative": "Курдиадтӕ"
+            "titleNative": "Курдиадтӕ",
+            "topicId": "os-b1-commands"
           },
           {
             "id": "os-b1-129",
@@ -27148,9 +27299,9 @@
                 "answer": "okay",
                 "options": [
                   "okay",
-                  "church",
-                  "make",
-                  "threshing"
+                  "hair",
+                  "mice",
+                  "snail"
                 ]
               },
               {
