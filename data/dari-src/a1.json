@@ -7,9 +7,102 @@
       "explanation": "Dari's \"to be\" verb (بودن) comes AFTER the word it describes, unlike English \"I am good\" -> \"من خوب هستم\" is literally \"I good am.\" Each person has its own ending: هستم (I am), هستی (you are, one friend), است (he/she/it is), هستیم (we are), هستید (you are, formal or more than one person), هستند (they are). This copula is often shortened to -am/-i/-ast/-im/-id/-and in fast speech, but the full forms here are always correct and are what you will see written.",
       "fact": "شما (shomā) works as both a polite \"you\" for one person and the plain \"you\" for a group -- Dari does not force a separate plural pronoun the way English needs \"you all.\"",
       "dialogue": [
-        { "native": "سلام، شما چطور هستید؟", "en": "Hello, how are you?" },
-        { "native": "من خوب هستم، تشکر. تو چطور هستی؟", "en": "I am good, thank you. How are you?" },
-        { "native": "من هم خوب هستم.", "en": "I am also good." }
+        {
+          "native": "سلام، شما چطور هستید؟",
+          "en": "Hello, how are you?"
+        },
+        {
+          "native": "من خوب هستم، تشکر. تو چطور هستی؟",
+          "en": "I am good, thank you. How are you?"
+        },
+        {
+          "native": "من هم خوب هستم.",
+          "en": "I am also good."
+        }
+      ]
+    },
+    "prs-ra": {
+      "title": "The Thing You Act On: را",
+      "pattern": "من چای را دوست دارم · کتاب را خواندم",
+      "explanation": "When the verb acts on a SPECIFIC thing (this tea, the book, my friend), Dari puts را right after that thing: من چای را دوست دارم (I like tea), او رنگ آبی را دوست دارد (she likes the colour blue). If the thing is general or new ('some apples'), there is no را: من سیب می‌خرم (I buy apples).",
+      "fact": "Because را marks the object, Dari can move words around for emphasis and still be clear about who does what to whom.",
+      "dialogue": [
+        {
+          "sp": "A",
+          "native": "پول را بده!",
+          "en": "Give the money!"
+        },
+        {
+          "sp": "B",
+          "native": "حساب را بیاورید.",
+          "en": "Bring the bill."
+        },
+        {
+          "sp": "A",
+          "native": "رسید را نگه دار.",
+          "en": "Keep the receipt."
+        },
+        {
+          "sp": "B",
+          "native": "من این را می‌خرم.",
+          "en": "I will buy this."
+        }
+      ]
+    },
+    "prs-modals": {
+      "title": "Can, Must, Want",
+      "pattern": "می‌خواهم سیب بخرم · باید دوا بخورم · می‌توانم بروم",
+      "explanation": "می‌توانم (I can), باید (must) and می‌خواهم (I want) are followed by a second verb in its 'wish' form, which usually starts with ب- instead of می‌-: من می‌خواهم سیب بخرم (I want to buy apples), باید دوا بخورم (I must take medicine). باید never changes; the second verb keeps its personal ending (-م I, -ی you, -د he / she…).",
+      "fact": "To want a THING rather than an action, no second verb is needed: من قاشق می‌خواهم (I want a spoon).",
+      "dialogue": [
+        {
+          "sp": "A",
+          "native": "باید دوا بخورم.",
+          "en": "I must take medicine."
+        },
+        {
+          "sp": "B",
+          "native": "سحر باید غذا بخوریم.",
+          "en": "At dawn we must eat."
+        },
+        {
+          "sp": "A",
+          "native": "کجا می‌خواهید بروید؟",
+          "en": "Where do you want to go?"
+        },
+        {
+          "sp": "B",
+          "native": "شما باید دوا بخورید.",
+          "en": "You must take medicine."
+        }
+      ]
+    },
+    "prs-negation": {
+      "title": "Saying Not: ن- and نمی-",
+      "pattern": "می‌روم → نمی‌روم · دارم → ندارم · است → نیست",
+      "explanation": "To make a verb negative, put ن- in front of it. With the everyday می‌- form it becomes نمی‌-: می‌روم (I go) → نمی‌روم (I don't go). دارم (I have) → ندارم, رفتم (I went) → نرفتم. 'Is not' is a word of its own: نیست.",
+      "fact": "In a command, the same ن- means 'don't': نروید (don't go).",
+      "dialogue": [
+        {
+          "sp": "A",
+          "native": "من پول ندارم.",
+          "en": "I don't have money."
+        },
+        {
+          "sp": "B",
+          "native": "مشکل هنوز حل نشد.",
+          "en": "The problem has not been solved yet."
+        },
+        {
+          "sp": "A",
+          "native": "تلفن من کار نکرد.",
+          "en": "My phone didn't work."
+        },
+        {
+          "sp": "B",
+          "native": "مهاجرت آسان نیست.",
+          "en": "Emigration is not easy."
+        }
       ]
     }
   },
@@ -20,16 +113,56 @@
       "titleNative": "سلام",
       "topicId": "greetings-copula",
       "items": [
-        { "dari": "سلام.", "en": "Hello.", "translit": "Salaam." },
-        { "dari": "سلام، شما چطور هستید؟", "en": "Hello, how are you?", "translit": "Salaam, shomā chetor hastid?" },
-        { "dari": "من خوب هستم، تشکر.", "en": "I am good, thank you.", "translit": "Man khub hastam, tashakor." },
-        { "dari": "تو چطور هستی؟", "en": "How are you?", "translit": "To chetor hasti?" },
-        { "dari": "من هم خوب هستم.", "en": "I am also good.", "translit": "Man ham khub hastam." },
-        { "dari": "بلی.", "en": "Yes.", "translit": "Bali." },
-        { "dari": "نه.", "en": "No.", "translit": "Na." },
-        { "dari": "تشکر.", "en": "Thank you.", "translit": "Tashakor." },
-        { "dari": "ببخشید.", "en": "Excuse me. / I'm sorry.", "translit": "Bebakhshid." },
-        { "dari": "خداحافظ.", "en": "Goodbye.", "translit": "Khudāhāfez." }
+        {
+          "dari": "سلام.",
+          "en": "Hello.",
+          "translit": "Salaam."
+        },
+        {
+          "dari": "سلام، شما چطور هستید؟",
+          "en": "Hello, how are you?",
+          "translit": "Salaam, shomā chetor hastid?"
+        },
+        {
+          "dari": "من خوب هستم، تشکر.",
+          "en": "I am good, thank you.",
+          "translit": "Man khub hastam, tashakor."
+        },
+        {
+          "dari": "تو چطور هستی؟",
+          "en": "How are you?",
+          "translit": "To chetor hasti?"
+        },
+        {
+          "dari": "من هم خوب هستم.",
+          "en": "I am also good.",
+          "translit": "Man ham khub hastam."
+        },
+        {
+          "dari": "بلی.",
+          "en": "Yes.",
+          "translit": "Bali."
+        },
+        {
+          "dari": "نه.",
+          "en": "No.",
+          "translit": "Na."
+        },
+        {
+          "dari": "تشکر.",
+          "en": "Thank you.",
+          "translit": "Tashakor."
+        },
+        {
+          "dari": "ببخشید.",
+          "en": "Excuse me. / I'm sorry.",
+          "translit": "Bebakhshid."
+        },
+        {
+          "dari": "خداحافظ.",
+          "en": "Goodbye.",
+          "translit": "Khudāhāfez."
+        }
       ]
     },
     {
@@ -38,16 +171,56 @@
       "titleNative": "نام‌ها",
       "topicId": "greetings-copula",
       "items": [
-        { "dari": "نام شما چیست؟", "en": "What is your name?", "translit": "Nām-e shomā chist?" },
-        { "dari": "نام من احمد است.", "en": "My name is Ahmad.", "translit": "Nām-e man Ahmad ast." },
-        { "dari": "نام تو چیست؟", "en": "What is your name?", "translit": "Nām-e to chist?" },
-        { "dari": "این کتاب من است.", "en": "This is my book.", "translit": "In kitāb-e man ast." },
-        { "dari": "آن خانه شما است؟", "en": "Is that your house?", "translit": "Ān khāna-ye shomā ast?" },
-        { "dari": "بلی، این خانه من است.", "en": "Yes, this is my house.", "translit": "Bali, in khāna-ye man ast." },
-        { "dari": "شما از کجا هستید؟", "en": "Where are you from?", "translit": "Shomā az kojā hastid?" },
-        { "dari": "من از افغانستان هستم.", "en": "I am from Afghanistan.", "translit": "Man az Afghānistān hastam." },
-        { "dari": "من از کابل هستم.", "en": "I am from Kabul.", "translit": "Man az Kābul hastam." },
-        { "dari": "زبان من دری است.", "en": "My language is Dari.", "translit": "Zabān-e man Dari ast." }
+        {
+          "dari": "نام شما چیست؟",
+          "en": "What is your name?",
+          "translit": "Nām-e shomā chist?"
+        },
+        {
+          "dari": "نام من احمد است.",
+          "en": "My name is Ahmad.",
+          "translit": "Nām-e man Ahmad ast."
+        },
+        {
+          "dari": "نام تو چیست؟",
+          "en": "What is your name?",
+          "translit": "Nām-e to chist?"
+        },
+        {
+          "dari": "این کتاب من است.",
+          "en": "This is my book.",
+          "translit": "In kitāb-e man ast."
+        },
+        {
+          "dari": "آن خانه شما است؟",
+          "en": "Is that your house?",
+          "translit": "Ān khāna-ye shomā ast?"
+        },
+        {
+          "dari": "بلی، این خانه من است.",
+          "en": "Yes, this is my house.",
+          "translit": "Bali, in khāna-ye man ast."
+        },
+        {
+          "dari": "شما از کجا هستید؟",
+          "en": "Where are you from?",
+          "translit": "Shomā az kojā hastid?"
+        },
+        {
+          "dari": "من از افغانستان هستم.",
+          "en": "I am from Afghanistan.",
+          "translit": "Man az Afghānistān hastam."
+        },
+        {
+          "dari": "من از کابل هستم.",
+          "en": "I am from Kabul.",
+          "translit": "Man az Kābul hastam."
+        },
+        {
+          "dari": "زبان من دری است.",
+          "en": "My language is Dari.",
+          "translit": "Zabān-e man Dari ast."
+        }
       ]
     },
     {
@@ -56,16 +229,56 @@
       "titleNative": "خانواده",
       "topicId": "greetings-copula",
       "items": [
-        { "dari": "این پدر من است.", "en": "This is my father.", "translit": "In pedar-e man ast." },
-        { "dari": "این مادر من است.", "en": "This is my mother.", "translit": "In mādar-e man ast." },
-        { "dari": "این برادر من است.", "en": "This is my brother.", "translit": "In barādar-e man ast." },
-        { "dari": "این خواهر من است.", "en": "This is my sister.", "translit": "In khwāhar-e man ast." },
-        { "dari": "او دوست من است.", "en": "He/She is my friend.", "translit": "U dost-e man ast." },
-        { "dari": "ما در یک خانه هستیم.", "en": "We are in one house.", "translit": "Mā dar yak khāna hastim." },
-        { "dari": "آنها در مکتب هستند.", "en": "They are at school.", "translit": "Ānhā dar maktab hastand." },
-        { "dari": "پدر و مادر من خوب هستند.", "en": "My father and mother are good.", "translit": "Pedar wa mādar-e man khub hastand." },
-        { "dari": "خانه ما خیلی خوب است.", "en": "Our house is very good.", "translit": "Khāna-ye mā khaili khub ast." },
-        { "dari": "من خیلی خوش هستم.", "en": "I am very happy.", "translit": "Man khaili khosh hastam." }
+        {
+          "dari": "این پدر من است.",
+          "en": "This is my father.",
+          "translit": "In pedar-e man ast."
+        },
+        {
+          "dari": "این مادر من است.",
+          "en": "This is my mother.",
+          "translit": "In mādar-e man ast."
+        },
+        {
+          "dari": "این برادر من است.",
+          "en": "This is my brother.",
+          "translit": "In barādar-e man ast."
+        },
+        {
+          "dari": "این خواهر من است.",
+          "en": "This is my sister.",
+          "translit": "In khwāhar-e man ast."
+        },
+        {
+          "dari": "او دوست من است.",
+          "en": "He/She is my friend.",
+          "translit": "U dost-e man ast."
+        },
+        {
+          "dari": "ما در یک خانه هستیم.",
+          "en": "We are in one house.",
+          "translit": "Mā dar yak khāna hastim."
+        },
+        {
+          "dari": "آنها در مکتب هستند.",
+          "en": "They are at school.",
+          "translit": "Ānhā dar maktab hastand."
+        },
+        {
+          "dari": "پدر و مادر من خوب هستند.",
+          "en": "My father and mother are good.",
+          "translit": "Pedar wa mādar-e man khub hastand."
+        },
+        {
+          "dari": "خانه ما خیلی خوب است.",
+          "en": "Our house is very good.",
+          "translit": "Khāna-ye mā khaili khub ast."
+        },
+        {
+          "dari": "من خیلی خوش هستم.",
+          "en": "I am very happy.",
+          "translit": "Man khaili khosh hastam."
+        }
       ]
     },
     {
@@ -74,13 +287,41 @@
       "titleNative": "شمردن از یک تا ده",
       "topicId": "greetings-copula",
       "items": [
-        { "dari": "یک، دو، سه.", "en": "One, two, three.", "translit": "Yak, du, se." },
-        { "dari": "چهار، پنج، شش.", "en": "Four, five, six.", "translit": "Chahār, panj, shash." },
-        { "dari": "هفت، هشت، نه، ده.", "en": "Seven, eight, nine, ten.", "translit": "Haft, hasht, noh, dah." },
-        { "dari": "من یک برادر دارم.", "en": "I have one brother.", "translit": "Man yak barādar dāram." },
-        { "dari": "این دو کتاب من است.", "en": "These are my two books.", "translit": "In du kitāb-e man ast." },
-        { "dari": "ما سه خواهر هستیم.", "en": "We are three sisters.", "translit": "Mā se khwāhar hastim." },
-        { "dari": "او ده سال دارد.", "en": "He/She is ten years old.", "translit": "U dah sāl dārad." }
+        {
+          "dari": "یک، دو، سه.",
+          "en": "One, two, three.",
+          "translit": "Yak, du, se."
+        },
+        {
+          "dari": "چهار، پنج، شش.",
+          "en": "Four, five, six.",
+          "translit": "Chahār, panj, shash."
+        },
+        {
+          "dari": "هفت، هشت، نه، ده.",
+          "en": "Seven, eight, nine, ten.",
+          "translit": "Haft, hasht, noh, dah."
+        },
+        {
+          "dari": "من یک برادر دارم.",
+          "en": "I have one brother.",
+          "translit": "Man yak barādar dāram."
+        },
+        {
+          "dari": "این دو کتاب من است.",
+          "en": "These are my two books.",
+          "translit": "In du kitāb-e man ast."
+        },
+        {
+          "dari": "ما سه خواهر هستیم.",
+          "en": "We are three sisters.",
+          "translit": "Mā se khwāhar hastim."
+        },
+        {
+          "dari": "او ده سال دارد.",
+          "en": "He/She is ten years old.",
+          "translit": "U dah sāl dārad."
+        }
       ]
     }
   ]
