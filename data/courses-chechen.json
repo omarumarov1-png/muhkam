@@ -89,6 +89,34 @@
           }
         ]
       },
+      "ce-a2-amma": {
+        "title": "But: амма",
+        "pattern": "[first half], амма [second half]",
+        "explanation": "амма means 'but' and joins two halves of a sentence, just as in English: Иза хаза ю, амма деза ю (it is beautiful, but heavy). Each half keeps its own 'to be' word at the end, so the class agreement (ву / ю / ду, or вац / яц / дац for 'is not') shows up twice: Ахьмад дика ву, амма доккха вац (Ahmad is good, but not big).",
+        "fact": "A comma is written before амма, which makes the two halves easy to see.",
+        "dialogue": [
+          {
+            "sp": "A",
+            "native": "Иза хаза ю, амма деза ю.",
+            "en": "She/it is beautiful, but heavy."
+          },
+          {
+            "sp": "B",
+            "native": "Ахьмад дика ву, амма доккха вац.",
+            "en": "Ahmad is good, but not big."
+          },
+          {
+            "sp": "A",
+            "native": "Иза дика ду, амма доца ду.",
+            "en": "It is good, but short."
+          },
+          {
+            "sp": "B",
+            "native": "Хи довха ду, амма дуьзна дац.",
+            "en": "The water is hot, but not full."
+          }
+        ]
+      },
       "b1-dative-experiencer": {
         "title": "Dative Experiencer (\"Psych\") Verbs",
         "pattern": "[dative pronoun] + [absolutive noun] + [classed verb: хазахета/деза]",
@@ -158,6 +186,34 @@
             "sp": "B",
             "native": "Со шура молу.",
             "en": "I drink milk."
+          }
+        ]
+      },
+      "ce-b1-deza": {
+        "title": "I Need To: Ас … деза",
+        "pattern": "Ас [verb] деза",
+        "explanation": "To say 'I need to do something', Chechen puts ас first (the form of 'I' used for someone who does an action), then the verb in its dictionary form, and деза at the end: Ас дан деза (I need to do), Ас хатта деза (I need to ask), Ас латта деза (I need to stand).",
+        "fact": "The same word деза also means 'to like, to love' when the person is in the 'to me' form: Суна бепиг дар дукха деза (I really like making bread).",
+        "dialogue": [
+          {
+            "sp": "A",
+            "native": "Ас дан деза.",
+            "en": "I need to do/make."
+          },
+          {
+            "sp": "B",
+            "native": "Ас дала деза.",
+            "en": "I need to give."
+          },
+          {
+            "sp": "A",
+            "native": "Ас хатта деза.",
+            "en": "I need to ask."
+          },
+          {
+            "sp": "B",
+            "native": "Ас латта деза.",
+            "en": "I need to stand."
           }
         ]
       },
@@ -321,10 +377,10 @@
                 "blankedEn": "How are you? (to a ___",
                 "answer": "male",
                 "options": [
-                  "States",
-                  "going",
+                  "believe",
+                  "making",
                   "male",
-                  "party"
+                  "music"
                 ]
               },
               {
@@ -438,9 +494,9 @@
                 "answer": "Thank",
                 "options": [
                   "Thank",
-                  "good",
-                  "they're",
-                  "dirty"
+                  "beautiful",
+                  "We're",
+                  "sorry"
                 ]
               },
               {
@@ -665,9 +721,9 @@
                 "answer": "sister",
                 "options": [
                   "sister",
-                  "Canadian",
-                  "photo",
-                  "paternal"
+                  "chairs",
+                  "dark",
+                  "friends"
                 ]
               },
               {
@@ -789,9 +845,9 @@
                 "answer": "brother",
                 "options": [
                   "brother",
-                  "restaurant",
-                  "languages",
-                  "white"
+                  "aren't",
+                  "Family",
+                  "else's"
                 ]
               },
               {
@@ -1021,9 +1077,9 @@
                 "blankedEn": "We are ___",
                 "answer": "well",
                 "options": [
-                  "That's",
-                  "languages",
-                  "aren't",
+                  "later",
+                  "Family",
+                  "call",
                   "well"
                 ]
               },
@@ -1232,7 +1288,8 @@
                 ]
               }
             ],
-            "titleNative": "ХастаргIерш хаттарш"
+            "titleNative": "ХастаргIерш хаттарш",
+            "topicId": "a1-copula"
           },
           {
             "id": "ce-a1-4",
@@ -1354,10 +1411,10 @@
                 "blankedEn": "I am not ___ (female speaker)",
                 "answer": "well",
                 "options": [
-                  "friend",
+                  "movies",
                   "well",
-                  "know",
-                  "beautiful"
+                  "funny",
+                  "cleans"
                 ]
               },
               {
@@ -1474,10 +1531,10 @@
                 "blankedEn": "That is not ___",
                 "answer": "good",
                 "options": [
-                  "expensive",
+                  "domake",
                   "good",
-                  "Murad",
-                  "cream"
+                  "cheap",
+                  "male"
                 ]
               },
               {
@@ -1590,10 +1647,10 @@
                 "blankedEn": "It's an ___",
                 "answer": "apple",
                 "options": [
-                  "interesting",
-                  "article",
+                  "speaker",
+                  "always",
                   "apple",
-                  "handsome"
+                  "postcards"
                 ]
               },
               {
@@ -1784,9 +1841,9 @@
                 "answer": "fine",
                 "options": [
                   "fine",
-                  "taking",
-                  "Tara",
-                  "mistake"
+                  "peace",
+                  "umbrella",
+                  "student"
                 ]
               },
               {
@@ -1907,10 +1964,10 @@
                 "blankedEn": "Thank you very ___",
                 "answer": "much",
                 "options": [
-                  "Fine",
-                  "news",
+                  "Heshe",
+                  "hand",
                   "much",
-                  "staying"
+                  "restaurant"
                 ]
               },
               {
@@ -1956,7 +2013,8 @@
                 ]
               }
             ],
-            "titleNative": "Къамел: цхьаьнакхетар"
+            "titleNative": "Къамел: цхьаьнакхетар",
+            "topicId": "a1-copula"
           },
           {
             "id": "ce-a1-6",
@@ -2070,9 +2128,9 @@
                 "blankedEn": "That is ___",
                 "answer": "four",
                 "options": [
-                  "oranges",
-                  "back",
-                  "student",
+                  "enjoying",
+                  "usually",
+                  "listening",
                   "four"
                 ]
               },
@@ -2183,9 +2241,9 @@
                 "answer": "eight",
                 "options": [
                   "eight",
-                  "thirty",
-                  "best",
-                  "english"
+                  "bathroom",
+                  "winter",
+                  "well"
                 ]
               },
               {
@@ -2409,9 +2467,9 @@
                 "blankedEn": "This is ___",
                 "answer": "good",
                 "options": [
-                  "different",
-                  "drink",
-                  "play",
+                  "thirty",
+                  "hair",
+                  "nose",
                   "good"
                 ]
               },
@@ -2626,7 +2684,8 @@
                 ]
               }
             ],
-            "titleNative": "ХӀара а, иза а"
+            "titleNative": "ХӀара а, иза а",
+            "topicId": "a1-copula"
           },
           {
             "id": "ce-a1-8",
@@ -2757,9 +2816,9 @@
                 "answer": "brother",
                 "options": [
                   "brother",
-                  "many",
-                  "lives",
-                  "soldier"
+                  "onion",
+                  "single",
+                  "goodbye"
                 ]
               },
               {
@@ -2881,9 +2940,9 @@
                 "answer": "well",
                 "options": [
                   "well",
-                  "different",
-                  "night",
-                  "onion"
+                  "thirty",
+                  "really",
+                  "today"
                 ]
               },
               {
@@ -2985,7 +3044,8 @@
                 ]
               }
             ],
-            "titleNative": "Хьенан ду и?"
+            "titleNative": "Хьенан ду и?",
+            "topicId": "a1-pronouns"
           },
           {
             "id": "ce-a1-9",
@@ -3114,9 +3174,9 @@
                 "answer": "Islam",
                 "options": [
                   "Islam",
-                  "Good",
-                  "laughing",
-                  "languages"
+                  "Grozny",
+                  "Toronto",
+                  "Family"
                 ]
               },
               {
@@ -3235,10 +3295,10 @@
                 "blankedEn": "They have a ___",
                 "answer": "father",
                 "options": [
-                  "maternal",
-                  "thought",
+                  "Alan",
+                  "person",
                   "father",
-                  "hisher"
+                  "watching"
                 ]
               },
               {
@@ -3467,9 +3527,9 @@
                 "blankedEn": "My ___ is Ahmad.",
                 "answer": "name",
                 "options": [
-                  "Welcome",
-                  "live",
-                  "yellow",
+                  "little",
+                  "interesting",
+                  "American",
                   "name"
                 ]
               },
@@ -3592,9 +3652,9 @@
                 "answer": "well",
                 "options": [
                   "well",
-                  "drink",
-                  "watching",
-                  "students"
+                  "hair",
+                  "oranges",
+                  "someone"
                 ]
               },
               {
@@ -3698,7 +3758,8 @@
                 ]
               }
             ],
-            "titleNative": "Къамел: доьзал дуьйцуш"
+            "titleNative": "Къамел: доьзал дуьйцуш",
+            "topicId": "a1-pronouns"
           },
           {
             "id": "ce-a1-20",
@@ -3830,10 +3891,10 @@
                 "blankedEn": "These bags are ___",
                 "answer": "heavy",
                 "options": [
-                  "sometimes",
-                  "reading",
+                  "happens",
+                  "hisher",
                   "heavy",
-                  "station"
+                  "cream"
                 ]
               },
               {
@@ -3974,9 +4035,9 @@
                 "blankedEn": "Her ___ are at school.",
                 "answer": "children",
                 "options": [
-                  "call",
-                  "building",
-                  "comfortable",
+                  "museum",
+                  "clock",
+                  "hard",
                   "children"
                 ]
               },
@@ -4115,9 +4176,9 @@
                 "answer": "thirsty",
                 "options": [
                   "thirsty",
-                  "washing",
-                  "years",
-                  "shining"
+                  "isn't",
+                  "cooking",
+                  "catch"
                 ]
               },
               {
@@ -4369,10 +4430,10 @@
                 "blankedEn": "She isn't ___ She's at work.",
                 "answer": "home",
                 "options": [
-                  "downtown",
-                  "black",
+                  "coming",
+                  "interested",
                   "home",
-                  "Heshe"
+                  "gets"
                 ]
               },
               {
@@ -4493,10 +4554,10 @@
                 "blankedEn": "I'm from New ___",
                 "answer": "York",
                 "options": [
-                  "bear",
+                  "goat",
                   "York",
-                  "cream",
-                  "exam"
+                  "male",
+                  "John"
                 ]
               },
               {
@@ -4621,9 +4682,9 @@
                 "blankedEn": "I'm a ___",
                 "answer": "teacher",
                 "options": [
-                  "person",
-                  "Tara",
-                  "heavy",
+                  "photo",
+                  "umbrella",
+                  "rain",
                   "teacher"
                 ]
               },
@@ -4852,9 +4913,9 @@
                 "blankedEn": "___ hot today.",
                 "answer": "It's",
                 "options": [
-                  "laughing",
-                  "Layla",
-                  "journalist",
+                  "Toronto",
+                  "You're",
+                  "Here's",
                   "It's"
                 ]
               },
@@ -4974,9 +5035,9 @@
                 "blankedEn": "My ___ are cold.",
                 "answer": "hands",
                 "options": [
-                  "nine",
-                  "Heshe",
-                  "call",
+                  "English",
+                  "gets",
+                  "museum",
                   "hands"
                 ]
               },
@@ -5096,10 +5157,10 @@
                 "blankedEn": "I'm ___",
                 "answer": "tired",
                 "options": [
-                  "doctor",
+                  "cities",
                   "tired",
-                  "bags",
-                  "tale"
+                  "poem",
+                  "time"
                 ]
               },
               {
@@ -5323,9 +5384,9 @@
                 "blankedEn": "I'm not ___ in politics.",
                 "answer": "interested",
                 "options": [
-                  "twentyfive",
-                  "hisher",
-                  "American",
+                  "rabbit",
+                  "watching",
+                  "Layla",
                   "interested"
                 ]
               },
@@ -5453,9 +5514,9 @@
                 "blankedEn": "I'm ___ (25).",
                 "answer": "twentyfive",
                 "options": [
-                  "little",
-                  "Ahmad",
-                  "milk",
+                  "mother's",
+                  "water",
+                  "shining",
                   "twentyfive"
                 ]
               },
@@ -5577,9 +5638,9 @@
                 "blankedEn": "No, ___ on time.",
                 "answer": "you're",
                 "options": [
-                  "Canadian",
-                  "goes",
-                  "shop",
+                  "chairs",
+                  "languages",
+                  "Lisa",
                   "you're"
                 ]
               },
@@ -5806,10 +5867,10 @@
                 "blankedEn": "Is it ___ in your room?",
                 "answer": "cold",
                 "options": [
-                  "kitchen",
+                  "nine",
                   "cold",
-                  "flies",
-                  "money"
+                  "cousin",
+                  "It's"
                 ]
               },
               {
@@ -5940,9 +6001,9 @@
                 "blankedEn": "Where's your ___ Is she at home?",
                 "answer": "mother",
                 "options": [
-                  "grandmother",
-                  "article",
-                  "daughter",
+                  "meat",
+                  "always",
+                  "hungry",
                   "mother"
                 ]
               },
@@ -6066,9 +6127,9 @@
                 "blankedEn": "How old is ___",
                 "answer": "Hassan",
                 "options": [
-                  "bags",
-                  "cities",
-                  "office",
+                  "poem",
+                  "Five",
+                  "windy",
                   "Hassan"
                 ]
               },
@@ -6307,9 +6368,9 @@
                 "blankedEn": "___ a dollar. They're a pound.",
                 "answer": "They're",
                 "options": [
-                  "sells",
-                  "Chris",
-                  "washing",
+                  "Moscow",
+                  "office",
+                  "isn't",
                   "They're"
                 ]
               },
@@ -6444,9 +6505,9 @@
                 "answer": "He's",
                 "options": [
                   "He's",
-                  "post",
-                  "colleague",
-                  "dollar"
+                  "university",
+                  "black",
+                  "free"
                 ]
               },
               {
@@ -6607,9 +6668,9 @@
                 "answer": "bread",
                 "options": [
                   "bread",
-                  "goat",
-                  "hitknock",
-                  "They're"
+                  "autumn",
+                  "chicken",
+                  "group"
                 ]
               },
               {
@@ -6718,10 +6779,10 @@
                 "blankedEn": "There is an ___",
                 "answer": "onion",
                 "options": [
-                  "sugar",
+                  "hands",
                   "onion",
-                  "autumn",
-                  "mountains"
+                  "Tara",
+                  "politics"
                 ]
               },
               {
@@ -6830,10 +6891,10 @@
                 "blankedEn": "There is ___",
                 "answer": "sugar",
                 "options": [
-                  "don't",
-                  "exam",
+                  "dirty",
+                  "John",
                   "sugar",
-                  "He's"
+                  "party"
                 ]
               },
               {
@@ -7114,9 +7175,9 @@
                 "blankedEn": "There is a ___",
                 "answer": "back",
                 "options": [
-                  "books",
-                  "Somebody",
-                  "earth",
+                  "response",
+                  "evening",
+                  "english",
                   "back"
                 ]
               },
@@ -7411,10 +7472,10 @@
                 "blankedEn": "___ son is big.",
                 "answer": "Aslan's",
                 "options": [
-                  "expensive",
+                  "domake",
                   "Aslan's",
-                  "journalist",
-                  "comfortable"
+                  "Here's",
+                  "hard"
                 ]
               },
               {
@@ -7514,7 +7575,8 @@
                 ]
               }
             ],
-            "titleNative": "Класс дешнаш"
+            "titleNative": "Класс дешнаш",
+            "topicId": "a1-copula"
           },
           {
             "id": "ce-a2-12",
@@ -7662,10 +7724,10 @@
                 "blankedEn": "It is good, but ___",
                 "answer": "short",
                 "options": [
-                  "fast",
+                  "small",
                   "short",
-                  "watching",
-                  "gets"
+                  "oranges",
+                  "Please"
                 ]
               },
               {
@@ -7756,7 +7818,8 @@
                 ]
               }
             ],
-            "titleNative": "Амма дешдакъа"
+            "titleNative": "Амма дешдакъа",
+            "topicId": "ce-a2-amma"
           },
           {
             "id": "ce-a2-13",
@@ -7894,9 +7957,9 @@
                 "blankedEn": "This is the ___",
                 "answer": "best",
                 "options": [
-                  "near",
-                  "chair",
-                  "studies",
+                  "Chris",
+                  "warm",
+                  "That's",
                   "best"
                 ]
               },
@@ -8053,10 +8116,10 @@
                 "blankedEn": "Aslan ___ his (someone else's) sister.",
                 "answer": "loves",
                 "options": [
-                  "female",
-                  "book",
+                  "money",
+                  "earth",
                   "loves",
-                  "university"
+                  "guest"
                 ]
               },
               {
@@ -8270,10 +8333,10 @@
                 "blankedEn": "Is your ___ well?",
                 "answer": "brother",
                 "options": [
-                  "white",
-                  "He's",
+                  "else's",
+                  "party",
                   "brother",
-                  "driver"
+                  "snow"
                 ]
               },
               {
@@ -8398,10 +8461,10 @@
                 "blankedEn": "___ you very much!",
                 "answer": "Thank",
                 "options": [
-                  "long",
-                  "students",
+                  "lion",
+                  "someone",
                   "Thank",
-                  "potato"
+                  "ringing"
                 ]
               },
               {
@@ -8447,7 +8510,8 @@
                 ]
               }
             ],
-            "titleNative": "Къамел: доьзал хиларах лаьцна"
+            "titleNative": "Къамел: доьзал хиларах лаьцна",
+            "topicId": "a2-reflexive-possession"
           },
           {
             "id": "ce-a2-16-reading",
@@ -8637,10 +8701,10 @@
                 "blankedEn": "He's ___ great.",
                 "answer": "doing",
                 "options": [
-                  "United",
+                  "diploma",
                   "doing",
-                  "fifty",
-                  "Barbara"
+                  "female",
+                  "works"
                 ]
               },
               {
@@ -8764,9 +8828,9 @@
                 "answer": "thirsty",
                 "options": [
                   "thirsty",
-                  "London",
-                  "keys",
-                  "Ahmad's"
+                  "They're",
+                  "boys",
+                  "study"
                 ]
               },
               {
@@ -8892,9 +8956,9 @@
                 "answer": "mine",
                 "options": [
                   "mine",
-                  "Good",
-                  "Claire",
-                  "thirty"
+                  "Grozny",
+                  "wedding",
+                  "bathroom"
                 ]
               },
               {
@@ -9120,10 +9184,10 @@
                 "blankedEn": "Is your car ___",
                 "answer": "blue",
                 "options": [
-                  "meat",
-                  "poem",
+                  "team",
+                  "sports",
                   "blue",
-                  "Heshe"
+                  "gets"
                 ]
               },
               {
@@ -9246,10 +9310,10 @@
                 "blankedEn": "Yes, you are ___",
                 "answer": "late",
                 "options": [
-                  "number",
+                  "picture",
                   "late",
-                  "hard",
-                  "Hello"
+                  "speaks",
+                  "keys"
                 ]
               },
               {
@@ -9370,9 +9434,9 @@
                 "blankedEn": "___ black.",
                 "answer": "It's",
                 "options": [
-                  "dances",
-                  "beautiful",
-                  "Nice",
+                  "finishes",
+                  "cleans",
+                  "likes",
                   "It's"
                 ]
               },
@@ -9599,9 +9663,9 @@
                 "blankedEn": "How are your ___",
                 "answer": "parents",
                 "options": [
-                  "snowing",
-                  "white",
-                  "Diamonds",
+                  "twentyfive",
+                  "else's",
+                  "need",
                   "parents"
                 ]
               },
@@ -9725,9 +9789,9 @@
                 "blankedEn": "Is the post ___ near here?",
                 "answer": "office",
                 "options": [
-                  "stores",
-                  "looking",
-                  "music",
+                  "wolf",
+                  "okay",
+                  "Canadian",
                   "office"
                 ]
               },
@@ -9853,10 +9917,10 @@
                 "blankedEn": "___ the bus stop?",
                 "answer": "Where's",
                 "options": [
-                  "four",
-                  "potato",
+                  "much",
+                  "ringing",
                   "Where's",
-                  "Ruslan's"
+                  "vacation"
                 ]
               },
               {
@@ -10082,10 +10146,10 @@
                 "blankedEn": "A ___ fifty a pound.",
                 "answer": "dollar",
                 "options": [
-                  "making",
-                  "thirtythree",
+                  "back",
+                  "breakfast",
                   "dollar",
-                  "Heshe"
+                  "gets"
                 ]
               },
               {
@@ -10217,9 +10281,9 @@
                 "answer": "That's",
                 "options": [
                   "That's",
-                  "chicken",
-                  "English",
-                  "single"
+                  "Fine",
+                  "Diamonds",
+                  "long"
                 ]
               },
               {
@@ -10342,10 +10406,10 @@
                 "blankedEn": "Are you ___",
                 "answer": "Australian",
                 "options": [
-                  "anymore",
+                  "yours",
                   "Australian",
-                  "floor",
-                  "Nice"
+                  "short",
+                  "likes"
                 ]
               },
               {
@@ -10572,9 +10636,9 @@
                 "answer": "married",
                 "options": [
                   "married",
-                  "Zarema's",
-                  "Ahmad's",
-                  "Canadian"
+                  "night",
+                  "study",
+                  "chairs"
                 ]
               },
               {
@@ -10695,10 +10759,10 @@
                 "blankedEn": "Where is she ___",
                 "answer": "from",
                 "options": [
-                  "students",
-                  "sitting",
+                  "someone",
+                  "article",
                   "from",
-                  "woman"
+                  "upon"
                 ]
               },
               {
@@ -11050,10 +11114,10 @@
                 "blankedEn": "Is it ___ now? — Yes, it is.",
                 "answer": "dark",
                 "options": [
-                  "book",
+                  "earth",
                   "dark",
-                  "she's",
-                  "museum"
+                  "York",
+                  "handsome"
                 ]
               },
               {
@@ -11184,10 +11248,10 @@
                 "blankedEn": "She ___ eating.",
                 "answer": "isn't",
                 "options": [
-                  "Thank",
+                  "Murad",
                   "isn't",
-                  "incl",
-                  "eight"
+                  "Thank",
+                  "colleague"
                 ]
               },
               {
@@ -11382,9 +11446,9 @@
                 "blankedEn": "Good ___",
                 "answer": "night",
                 "options": [
-                  "group",
-                  "We're",
-                  "Alan",
+                  "school",
+                  "sleeps",
+                  "Food",
                   "night"
                 ]
               },
@@ -11500,10 +11564,10 @@
                 "blankedEn": "How are you? (lit. how are ___",
                 "answer": "affairs",
                 "options": [
-                  "group",
+                  "school",
                   "affairs",
-                  "tennis",
-                  "studies"
+                  "around",
+                  "That's"
                 ]
               },
               {
@@ -11616,9 +11680,9 @@
                 "blankedEn": "___",
                 "answer": "Maybe",
                 "options": [
-                  "father",
-                  "Look",
-                  "spring",
+                  "hitknock",
+                  "weekends",
+                  "tomato",
                   "Maybe"
                 ]
               },
@@ -11810,10 +11874,10 @@
                 "blankedEn": "I have an ___ (mother's sister).",
                 "answer": "aunt",
                 "options": [
-                  "favorite",
-                  "back",
+                  "Islam's",
+                  "usually",
                   "aunt",
-                  "male"
+                  "wearing"
                 ]
               },
               {
@@ -11935,9 +11999,9 @@
                 "answer": "paternal",
                 "options": [
                   "paternal",
-                  "building",
-                  "horse",
-                  "friends"
+                  "clock",
+                  "Look",
+                  "stepped"
                 ]
               },
               {
@@ -12188,10 +12252,10 @@
                 "blankedEn": "The car is ___",
                 "answer": "blue",
                 "options": [
-                  "tale",
+                  "time",
                   "blue",
-                  "goodbye",
-                  "Ruslan's"
+                  "hotel",
+                  "vacation"
                 ]
               },
               {
@@ -12366,9 +12430,9 @@
                 "answer": "student",
                 "options": [
                   "student",
-                  "Thank",
-                  "call",
-                  "hard"
+                  "Murad",
+                  "museum",
+                  "speaks"
                 ]
               },
               {
@@ -12486,9 +12550,9 @@
                 "answer": "driver",
                 "options": [
                   "driver",
-                  "Somebody",
-                  "interested",
-                  "She's"
+                  "evening",
+                  "starts",
+                  "bear"
                 ]
               },
               {
@@ -12649,9 +12713,9 @@
                 "answer": "autumn",
                 "options": [
                   "autumn",
-                  "from",
-                  "sports",
-                  "time"
+                  "dances",
+                  "fast",
+                  "floor"
                 ]
               },
               {
@@ -12760,10 +12824,10 @@
                 "blankedEn": "There is ___",
                 "answer": "snow",
                 "options": [
-                  "water",
-                  "kitchen",
+                  "grandfather",
+                  "nine",
                   "snow",
-                  "boss"
+                  "snowing"
                 ]
               },
               {
@@ -12923,9 +12987,9 @@
                 "blankedEn": "There is a ___",
                 "answer": "restaurant",
                 "options": [
-                  "sports",
-                  "math",
-                  "news",
+                  "fast",
+                  "reading",
+                  "hand",
                   "restaurant"
                 ]
               },
@@ -13035,9 +13099,9 @@
                 "blankedEn": "There is a ___",
                 "answer": "museum",
                 "options": [
-                  "village",
-                  "happens",
-                  "building",
+                  "taxi",
+                  "homework",
+                  "clock",
                   "museum"
                 ]
               },
@@ -13441,9 +13505,9 @@
                 "answer": "help",
                 "options": [
                   "help",
-                  "handsome",
-                  "article",
-                  "sleeps"
+                  "postcards",
+                  "always",
+                  "Zarema's"
                 ]
               },
               {
@@ -13552,10 +13616,10 @@
                 "blankedEn": "There is a ___",
                 "answer": "group",
                 "options": [
-                  "dollar",
-                  "phone",
+                  "free",
+                  "milk",
                   "group",
-                  "bags"
+                  "poem"
                 ]
               },
               {
@@ -13740,10 +13804,10 @@
                 "blankedEn": "There is a ___",
                 "answer": "picture",
                 "options": [
-                  "staying",
-                  "upon",
+                  "restaurant",
+                  "boss",
                   "picture",
-                  "Sundays"
+                  "eats"
                 ]
               },
               {
@@ -13852,10 +13916,10 @@
                 "blankedEn": "There is an ___",
                 "answer": "article",
                 "options": [
-                  "stand",
-                  "small",
+                  "afternoon",
+                  "costs",
                   "article",
-                  "dollar"
+                  "free"
                 ]
               },
               {
@@ -13964,10 +14028,10 @@
                 "blankedEn": "There is a wedding ___",
                 "answer": "party",
                 "options": [
-                  "love",
-                  "speaker",
+                  "help",
+                  "from",
                   "party",
-                  "well"
+                  "doing"
                 ]
               },
               {
@@ -14168,9 +14232,9 @@
                 "blankedEn": "It's an ___",
                 "answer": "apple",
                 "options": [
-                  "Aslan's",
-                  "taking",
-                  "Thank",
+                  "mother",
+                  "peace",
+                  "Murad",
                   "apple"
                 ]
               },
@@ -14252,7 +14316,8 @@
                 ]
               }
             ],
-            "titleNative": "Хилар а, meттиг а"
+            "titleNative": "Хилар а, meттиг а",
+            "topicId": "b1-live-locative"
           },
           {
             "id": "ce-b1-18",
@@ -14374,9 +14439,9 @@
                 "blankedEn": "We (excl.) ___ mountains.",
                 "answer": "like",
                 "options": [
-                  "coat",
-                  "stoplight",
-                  "stop",
+                  "tomorrow",
+                  "She's",
+                  "fruit",
                   "like"
                 ]
               },
@@ -14616,10 +14681,10 @@
                 "blankedEn": "I like ___",
                 "answer": "mountains",
                 "options": [
-                  "tale",
-                  "shower",
+                  "time",
+                  "goes",
                   "mountains",
-                  "tomato"
+                  "spring"
                 ]
               },
               {
@@ -14735,7 +14800,8 @@
                 ]
               }
             ],
-            "titleNative": "Къамел: цIахь"
+            "titleNative": "Къамел: цIахь",
+            "topicId": "b1-dative-experiencer"
           },
           {
             "id": "ce-b1-32",
@@ -14875,9 +14941,9 @@
                 "blankedEn": "Please be quiet. I'm ___",
                 "answer": "working",
                 "options": [
-                  "Heshe",
-                  "politics",
-                  "cooking",
+                  "gets",
+                  "anymore",
+                  "incl",
                   "working"
                 ]
               },
@@ -15019,9 +15085,9 @@
                 "blankedEn": "I'm not ___ TV.",
                 "answer": "watching",
                 "options": [
-                  "rain",
-                  "bathroom",
-                  "sleep",
+                  "affairs",
+                  "married",
+                  "mountains",
                   "watching"
                 ]
               },
@@ -15147,9 +15213,9 @@
                 "blankedEn": "___ lying on the floor.",
                 "answer": "He's",
                 "options": [
-                  "child",
-                  "upon",
-                  "Ahmad's",
+                  "daughter",
+                  "boss",
+                  "study",
                   "He's"
                 ]
               },
@@ -15396,10 +15462,10 @@
                 "blankedEn": "Somebody is swimming in the ___",
                 "answer": "river",
                 "options": [
-                  "five",
-                  "children",
+                  "teaches",
+                  "take",
                   "river",
-                  "skiing"
+                  "yellow"
                 ]
               },
               {
@@ -15538,10 +15604,10 @@
                 "blankedEn": "I'm ___ now, goodbye.",
                 "answer": "leaving",
                 "options": [
-                  "loves",
-                  "near",
+                  "Hello",
+                  "Chris",
                   "leaving",
-                  "lemon"
+                  "coat"
                 ]
               },
               {
@@ -15666,10 +15732,10 @@
                 "blankedEn": "She's reading a ___",
                 "answer": "book",
                 "options": [
-                  "often",
+                  "three",
                   "book",
-                  "dinner",
-                  "people"
+                  "dollar",
+                  "read"
                 ]
               },
               {
@@ -15895,10 +15961,10 @@
                 "blankedEn": "I'm not ___ my hair.",
                 "answer": "washing",
                 "options": [
-                  "summer",
-                  "skiing",
+                  "news",
+                  "yellow",
                   "washing",
-                  "goat"
+                  "autumn"
                 ]
               },
               {
@@ -16015,9 +16081,9 @@
                 "blankedEn": "It's ___",
                 "answer": "raining",
                 "options": [
-                  "mosque",
-                  "hand",
-                  "hands",
+                  "coffee",
+                  "thick",
+                  "waiting",
                   "raining"
                 ]
               },
@@ -16147,10 +16213,10 @@
                 "blankedEn": "I'm ___ my shoes.",
                 "answer": "wearing",
                 "options": [
-                  "husband",
+                  "twentyfour",
                   "wearing",
-                  "friend",
-                  "journalist"
+                  "movies",
+                  "Here's"
                 ]
               },
               {
@@ -16368,9 +16434,9 @@
                 "blankedEn": "Yes, ___ an umbrella.",
                 "answer": "take",
                 "options": [
-                  "skiing",
-                  "What's",
-                  "watch",
+                  "yellow",
+                  "wife",
+                  "sugar",
                   "take"
                 ]
               },
@@ -16494,9 +16560,9 @@
                 "blankedEn": "He's ___ the newspaper.",
                 "answer": "reading",
                 "options": [
-                  "winter",
-                  "blue",
-                  "homework",
+                  "morning",
+                  "fifty",
+                  "eight",
                   "reading"
                 ]
               },
@@ -16620,10 +16686,10 @@
                 "blankedEn": "Who are you ___ for?",
                 "answer": "waiting",
                 "options": [
-                  "meat",
-                  "reading",
+                  "team",
+                  "hisher",
                   "waiting",
-                  "He's"
+                  "party"
                 ]
               },
               {
@@ -16848,9 +16914,9 @@
                 "answer": "working",
                 "options": [
                   "working",
-                  "teaches",
-                  "english",
-                  "Brian"
+                  "book",
+                  "well",
+                  "Chinese"
                 ]
               },
               {
@@ -16975,9 +17041,9 @@
                 "blankedEn": "No, ___ staying with me.",
                 "answer": "they're",
                 "options": [
-                  "time",
-                  "tennis",
-                  "Brazil",
+                  "floor",
+                  "around",
+                  "late",
                   "they're"
                 ]
               },
@@ -17098,9 +17164,9 @@
                 "answer": "right",
                 "options": [
                   "right",
-                  "woman",
-                  "team",
-                  "interested"
+                  "upon",
+                  "brother",
+                  "starts"
                 ]
               },
               {
@@ -17326,10 +17392,10 @@
                 "blankedEn": "Are you ___ for a bus?",
                 "answer": "waiting",
                 "options": [
-                  "broken",
+                  "Maybe",
                   "waiting",
-                  "meet",
-                  "eating"
+                  "plays",
+                  "building"
                 ]
               },
               {
@@ -17456,10 +17522,10 @@
                 "blankedEn": "Why are you ___",
                 "answer": "crying",
                 "options": [
-                  "swimmer",
-                  "United",
+                  "often",
+                  "diploma",
                   "crying",
-                  "husband"
+                  "twentyfour"
                 ]
               },
               {
@@ -17586,10 +17652,10 @@
                 "blankedEn": "Where are your friends ___",
                 "answer": "going",
                 "options": [
-                  "hotel",
-                  "chair",
+                  "meet",
+                  "warm",
                   "going",
-                  "five"
+                  "teaches"
                 ]
               },
               {
@@ -17815,9 +17881,9 @@
                 "blankedEn": "No, I'm not ___ TV].",
                 "answer": "watching",
                 "options": [
-                  "downtown",
-                  "Australian",
-                  "seat",
+                  "coming",
+                  "Canada",
+                  "newspaper",
                   "watching"
                 ]
               },
@@ -17943,10 +18009,10 @@
                 "blankedEn": "No, he ___ [eating].",
                 "answer": "isn't",
                 "options": [
-                  "photo",
-                  "Who's",
+                  "dark",
+                  "great",
                   "isn't",
-                  "drink"
+                  "hair"
                 ]
               },
               {
@@ -18072,9 +18138,9 @@
                 "answer": "feeling",
                 "options": [
                   "feeling",
-                  "money",
-                  "ticket",
-                  "different"
+                  "It's",
+                  "maternal",
+                  "thirty"
                 ]
               },
               {
@@ -18480,10 +18546,10 @@
                 "blankedEn": "There is a ___",
                 "answer": "rabbit",
                 "options": [
-                  "snow",
+                  "books",
                   "rabbit",
-                  "seven",
-                  "chairs"
+                  "piano",
+                  "swimming"
                 ]
               },
               {
@@ -18782,9 +18848,9 @@
                 "blankedEn": "She lives with her ___",
                 "answer": "parents",
                 "options": [
-                  "Excuse",
-                  "English",
-                  "swimmer",
+                  "walk",
+                  "Diamonds",
+                  "often",
                   "parents"
                 ]
               },
@@ -19001,9 +19067,9 @@
                 "blankedEn": "They are my ___",
                 "answer": "parents",
                 "options": [
-                  "watching",
-                  "Amanda",
-                  "Claire",
+                  "oranges",
+                  "leaving",
+                  "wedding",
                   "parents"
                 ]
               },
@@ -19150,10 +19216,10 @@
                 "blankedEn": "The ___ sleeps.",
                 "answer": "child",
                 "options": [
-                  "sorry",
+                  "table",
                   "child",
-                  "exam",
-                  "sister"
+                  "John",
+                  "shower"
                 ]
               },
               {
@@ -19325,9 +19391,9 @@
                 "blankedEn": "The child ___",
                 "answer": "sleeps",
                 "options": [
-                  "room",
-                  "Canadian",
-                  "most",
+                  "things",
+                  "chairs",
+                  "friend",
                   "sleeps"
                 ]
               },
@@ -19501,9 +19567,9 @@
                 "blankedEn": "I need to ___",
                 "answer": "catch",
                 "options": [
-                  "single",
-                  "sports",
-                  "windy",
+                  "long",
+                  "fast",
+                  "Ahmad's",
                   "catch"
                 ]
               },
@@ -19622,9 +19688,9 @@
                 "answer": "need",
                 "options": [
                   "need",
-                  "York",
-                  "cost",
-                  "hospital"
+                  "white",
+                  "States",
+                  "ticket"
                 ]
               },
               {
@@ -19670,7 +19736,8 @@
                 ]
               }
             ],
-            "titleNative": "ДукхагӀа дешнаш-хӀуманаш"
+            "titleNative": "ДукхагӀа дешнаш-хӀуманаш",
+            "topicId": "ce-b1-deza"
           }
         ]
       },
@@ -19812,10 +19879,10 @@
                 "blankedEn": "Her ___ live in Chicago.",
                 "answer": "parents",
                 "options": [
-                  "horse",
+                  "Look",
                   "parents",
-                  "wolf",
-                  "coffee"
+                  "that's",
+                  "city"
                 ]
               },
               {
@@ -19949,9 +20016,9 @@
                 "answer": "good",
                 "options": [
                   "good",
-                  "sick",
-                  "We're",
-                  "today"
+                  "pilot",
+                  "sleeps",
+                  "twenty"
                 ]
               },
               {
@@ -20078,10 +20145,10 @@
                 "blankedEn": "And he ___ at eight [o'clock] (8:00) at night.",
                 "answer": "finishes",
                 "options": [
-                  "postcards",
-                  "dark",
+                  "tale",
+                  "sick",
                   "finishes",
-                  "you're"
+                  "it's"
                 ]
               },
               {
@@ -20318,9 +20385,9 @@
                 "answer": "early",
                 "options": [
                   "early",
-                  "free",
-                  "morning",
-                  "football"
+                  "cold",
+                  "bread",
+                  "weather's"
                 ]
               },
               {
@@ -20457,9 +20524,9 @@
                 "blankedEn": "She ___",
                 "answer": "reads",
                 "options": [
-                  "Zarema's",
-                  "Islam's",
-                  "Banks",
+                  "night",
+                  "eating",
+                  "football",
                   "reads"
                 ]
               },
@@ -20784,10 +20851,10 @@
                 "blankedEn": "He ___ tennis.",
                 "answer": "plays",
                 "options": [
-                  "finishes",
-                  "snow",
+                  "paternal",
+                  "books",
                   "plays",
-                  "isn't"
+                  "mosque"
                 ]
               },
               {
@@ -20920,10 +20987,10 @@
                 "blankedEn": "Banks usually open at nine (9:00) in the ___",
                 "answer": "morning",
                 "options": [
-                  "wedding",
+                  "baby",
                   "morning",
-                  "Nice",
-                  "sister"
+                  "likes",
+                  "shower"
                 ]
               },
               {
@@ -21076,10 +21143,10 @@
                 "blankedEn": "His car is ___ dirty. He never cleans it.",
                 "answer": "always",
                 "options": [
-                  "thirty",
+                  "bathroom",
                   "always",
-                  "Zarema",
-                  "read"
+                  "stores",
+                  "How's"
                 ]
               },
               {
@@ -21360,9 +21427,9 @@
                 "answer": "school",
                 "options": [
                   "school",
-                  "long",
-                  "studying",
-                  "Fine"
+                  "lion",
+                  "Mexico",
+                  "Heshe"
                 ]
               },
               {
@@ -21483,9 +21550,9 @@
                 "blankedEn": "Yes, he is at ___",
                 "answer": "home",
                 "options": [
-                  "nose",
-                  "shoes",
-                  "short",
+                  "working",
+                  "Aslan's",
+                  "early",
                   "home"
                 ]
               },
@@ -21728,9 +21795,9 @@
                 "answer": "money",
                 "options": [
                   "money",
-                  "coffee",
-                  "hand",
-                  "song"
+                  "city",
+                  "thick",
+                  "exam"
                 ]
               },
               {
@@ -21890,9 +21957,9 @@
                 "blankedEn": "He has a lot of ___",
                 "answer": "money",
                 "options": [
-                  "floor",
-                  "daughter",
-                  "tennis",
+                  "short",
+                  "hungry",
+                  "around",
                   "money"
                 ]
               },
@@ -21918,7 +21985,8 @@
                 ]
               }
             ],
-            "titleNative": "Дукхаг1а хаттаран дешнаш"
+            "titleNative": "Дукхаг1а хаттаран дешнаш",
+            "topicId": "b1plus-wh-quantity"
           },
           {
             "id": "ce-b1plus-47",
@@ -22051,9 +22119,9 @@
                 "answer": "teacher",
                 "options": [
                   "teacher",
-                  "small",
-                  "watch",
-                  "twentysix"
+                  "costs",
+                  "sugar",
+                  "Who's"
                 ]
               },
               {
@@ -22178,10 +22246,10 @@
                 "blankedEn": "Yes, I am well, ___ you.",
                 "answer": "thank",
                 "options": [
-                  "That's",
-                  "weather's",
+                  "later",
+                  "drink",
                   "thank",
-                  "black"
+                  "interested"
                 ]
               },
               {
@@ -22227,7 +22295,8 @@
                 ]
               }
             ],
-            "titleNative": "Къамел: классах лаьцна хаттар"
+            "titleNative": "Къамел: классах лаьцна хаттар",
+            "topicId": "b1plus-wh-quantity"
           }
         ]
       }

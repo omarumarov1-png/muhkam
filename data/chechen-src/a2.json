@@ -46,7 +46,8 @@
           "ce": "ХӀара дуькъа ду.",
           "en": "This is thick."
         }
-      ]
+      ],
+      "topicId": "a1-copula"
     },
     {
       "number": 12,
@@ -77,7 +78,38 @@
           "ce": "Иза хаза ву, амма дуькъа ву.",
           "en": "He is handsome, but stocky."
         }
+      ],
+      "topicId": "ce-a2-amma"
+    }
+  ],
+  "grammarTopics": {
+    "ce-a2-amma": {
+      "title": "But: амма",
+      "pattern": "[first half], амма [second half]",
+      "explanation": "амма means 'but' and joins two halves of a sentence, just as in English: Иза хаза ю, амма деза ю (it is beautiful, but heavy). Each half keeps its own 'to be' word at the end, so the class agreement (ву / ю / ду, or вац / яц / дац for 'is not') shows up twice: Ахьмад дика ву, амма доккха вац (Ahmad is good, but not big).",
+      "fact": "A comma is written before амма, which makes the two halves easy to see.",
+      "dialogue": [
+        {
+          "sp": "A",
+          "native": "Иза хаза ю, амма деза ю.",
+          "en": "She/it is beautiful, but heavy."
+        },
+        {
+          "sp": "B",
+          "native": "Ахьмад дика ву, амма доккха вац.",
+          "en": "Ahmad is good, but not big."
+        },
+        {
+          "sp": "A",
+          "native": "Иза дика ду, амма доца ду.",
+          "en": "It is good, but short."
+        },
+        {
+          "sp": "B",
+          "native": "Хи довха ду, амма дуьзна дац.",
+          "en": "The water is hot, but not full."
+        }
       ]
     }
-  ]
+  }
 }
