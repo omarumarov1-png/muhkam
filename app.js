@@ -46,6 +46,8 @@
     // Georgian: bundled Microsoft neural audio (Eka/Giorgi) -- no Apple/on-device Georgian voice exists. "underserved": mainstream apps don't teach it.
     { id: "georgian", file: "data/courses-georgian.json", audioManifest: "data/audio-georgian/manifest.json", label: "Georgian — ქართული", native: "ქართული", en: "Georgian", flag: "ქართული", group: "underserved", accent: "rust" },
     { id: "tatar", file: "data/courses-tatar.json", audioManifest: "data/audio-tatar/manifest.json", label: "Tatar — Татарча", native: "Татарча", en: "Tatar", flag: "Татарча", group: "underserved", accent: "sage" },
+    // Maltese: Semitic grammar in Latin script; bundled Microsoft neural audio (Grace/Joseph). Same shape as the Spanish course.
+    { id: "maltese", file: "data/courses-maltese.json", audioManifest: "data/audio-maltese/manifest.json", label: "Maltese — Malti", native: "Malti", en: "Maltese", flag: "Malti", group: "underserved", accent: "maroon" },
   ];
 
   // A small shared icon set (currentColor throughout, so each one just
