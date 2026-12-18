@@ -3,8 +3,8 @@
   "lessons": [
     {
       "number": 1,
-      "title": "Greetings",
-      "titleNative": "Марша вогIийла",
+      "title": "Greetings 1",
+      "titleNative": "Марша вогӀийла 1",
       "items": [
         {
           "ce": "Салам алейкум!",
@@ -21,7 +21,14 @@
         {
           "ce": "Хьо муха ву?",
           "en": "How are you? (to a male)"
-        },
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "title": "Greetings 2",
+      "titleNative": "Марша вогӀийла 2",
+      "items": [
         {
           "ce": "Хьо муха ю?",
           "en": "How are you? (to a female)"
@@ -49,9 +56,9 @@
       ]
     },
     {
-      "number": 2,
-      "title": "Family",
-      "titleNative": "Доьзал",
+      "number": 3,
+      "title": "Family 1",
+      "titleNative": "Доьзал 1",
       "items": [
         {
           "ce": "Сан да ву.",
@@ -68,7 +75,14 @@
         {
           "ce": "Сан йиша ю.",
           "en": "I have a sister."
-        },
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "title": "Family 2",
+      "titleNative": "Доьзал 2",
+      "items": [
         {
           "ce": "Сан кӀант ву.",
           "en": "I have a son."
@@ -96,9 +110,9 @@
       ]
     },
     {
-      "number": 3,
-      "title": "Basic Questions",
-      "titleNative": "ХастаргIерш хаттарш",
+      "number": 5,
+      "title": "Basic Questions 1",
+      "titleNative": "ХастаргӀерш хаттарш 1",
       "items": [
         {
           "ce": "Хьо мила ву?",
@@ -115,7 +129,15 @@
         {
           "ce": "Тхо дика ду.",
           "en": "We are well."
-        },
+        }
+      ],
+      "topicId": "a1-copula"
+    },
+    {
+      "number": 6,
+      "title": "Basic Questions 2",
+      "titleNative": "ХастаргӀерш хаттарш 2",
+      "items": [
         {
           "ce": "Вай дика ду.",
           "en": "We (you and I) are well."
@@ -135,18 +157,58 @@
         {
           "ce": "Из дика ду.",
           "en": "That is good."
-        },
-        {
-          "ce": "Хьо муха ву?",
-          "en": "How are you? (to a male)"
         }
       ],
       "topicId": "a1-copula"
     },
     {
-      "number": 6,
-      "title": "Numbers 1-10",
-      "titleNative": "Цхьаъ дуьйна итт кхаччалц",
+      "number": 7,
+      "title": "Grammar: The Noun-Class Copula",
+      "titleNative": "Грамматика: тайпанан дийриг",
+      "items": [
+        {
+          "ce": "Со дика вац.",
+          "en": "I am not well. (male speaker)"
+        },
+        {
+          "ce": "Со дика яц.",
+          "en": "I am not well. (female speaker)"
+        },
+        {
+          "ce": "Из дика ву.",
+          "en": "He is well."
+        },
+        {
+          "ce": "Из дика ю.",
+          "en": "She is well."
+        },
+        {
+          "ce": "Из дика дац.",
+          "en": "That is not good."
+        },
+        {
+          "ce": "Малх бу.",
+          "en": "It's sunny. (lit. there is sun)"
+        },
+        {
+          "ce": "Ӏаж бу.",
+          "en": "It's an apple."
+        },
+        {
+          "ce": "Со дика ву, баркалла.",
+          "en": "I'm fine, thank you."
+        },
+        {
+          "ce": "Дала реза хуьлда хьуна!",
+          "en": "Thank you very much!"
+        }
+      ],
+      "topicId": "a1-copula"
+    },
+    {
+      "number": 8,
+      "title": "Numbers 1-10 1",
+      "titleNative": "Цхьаъ дуьйна итт кхаччалц 1",
       "items": [
         {
           "ce": "Цхьаъ ду.",
@@ -163,7 +225,14 @@
         {
           "ce": "Диъ ду.",
           "en": "That is four."
-        },
+        }
+      ]
+    },
+    {
+      "number": 9,
+      "title": "Numbers 1-10 2",
+      "titleNative": "Цхьаъ дуьйна итт кхаччалц 2",
+      "items": [
         {
           "ce": "Пхиъ ду.",
           "en": "That is five."
@@ -191,9 +260,9 @@
       ]
     },
     {
-      "number": 7,
-      "title": "This & That",
-      "titleNative": "ХӀара а, иза а",
+      "number": 10,
+      "title": "This & That 1",
+      "titleNative": "ХӀара а, иза а 1",
       "items": [
         {
           "ce": "ХӀара сан да ву.",
@@ -210,7 +279,15 @@
         {
           "ce": "ХӀара дика ду.",
           "en": "This is good."
-        },
+        }
+      ],
+      "topicId": "a1-copula"
+    },
+    {
+      "number": 11,
+      "title": "This & That 2",
+      "titleNative": "ХӀара а, иза а 2",
+      "items": [
         {
           "ce": "Иза дика дац.",
           "en": "That is not good."
@@ -239,9 +316,9 @@
       "topicId": "a1-copula"
     },
     {
-      "number": 8,
-      "title": "Whose Is It? (Genitive Possession)",
-      "titleNative": "Хьенан ду и?",
+      "number": 12,
+      "title": "Whose Is It? (Genitive Possession) 1",
+      "titleNative": "Хьенан ду и? 1",
       "items": [
         {
           "ce": "Ахьмадан машина керла ю.",
@@ -258,7 +335,15 @@
         {
           "ce": "Русланан ваша дика ву.",
           "en": "Ruslan's brother is well."
-        },
+        }
+      ],
+      "topicId": "a1-pronouns"
+    },
+    {
+      "number": 13,
+      "title": "Whose Is It? (Genitive Possession) 2",
+      "titleNative": "Хьенан ду и? 2",
+      "items": [
         {
           "ce": "Имранан кӀант ву.",
           "en": "This is Imran's son."
@@ -285,6 +370,868 @@
         }
       ],
       "topicId": "a1-pronouns"
+    },
+    {
+      "number": 14,
+      "title": "Grammar: Personal Pronouns & Possessives 1",
+      "titleNative": "Грамматика: цӀердешаш а, царах морфаш а 1",
+      "items": [
+        {
+          "ce": "Сан цӀе Ахьмад ю.",
+          "en": "My name is Ahmad."
+        },
+        {
+          "ce": "Хьан цӀе хӀун ю?",
+          "en": "What is your name?"
+        },
+        {
+          "ce": "Цуьнан цӀе Зарема ю.",
+          "en": "Her name is Zarema."
+        },
+        {
+          "ce": "Иза Ислам ву.",
+          "en": "He is Islam."
+        }
+      ],
+      "topicId": "a1-pronouns"
+    },
+    {
+      "number": 15,
+      "title": "Grammar: Personal Pronouns & Possessives 2",
+      "titleNative": "Грамматика: цӀердешаш а, царах морфаш а 2",
+      "items": [
+        {
+          "ce": "Тхан да ву.",
+          "en": "We (excl.) have a father."
+        },
+        {
+          "ce": "Вайн да ву.",
+          "en": "We (incl.) have a father."
+        },
+        {
+          "ce": "Шун да мила ву?",
+          "en": "Who is your (pl.) father?"
+        },
+        {
+          "ce": "Церан да ву.",
+          "en": "They have a father."
+        },
+        {
+          "ce": "Хьан ваша мила ву?",
+          "en": "Who is your brother?"
+        },
+        {
+          "ce": "Иза дика вуй?",
+          "en": "Is he well?"
+        },
+        {
+          "ce": "Иза дика ву, баркалла.",
+          "en": "He is well, thank you."
+        },
+        {
+          "ce": "Хьан йиша дика юй?",
+          "en": "Is your sister well?"
+        }
+      ],
+      "topicId": "a1-pronouns"
+    },
+    {
+      "number": 16,
+      "title": "Everyday Sentences 11 1",
+      "titleNative": "Дийцаршна дакъа 11 1",
+      "items": [
+        {
+          "ce": "Тахана хенан хӀоттам хаза ду.",
+          "en": "The weather's nice today."
+        },
+        {
+          "ce": "Сан дукха ахча дац.",
+          "en": "I don't have much money."
+        },
+        {
+          "ce": "ХӀара сумка деза ю.",
+          "en": "This bag is heavy."
+        },
+        {
+          "ce": "ХӀара сумкаш дезаш бу.",
+          "en": "These bags are heavy."
+        }
+      ]
+    },
+    {
+      "number": 17,
+      "title": "Everyday Sentences 11 2",
+      "titleNative": "Дийцаршна дакъа 11 2",
+      "items": [
+        {
+          "ce": "Хьажа, иза сан доттагӀ ву.",
+          "en": "Look, that's my friend."
+        },
+        {
+          "ce": "Сан ваша а, со а теннис хаза ловзу.",
+          "en": "My brother and I play tennis well."
+        },
+        {
+          "ce": "Цуьнан нана цӀахь ю. Иза школехь ву.",
+          "en": "His mother's at home. He's at school."
+        },
+        {
+          "ce": "Цуьнан бераш школехь бу.",
+          "en": "Her children are at school."
+        }
+      ]
+    },
+    {
+      "number": 18,
+      "title": "Everyday Sentences 11 3",
+      "titleNative": "Дийцаршна дакъа 11 3",
+      "items": [
+        {
+          "ce": "Со машина лелош ву.",
+          "en": "I'm a taxi driver."
+        },
+        {
+          "ce": "Сан йиша больницехь болх бо.",
+          "en": "My sister's a nurse."
+        },
+        {
+          "ce": "Иза цомгуш ву. Иза цӀахь ву.",
+          "en": "He's sick. He's at home."
+        },
+        {
+          "ce": "Со мекъа вац, амма суна хи оьшу.",
+          "en": "I'm not hungry, but I'm thirsty."
+        },
+        {
+          "ce": "Иза баккхий стаг ву.",
+          "en": "He's a very old man."
+        }
+      ]
+    },
+    {
+      "number": 19,
+      "title": "Everyday Sentences 12 1",
+      "titleNative": "Дийцаршна дакъа 12 1",
+      "items": [
+        {
+          "ce": "ХӀара гӀант хаза дац, амма атта ю.",
+          "en": "These chairs aren't beautiful, but they're comfortable."
+        },
+        {
+          "ce": "Тахана хенан хӀоттам йовха а, хаза а ду.",
+          "en": "The weather's warm and sunny today."
+        },
+        {
+          "ce": "Хьо хаьа хилла. — ХӀан-хӀа, со хаьа вац!",
+          "en": "You're late. — No, I'm not!"
+        },
+        {
+          "ce": "Иза цӀахь яц. Иза балхахь ю.",
+          "en": "She isn't home. She's at work."
+        }
+      ]
+    },
+    {
+      "number": 20,
+      "title": "Everyday Sentences 12 2",
+      "titleNative": "Дийцаршна дакъа 12 2",
+      "items": [
+        {
+          "ce": "ХӀара хьан пальто ду.",
+          "en": "Here's your coat."
+        },
+        {
+          "ce": "Сан цӀе Алан ю.",
+          "en": "My name's Alan."
+        },
+        {
+          "ce": "Хьо мичара ву?",
+          "en": "Where are you from?"
+        },
+        {
+          "ce": "Со Нью-Йоркара ву.",
+          "en": "I'm from New York."
+        }
+      ]
+    },
+    {
+      "number": 21,
+      "title": "Everyday Sentences 12 3",
+      "titleNative": "Дийцаршна дакъа 12 3",
+      "items": [
+        {
+          "ce": "Хьан шо мел бу?",
+          "en": "How old are you?"
+        },
+        {
+          "ce": "Сан шо ткъа бу.",
+          "en": "I'm twenty (20) years old."
+        },
+        {
+          "ce": "Хьан балхан цӀе хӀун ю?",
+          "en": "What's your job?"
+        },
+        {
+          "ce": "Со хьехархо ву.",
+          "en": "I'm a teacher."
+        },
+        {
+          "ce": "Хьан хаза бос муьлхха ду?",
+          "en": "What's your favorite color?"
+        }
+      ]
+    },
+    {
+      "number": 22,
+      "title": "Everyday Sentences 13 1",
+      "titleNative": "Дийцаршна дакъа 13 1",
+      "items": [
+        {
+          "ce": "Сан хаза бос сийна ду.",
+          "en": "My favorite color is blue."
+        },
+        {
+          "ce": "Хьуна хӀун ду хаза?",
+          "en": "What are you interested in?"
+        },
+        {
+          "ce": "Суна музыка хаза ду.",
+          "en": "I'm interested in music."
+        },
+        {
+          "ce": "Тахана йовха ду.",
+          "en": "It's hot today."
+        }
+      ]
+    },
+    {
+      "number": 23,
+      "title": "Everyday Sentences 13 2",
+      "titleNative": "Дийцаршна дакъа 13 2",
+      "items": [
+        {
+          "ce": "Тахана йовха дац.",
+          "en": "It isn't hot today."
+        },
+        {
+          "ce": "Тахана мох хьоькху.",
+          "en": "It's windy today."
+        },
+        {
+          "ce": "Тахана мох бац.",
+          "en": "It isn't windy today."
+        },
+        {
+          "ce": "Сан куьйгаш шийла ду.",
+          "en": "My hands are cold."
+        }
+      ]
+    },
+    {
+      "number": 24,
+      "title": "Everyday Sentences 13 3",
+      "titleNative": "Дийцаршна дакъа 13 3",
+      "items": [
+        {
+          "ce": "Бразили гӀалам боккха ду.",
+          "en": "Brazil is a very big country."
+        },
+        {
+          "ce": "Алмазаш атта дац.",
+          "en": "Diamonds are not cheap."
+        },
+        {
+          "ce": "Торонто Америкахь дац.",
+          "en": "Toronto isn't in the United States."
+        },
+        {
+          "ce": "Со лазаш ву.",
+          "en": "I'm tired."
+        },
+        {
+          "ce": "Со лазаш вац.",
+          "en": "I'm not tired."
+        }
+      ]
+    },
+    {
+      "number": 25,
+      "title": "Everyday Sentences 14 1",
+      "titleNative": "Дийцаршна дакъа 14 1",
+      "items": [
+        {
+          "ce": "Со мекъа ву.",
+          "en": "I'm hungry."
+        },
+        {
+          "ce": "Со мекъа вац.",
+          "en": "I'm not hungry."
+        },
+        {
+          "ce": "Иза хи чохь хаза лела хуу.",
+          "en": "He's a good swimmer."
+        },
+        {
+          "ce": "Суна политика хаза дац.",
+          "en": "I'm not interested in politics."
+        }
+      ]
+    },
+    {
+      "number": 26,
+      "title": "Everyday Sentences 14 2",
+      "titleNative": "Дийцаршна дакъа 14 2",
+      "items": [
+        {
+          "ce": "Сан цӀе Аманда ю.",
+          "en": "My name's Amanda."
+        },
+        {
+          "ce": "Хьо зуда йолуш вуй?",
+          "en": "Are you married?"
+        },
+        {
+          "ce": "ХӀан-хӀа, со цхьаъ ву.",
+          "en": "No, I'm single."
+        },
+        {
+          "ce": "Сан шо ткъе пхиъ бу.",
+          "en": "I'm twenty-five (25)."
+        }
+      ]
+    },
+    {
+      "number": 27,
+      "title": "Everyday Sentences 14 3",
+      "titleNative": "Дийцаршна дакъа 14 3",
+      "items": [
+        {
+          "ce": "Хьо дешархо вуй?",
+          "en": "Are you a student?"
+        },
+        {
+          "ce": "ХӀаъ, со дешархо ву.",
+          "en": "Yes, I am [a student]."
+        },
+        {
+          "ce": "Со хаьа вуй?",
+          "en": "Am I late?"
+        },
+        {
+          "ce": "ХӀан-хӀа, хьо хенахь ву.",
+          "en": "No, you're on time."
+        },
+        {
+          "ce": "Хьан нана цӀахь юй?",
+          "en": "Is your mother at home?"
+        }
+      ]
+    },
+    {
+      "number": 28,
+      "title": "Everyday Sentences 15 1",
+      "titleNative": "Дийцаршна дакъа 15 1",
+      "items": [
+        {
+          "ce": "ХӀан-хӀа, иза арахь ю.",
+          "en": "No, she's out."
+        },
+        {
+          "ce": "Хьан да-нана цӀахь буй?",
+          "en": "Are your parents at home?"
+        },
+        {
+          "ce": "ХӀан-хӀа, уьш арахь бу.",
+          "en": "No, they're out."
+        },
+        {
+          "ce": "Хьан чоьнахь шийла дуй?",
+          "en": "Is it cold in your room?"
+        }
+      ]
+    },
+    {
+      "number": 29,
+      "title": "Everyday Sentences 15 2",
+      "titleNative": "Дийцаршна дакъа 15 2",
+      "items": [
+        {
+          "ce": "ХӀаъ, жима.",
+          "en": "Yes, a little."
+        },
+        {
+          "ce": "Хьан гӀовгӀанаш хаза бу. Уьш керла буй?",
+          "en": "Your shoes are nice. Are they new?"
+        },
+        {
+          "ce": "ХӀаъ, керла бу.",
+          "en": "Yes, they are."
+        },
+        {
+          "ce": "Хьан нана мичахь ю? Иза цӀахь ю?",
+          "en": "Where's your mother? Is she at home?"
+        }
+      ]
+    },
+    {
+      "number": 30,
+      "title": "Everyday Sentences 15 3",
+      "titleNative": "Дийцаршна дакъа 15 3",
+      "items": [
+        {
+          "ce": "Со Канадара ву.",
+          "en": "I'm from Canada."
+        },
+        {
+          "ce": "Хьан машина муьлхха бос ю?",
+          "en": "What color is your car?"
+        },
+        {
+          "ce": "Иза цӀен ду.",
+          "en": "It's red."
+        },
+        {
+          "ce": "Хьасан шо мел бу?",
+          "en": "How old is Hassan?"
+        },
+        {
+          "ce": "Иза ткъе диъ шо ду.",
+          "en": "He's twenty-four (24)."
+        }
+      ]
+    },
+    {
+      "number": 31,
+      "title": "Everyday Sentences 16 1",
+      "titleNative": "Дийцаршна дакъа 16 1",
+      "items": [
+        {
+          "ce": "Хьан да-нана муха ю?",
+          "en": "How are your parents?"
+        },
+        {
+          "ce": "Уьш дика бу.",
+          "en": "They're doing fine."
+        },
+        {
+          "ce": "ХӀара открыткаш хаза бу. МелахӀа юй?",
+          "en": "These postcards are nice. How much are they?"
+        },
+        {
+          "ce": "Уьш цхьа доллар ду. Уьш цхьа фунт ду.",
+          "en": "They're a dollar. They're a pound."
+        }
+      ]
+    },
+    {
+      "number": 32,
+      "title": "Everyday Sentences 16 2",
+      "titleNative": "Дийцаршна дакъа 16 2",
+      "items": [
+        {
+          "ce": "ХӀара отель дика дац. ХӀунда къийсам дуй?",
+          "en": "This hotel isn't very good. Why is it so expensive?"
+        },
+        {
+          "ce": "Хьан телефонан номер хӀун ду?",
+          "en": "What's your phone number?"
+        },
+        {
+          "ce": "ХӀокху стагана цӀе хӀун ю?",
+          "en": "Who's that man?"
+        },
+        {
+          "ce": "Иза хьалхара ву.",
+          "en": "He's the boss."
+        }
+      ]
+    },
+    {
+      "number": 33,
+      "title": "Food & Drink Vocabulary 1",
+      "titleNative": "Юург а, малар а 1",
+      "items": [
+        {
+          "ce": "Чай ду.",
+          "en": "There is tea."
+        },
+        {
+          "ce": "Шура ду.",
+          "en": "There is milk."
+        },
+        {
+          "ce": "Хи ду.",
+          "en": "There is water."
+        },
+        {
+          "ce": "Бепиг ду.",
+          "en": "There is bread."
+        }
+      ]
+    },
+    {
+      "number": 34,
+      "title": "Food & Drink Vocabulary 2",
+      "titleNative": "Юург а, малар а 2",
+      "items": [
+        {
+          "ce": "Жижиг ду.",
+          "en": "There is meat."
+        },
+        {
+          "ce": "Лимон ду.",
+          "en": "There is a lemon."
+        },
+        {
+          "ce": "Наьрс ду.",
+          "en": "There is a cucumber."
+        },
+        {
+          "ce": "Хох ду.",
+          "en": "There is an onion."
+        }
+      ]
+    },
+    {
+      "number": 35,
+      "title": "Food & Drink Vocabulary 3",
+      "titleNative": "Юург а, малар а 3",
+      "items": [
+        {
+          "ce": "Помидор ду.",
+          "en": "There is a tomato."
+        },
+        {
+          "ce": "Картол ду.",
+          "en": "There is a potato."
+        },
+        {
+          "ce": "Къахьо ду.",
+          "en": "There is coffee."
+        },
+        {
+          "ce": "Шекар ду.",
+          "en": "There is sugar."
+        }
+      ]
+    },
+    {
+      "number": 36,
+      "title": "Body Parts Vocabulary 1",
+      "titleNative": "ДегӀан декъош 1",
+      "items": [
+        {
+          "ce": "Корта ду.",
+          "en": "There is a head."
+        },
+        {
+          "ce": "Куьг ду.",
+          "en": "There is a hand."
+        },
+        {
+          "ce": "Ког ду.",
+          "en": "There is a leg."
+        },
+        {
+          "ce": "БӀаьрг ду.",
+          "en": "There is an eye."
+        }
+      ]
+    },
+    {
+      "number": 37,
+      "title": "Body Parts Vocabulary 2",
+      "titleNative": "ДегӀан декъош 2",
+      "items": [
+        {
+          "ce": "Лерг ду.",
+          "en": "There is an ear."
+        },
+        {
+          "ce": "Мара ду.",
+          "en": "There is a nose."
+        },
+        {
+          "ce": "Дог ду.",
+          "en": "There is a heart."
+        },
+        {
+          "ce": "Букъ ду.",
+          "en": "There is a back."
+        }
+      ]
+    },
+    {
+      "number": 38,
+      "title": "Greetings & Wishes 1",
+      "titleNative": "Марша вогӀийла 1",
+      "items": [
+        {
+          "ce": "Доккха баркалла!",
+          "en": "Thank you very much!"
+        },
+        {
+          "ce": "Марша Ӏайла!",
+          "en": "Goodbye!"
+        },
+        {
+          "ce": "Ӏуьйре дика йойла!",
+          "en": "Good morning!"
+        },
+        {
+          "ce": "Де дика дойла!",
+          "en": "Good afternoon!"
+        }
+      ]
+    },
+    {
+      "number": 39,
+      "title": "Greetings & Wishes 2",
+      "titleNative": "Марша вогӀийла 2",
+      "items": [
+        {
+          "ce": "Суьйре дика йойла!",
+          "en": "Good evening!"
+        },
+        {
+          "ce": "Буьйса декъала йойла!",
+          "en": "Good night!"
+        },
+        {
+          "ce": "Маршалла ду хьоьга!",
+          "en": "Greetings to you!"
+        },
+        {
+          "ce": "Маршалла ду шуьга!",
+          "en": "Greetings to you all!"
+        }
+      ]
+    },
+    {
+      "number": 40,
+      "title": "Everyday Questions 1",
+      "titleNative": "ХӀора дийнан хаттарш 1",
+      "items": [
+        {
+          "ce": "ХӀаъ, со кхета. Баркалла.",
+          "en": "Yes, I understand. Thank you."
+        },
+        {
+          "ce": "Мас шо ду хьан?",
+          "en": "How old are you?"
+        },
+        {
+          "ce": "Мичахь болх беш ву хьо?",
+          "en": "Where do you work? (to a man)"
+        },
+        {
+          "ce": "Билетан хӀун мах бу?",
+          "en": "How much does the ticket cost?"
+        }
+      ]
+    },
+    {
+      "number": 41,
+      "title": "Everyday Questions 2",
+      "titleNative": "ХӀора дийнан хаттарш 2",
+      "items": [
+        {
+          "ce": "Могуш дуй шу?",
+          "en": "Are you all in good health?"
+        },
+        {
+          "ce": "Бераш муха ду?",
+          "en": "How are the children?"
+        },
+        {
+          "ce": "ХӀан-хӀа, суна английн мотт ца хаа.",
+          "en": "No, I don't know English."
+        },
+        {
+          "ce": "Суна ца лаьа школе ваха.",
+          "en": "I don't want to go to school. (male speaker)"
+        }
+      ]
+    },
+    {
+      "number": 42,
+      "title": "Reading: Meeting Someone",
+      "titleNative": "Къамел: цхьаьнакхетар",
+      "context": "A short conversation built from sentences taught in this level.",
+      "paragraphs": [
+        {
+          "ce": "Салам алейкум!",
+          "en": "Hello!"
+        },
+        {
+          "ce": "Ва алейкум салам!",
+          "en": "Hello! (response)"
+        },
+        {
+          "ce": "Хьо муха ву?",
+          "en": "How are you?"
+        },
+        {
+          "ce": "Со дика ву, баркалла.",
+          "en": "I'm fine, thank you."
+        },
+        {
+          "ce": "Хьо мила ву?",
+          "en": "Who are you?"
+        },
+        {
+          "ce": "Со хьан ваша ву.",
+          "en": "I am your brother."
+        },
+        {
+          "ce": "Тхо дика ду.",
+          "en": "We are well."
+        },
+        {
+          "ce": "Дала реза хуьлда хьуна!",
+          "en": "Thank you very much!"
+        }
+      ],
+      "questions": [
+        {
+          "question": "How is the first speaker?",
+          "options": [
+            "Tired",
+            "Fine, thank you",
+            "Ill",
+            "Busy"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "question": "Who is the second speaker?",
+          "options": [
+            "A teacher",
+            "A neighbour",
+            "The listener's brother",
+            "A doctor"
+          ],
+          "answerIndex": 2
+        }
+      ]
+    },
+    {
+      "number": 43,
+      "title": "Reading: Introducing Family",
+      "titleNative": "Къамел: доьзал дуьйцуш",
+      "context": "A short conversation built from sentences taught in this level.",
+      "paragraphs": [
+        {
+          "ce": "Салам алейкум!",
+          "en": "Hello!"
+        },
+        {
+          "ce": "Ва алейкум салам!",
+          "en": "Hello! (response)"
+        },
+        {
+          "ce": "Хьан цӀе хӀун ю?",
+          "en": "What is your name?"
+        },
+        {
+          "ce": "Сан цӀе Ахьмад ю.",
+          "en": "My name is Ahmad."
+        },
+        {
+          "ce": "ХӀара мила ву?",
+          "en": "Who is this?"
+        },
+        {
+          "ce": "ХӀара сан да ву.",
+          "en": "This is my father."
+        },
+        {
+          "ce": "Иза дика вуй?",
+          "en": "Is he well?"
+        },
+        {
+          "ce": "Иза дика ву, баркалла.",
+          "en": "He is well, thank you."
+        },
+        {
+          "ce": "Хьан йиша дика юй?",
+          "en": "Is your sister well?"
+        },
+        {
+          "ce": "Дала реза хуьлда хьуна!",
+          "en": "Thank you very much!"
+        }
+      ],
+      "questions": [
+        {
+          "question": "What is the speaker's name?",
+          "options": [
+            "Aslan",
+            "Musa",
+            "Ali",
+            "Ahmad"
+          ],
+          "answerIndex": 3
+        },
+        {
+          "question": "Who is being introduced?",
+          "options": [
+            "The speaker's father",
+            "The speaker's brother",
+            "A teacher",
+            "A friend"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "question": "How is he?",
+          "options": [
+            "He is ill",
+            "He is at work",
+            "He is well",
+            "He is away"
+          ],
+          "answerIndex": 2
+        }
+      ]
     }
-  ]
+  ],
+  "grammarTopics": {
+    "a1-copula": {
+      "title": "The Noun-Class Copula: ву / ю / ду",
+      "pattern": "[subject] + ву (masculine) / ю (feminine) / ду (default, abstract) -- negative: вац / яц / дац",
+      "explanation": "Chechen's \"to be\" isn't one fixed word -- it changes shape to agree with the grammatical class of its subject. A male referent takes ву (Со дика ву -- Ӏ am well, said by a man), a female referent takes ю (Со дика ю -- said by a woman), and most other subjects -- abstract statements and categories -- take ду. Each has a matching negative: вац, яц, дац.",
+      "fact": "This class-agreement system is one of the defining features of the Northeast Caucasian language family Chechen belongs to -- the same в-/й-/д- markers shown here on the copula reappear as prefixes on many other verbs and adjectives throughout the language, not just this one word. A fourth form, бу, exists for a further noun class (confirmed textbook examples: малх бу -- \"there is sun/it's sunny\", and Ӏаж бу -- \"it's an apple\") -- its full usage range isn't covered here yet, only these two specific attested words.",
+      "dialogue": [
+        {
+          "sp": "A",
+          "native": "Хьо мила ву?",
+          "en": "Who are you?"
+        },
+        {
+          "sp": "B",
+          "native": "Со хьан ваша ву. Со дика ву.",
+          "en": "I am your brother. I am well."
+        }
+      ]
+    },
+    "a1-pronouns": {
+      "title": "Personal Pronouns & Their Genitive (Possessive) Forms",
+      "pattern": "со→сан (my) · хьо→хьан (your) · иза→цуьнан (his/her) · тхо→тхан (our, excl.) · вай→вайн (our, incl.) · шу→шун (your, pl.) · уьш→церан (their)",
+      "explanation": "Chechen forms possessives by putting the personal pronoun into its genitive case, not with a separate possessive word: со (Ӏ) becomes сан (my), хьо (you) becomes хьан (your), иза (he/she/it) becomes цуьнан (his/her). Chechen also splits \"we\" in two: тхо/тхан excludes the listener, вай/вайн includes them.",
+      "fact": "The noun \"name\" (цӀе) is grammatically feminine (й-class) no matter whose name is being given -- Сан цӀе Ахьмад ю (\"My name is Ahmad\") takes ю even though Ahmad himself would take ву -- the copula agrees with цӀе, the word for \"name\" itself, not with the person it names.",
+      "dialogue": [
+        {
+          "sp": "A",
+          "native": "Хьан цӀе хӀун ю?",
+          "en": "What is your name?"
+        },
+        {
+          "sp": "B",
+          "native": "Сан цӀе Ахьмад ю. Хьан цӀе хӀун ю?",
+          "en": "My name is Ahmad. What is your name?"
+        }
+      ]
+    }
+  }
 }

@@ -57,6 +57,8 @@ def content_word(tok):
 
 def pick_blank(en_text):
     words = en_text.split()
+    if len(words) < 3:  # blanking a one- or two-word sentence leaves nothing to read
+        return None, None
     candidates = [w for w in words if len(content_word(w)) >= 4 and content_word(w).lower() not in STOPWORDS]
     if not candidates:
         return None, None
@@ -141,8 +143,17 @@ def compile_regular_lesson(level, lesson, en_pool_by_level, word_pool):
         # audio manifest is kept and still powers the pronunciation-replay
         # button on other exercise types.
 
-        if i % 4 == 3:
-            blank_word, blanked_en = pick_blank(en)
+        # one fill-blank per 4 sentences: the 4th sentence, or the nearest
+        # earlier one that has a content word long enough to blank out
+        if i % 4 == 3 or (i == len(items) - 1 and len(items) % 4):
+            group = items[i - (i % 4): i + 1]
+            for cand in reversed(group):
+                blank_word, blanked_en = pick_blank(cand["en"])
+                if blank_word:
+                    ce_fb = cand["ce"]
+                    break
+            else:
+                blank_word = None
             if blank_word:
                 wrongs = [w for w in random.sample(word_pool, min(12, len(word_pool)))
                           if w.lower() != blank_word.lower()][:3]
@@ -151,7 +162,7 @@ def compile_regular_lesson(level, lesson, en_pool_by_level, word_pool):
                     random.shuffle(opts)
                     exercises.append({
                         "type": "fill-blank",
-                        "native": ce,
+                        "native": ce_fb,
                         "blankedEn": blanked_en,
                         "answer": blank_word,
                         "options": opts,
@@ -238,13 +249,13 @@ def main():
     course = {
         "id": "chechen",
         "title": "Chechen, Start to Fluent",
-        "subtitle": "Modern Chechen from absolute beginner through fluent, everyday command -- real sentences, grammar, and conversational practice",
+        "subtitle": "Modern Chechen from absolute beginner to confident everyday use (A1-B1+) -- real sentences, grammar notes, conversations and readings",
         "dir": "ltr",
         "lang": "ce",
         "languageName": "Chechen",
         "fontNative": "'Noto Sans', 'Inter', sans-serif",
         "flag": "Нохчийн",
-        "heroEyebrow": "Нохчийн мотт · A1 → C2",
+        "heroEyebrow": "Нохчийн мотт · A1 → B1+",
         "heroNative": "ЮкъуцӀаленчул дуьззина къамелан кхаччалц",
         "heroLedeSuffix": "Real sentences from lesson one, built the same way as this app's other courses.",
         "uiStrings": {"wordHoard": "Дешнийн гулам", "review": "ДӀаьхьар", "revision": "Мукъана йиш"},
