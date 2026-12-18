@@ -1,30 +1,642 @@
 [
- {"level":"a2","title":"Clothes","titleNative":"Опуракъ","items":[["Бу гёлек янгы.","This shirt is new."],["Мени этиклерим къара.","My boots are black."],["Ол акъ гёлек гийген.","He is wearing a white shirt."],["Къышда исси опуракъ гий.","Wear warm clothes in winter."]]},
- {"level":"a2","title":"Buying Clothes","titleNative":"Опуракъ алыв","items":[["Мен янгы гёлек алдым.","I bought a new shirt."],["Бу этиклер не багьа?","How much are these boots?"],["Бу гёлек магъа уллу.","This shirt is big for me."],["Магъа гиччирек гёлек тарыкъ.","I need a smaller shirt."]]},
- {"level":"a2","title":"By Bus","titleNative":"Автобус булан","items":[["Автобус тез геле.","The bus is coming soon."],["Мен ишге автобус булан бараман.","I go to work by bus."],["Бу автобус шагьаргъа барамы?","Does this bus go to the city?"],["Автобусда кёп адам бар.","There are many people on the bus."]]},
- {"level":"a2","title":"By Train and Plane","titleNative":"Поезд ва самолёт","items":[["Поезд сагьат онда гете.","The train leaves at ten o'clock."],["Биз Москвагъа поезд булан бардыкъ.","We went to Moscow by train."],["Самолёт Магьачкъалагъа учуп гелди.","The plane flew to Makhachkala."],["Мен самолётдан къоркъаман.","I am afraid of planes."]]},
- {"level":"a2","title":"On the Phone","titleNative":"Телефон булан","items":[["Магъа телефон эт.","Call me."],["Мен сагъа телефон этдим.","I called you."],["Ол телефонну алмай.","He doesn't pick up the phone."],["Мени телефоным уьйде къалгъан.","I left my phone at home."]]},
- {"level":"a2","title":"Holidays","titleNative":"Байрамлар","items":[["Бугюн байрам.","Today is a holiday."],["Байрамгъыз къутлу болсун!","Happy holiday!"],["Байрамда бизге къонакълар геле.","Guests come to us on holidays."],["Биз Янгы йылны уьйде къаршылайбыз.","We celebrate New Year at home."]]},
- {"level":"a2","title":"Sport","titleNative":"Спорт","items":[["Мен футбол ойнайман.","I play football."],["Ол гьар гюн спорт булан машгъул.","He does sport every day."],["Тутушув Дагъыстанда бек белгили.","Wrestling is very popular in Dagestan."],["Бизин команда утду.","Our team won."]]},
- {"level":"a2","title":"Free Time","titleNative":"Бош заман","items":[["Бош заманымда китап охуйман.","In my free time I read books."],["Ахшамлар биз телевизор къарайбыз.","In the evenings we watch television."],["Ол сурат этмеге сюе.","She likes drawing."],["Ял гюнлерде биз денгизге барабыз.","On days off we go to the sea."]]},
- {"level":"a2","title":"Cooking","titleNative":"Аш биширив","items":[["Анам хинкал бишире.","Mother is cooking khinkal."],["Мен чай къайнатаман.","I am making tea."],["Аш гьазир.","The food is ready."],["Ашгъа гелигиз!","Come and eat!"]]},
- {"level":"a2","title":"Asking the Way","titleNative":"Ёл сорав","items":[["Базаргъа нечик барма ярай?","How can I get to the market?"],["Тувра бар.","Go straight."],["Онггъа бурул.","Turn right."],["Солгъа бурул.","Turn left."]]},
- {"level":"a2","title":"Near and Far","titleNative":"Ювукъ ва узакъ","items":[["Школа ювукъ.","The school is near."],["Базар узакъ тюгюл.","The market is not far."],["Мени уьйюм шагьардан узакъ.","My house is far from the city."],["Денгиз мундан ювукъ.","The sea is near here."]]},
- {"level":"a2","title":"Months","titleNative":"Айлар","items":[["Йылда он эки ай бар.","There are twelve months in a year."],["Мени тувгъан гюнюм майда.","My birthday is in May."],["Январьда къар ява.","It snows in January."],["Августда гьава бек исси.","In August the weather is very hot."]]},
- {"level":"a2","title":"Birthday","titleNative":"Тувгъан гюн","items":[["Бугюн мени тувгъан гюнюм.","Today is my birthday."],["Тувгъан гюнюнг къутлу болсун!","Happy birthday!"],["Сагъа савгъат гелтирдим.","I brought you a present."],["Сен нече яшдасан?","How old are you?"]]},
- {"level":"a2","title":"Health","titleNative":"Савлукъ","items":[["Савлукъ – уллу байлыкъ.","Health is great wealth."],["Сагъа савлукъ ёрайман.","I wish you good health."],["Мен гьар эртен спорт этемен.","I do exercise every morning."],["Тез сав бол!","Get well soon!"]]},
- {"level":"b1","title":"Wishes","titleNative":"Алгъышлар","items":[["Ёлунг ачыкъ болсун!","Have a good journey!"],["Гьар ишинг онгуна гелсин!","May all your work go well!"],["Аллагь сизге савлукъ берсин!","May God give you health!"],["Уьюгюз берекетли болсун!","May your home be blessed!"]]},
- {"level":"b1","title":"Thanks and Apologies","titleNative":"Баракалла","items":[["Баракалла!","Thank you!"],["Сизге бек баракалла.","Thank you very much."],["Гечип къой.","Forgive me."],["Гечигиз, мен гечге къалдым.","Sorry, I am late."]]},
- {"level":"b1","title":"Every Day","titleNative":"Гьар гюн","items":[["Мен гьар гюн эртен тураман.","I get up early every day."],["Эртенлер чай ичемен.","In the mornings I drink tea."],["Сонг ишге бараман.","Then I go to work."],["Ахшам уьйге къайтаман.","In the evening I return home."]]},
- {"level":"b1","title":"My Day Yesterday","titleNative":"Тюнегюн","items":[["Тюнегюн мен эртен турдум.","Yesterday I got up early."],["Ишге бардым ва гюн боюнча ишледим.","I went to work and worked all day."],["Ахшам уьйге къайтдым.","In the evening I returned home."],["Сонг китап охудум.","Then I read a book."]]},
- {"level":"b1","title":"Plans","titleNative":"Муратлар","items":[["Гележек жума мен шагьаргъа баражакъман.","Next week I will go to the city."],["Биз язда денгизге баражакъбыз.","We will go to the sea in summer."],["Ол янгы уьй къуражакъ.","He will build a new house."],["Мен къумукъ тилни уьйренежекмен.","I will learn Kumyk."]]},
- {"level":"b1","title":"Want To","titleNative":"Сюемен","items":[["Мен денгизге бармагъа сюемен.","I want to go to the sea."],["Ол доктор болмагъа сюе.","He wants to become a doctor."],["Сен не этмеге сюесен?","What do you want to do?"],["Биз сизин булан таныш болмагъа сюебиз.","We want to get to know you."]]},
- {"level":"b1","title":"Can and Can't","titleNative":"Боламан","items":[["Мен къумукъча сёйлеп боламан.","I can speak Kumyk."],["Ол бугюн гелип болмай.","He can't come today."],["Сен магъа кёмек этип боласанмы?","Can you help me?"],["Мен шону англап болмадым.","I couldn't understand that."]]},
- {"level":"b1","title":"Must","titleNative":"Герек","items":[["Магъа ишге бармагъа герек.","I have to go to work."],["Ана тилни билмек герек.","One must know one's mother tongue."],["Сагъа дарсланы этмеге герек.","You have to do your lessons."],["Уллулагъа гьюрмет этмек герек.","One must respect elders."]]},
- {"level":"b1","title":"Because","titleNative":"Неге тюгюл","items":[["Мен бугюн гелмедим, неге тюгюл авруйман.","I didn't come today because I am ill."],["Ол шат, неге тюгюл янгы ишге гирди.","He is happy because he started a new job."],["Биз уьйде къалдыкъ, неге тюгюл явун явды.","We stayed home because it rained."],["Неге гелмединг?","Why didn't you come?"]]},
- {"level":"b1","title":"If","titleNative":"Эгер","items":[["Эгер явун явса, биз уьйде къалабыз.","If it rains, we stay at home."],["Заманым болса, сагъа гелемен.","If I have time, I'll come to you."],["Сен сюйсенг, бирче барайыкъ.","If you want, let's go together."],["Билмесенг, сора.","If you don't know, ask."]]},
- {"level":"b1","title":"Respect","titleNative":"Гьюрмет","items":[["Къумукълар уллулагъа гьюрмет эте.","Kumyks respect their elders."],["Къонакъ – Аллагьны къонагъы.","A guest is God's guest."],["Яшлар ата-анагъа гьюрмет этмеге герек.","Children should respect their parents."],["Хоншулар бир-бирине кёмек эте.","Neighbours help one another."]]},
- {"level":"b1","title":"Dagestan","titleNative":"Дагъыстан","items":[["Дагъыстан – тавлар уьлкеси.","Dagestan is the land of mountains."],["Дагъыстанда кёп халкъ яшай.","Many peoples live in Dagestan."],["Магьачкъала – Дагъыстанны тахшагьары.","Makhachkala is the capital of Dagestan."],["Хазар денгиз Дагъыстанны янында.","The Caspian Sea is next to Dagestan."]]},
- {"level":"b1","title":"The Kumyks","titleNative":"Къумукълар","items":[["Къумукълар тюрк халкъ.","The Kumyks are a Turkic people."],["Къумукълар Дагъыстанда яшай.","The Kumyks live in Dagestan."],["Къумукъ тил – тюрк тиллерден бириси.","Kumyk is one of the Turkic languages."],["Къумукъланы уллу тарихи бар.","The Kumyks have a long history."]]},
- {"level":"b1","title":"Friends","titleNative":"Дослар","items":[["Мени яхшы досум бар.","I have a good friend."],["Биз школадан берли досларбыз.","We have been friends since school."],["Дос къыйын гюнде билинер.","A friend is known on a hard day."],["Досларым булан бирче денгизге бардым.","I went to the sea together with my friends."]]}
+ {
+  "level": "a2",
+  "title": "Clothes",
+  "titleNative": "Опуракъ",
+  "items": [
+   [
+    "Бу гёлек янгы.",
+    "This shirt is new."
+   ],
+   [
+    "Мени этиклерим къара.",
+    "My boots are black."
+   ],
+   [
+    "Ол акъ гёлек гийген.",
+    "He is wearing a white shirt."
+   ],
+   [
+    "Къышда исси опуракъ гий.",
+    "Wear warm clothes in winter."
+   ]
+  ]
+ },
+ {
+  "level": "a2",
+  "title": "Buying Clothes",
+  "titleNative": "Опуракъ алыв",
+  "items": [
+   [
+    "Мен янгы гёлек алдым.",
+    "I bought a new shirt."
+   ],
+   [
+    "Бу этиклер не багьа?",
+    "How much are these boots?"
+   ],
+   [
+    "Бу гёлек магъа уллу.",
+    "This shirt is big for me."
+   ],
+   [
+    "Магъа гиччирек гёлек тарыкъ.",
+    "I need a smaller shirt."
+   ]
+  ]
+ },
+ {
+  "level": "a2",
+  "title": "By Bus",
+  "titleNative": "Автобус булан",
+  "items": [
+   [
+    "Автобус тез геле.",
+    "The bus is coming soon."
+   ],
+   [
+    "Мен ишге автобус булан бараман.",
+    "I go to work by bus."
+   ],
+   [
+    "Бу автобус шагьаргъа барамы?",
+    "Does this bus go to the city?"
+   ],
+   [
+    "Автобусда кёп адам бар.",
+    "There are many people on the bus."
+   ]
+  ]
+ },
+ {
+  "level": "a2",
+  "title": "By Train and Plane",
+  "titleNative": "Поезд ва самолёт",
+  "items": [
+   [
+    "Поезд сагьат онда гете.",
+    "The train leaves at ten o'clock."
+   ],
+   [
+    "Биз Москвагъа поезд булан бардыкъ.",
+    "We went to Moscow by train."
+   ],
+   [
+    "Самолёт Магьачкъалагъа учуп гелди.",
+    "The plane flew to Makhachkala."
+   ],
+   [
+    "Мен самолётдан къоркъаман.",
+    "I am afraid of planes."
+   ]
+  ]
+ },
+ {
+  "level": "a2",
+  "title": "On the Phone",
+  "titleNative": "Телефон булан",
+  "items": [
+   [
+    "Магъа телефон эт.",
+    "Call me."
+   ],
+   [
+    "Мен сагъа телефон этдим.",
+    "I called you."
+   ],
+   [
+    "Ол телефонну алмай.",
+    "He doesn't pick up the phone."
+   ],
+   [
+    "Мени телефоным уьйде къалгъан.",
+    "I left my phone at home."
+   ]
+  ]
+ },
+ {
+  "level": "a2",
+  "title": "Holidays",
+  "titleNative": "Байрамлар",
+  "items": [
+   [
+    "Бугюн байрам.",
+    "Today is a holiday."
+   ],
+   [
+    "Байрамгъыз къутлу болсун!",
+    "Happy holiday!"
+   ],
+   [
+    "Байрамда бизге къонакълар геле.",
+    "Guests come to us on holidays."
+   ],
+   [
+    "Биз Янгы йылны уьйде къаршылайбыз.",
+    "We celebrate New Year at home."
+   ]
+  ]
+ },
+ {
+  "level": "a2",
+  "title": "Sport",
+  "titleNative": "Спорт",
+  "items": [
+   [
+    "Мен футбол ойнайман.",
+    "I play football."
+   ],
+   [
+    "Ол гьар гюн спорт булан машгъул.",
+    "He does sport every day."
+   ],
+   [
+    "Тутушув Дагъыстанда бек белгили.",
+    "Wrestling is very popular in Dagestan."
+   ],
+   [
+    "Бизин команда утду.",
+    "Our team won."
+   ]
+  ]
+ },
+ {
+  "level": "a2",
+  "title": "Free Time",
+  "titleNative": "Бош заман",
+  "items": [
+   [
+    "Бош заманымда китап охуйман.",
+    "In my free time I read books."
+   ],
+   [
+    "Ахшамлар биз телевизор къарайбыз.",
+    "In the evenings we watch television."
+   ],
+   [
+    "Ял гюнлерде биз денгизге барабыз.",
+    "On days off we go to the sea."
+   ]
+  ]
+ },
+ {
+  "level": "a2",
+  "title": "Cooking",
+  "titleNative": "Аш биширив",
+  "items": [
+   [
+    "Анам хинкал бишире.",
+    "Mother is cooking khinkal."
+   ],
+   [
+    "Мен чай къайнатаман.",
+    "I am making tea."
+   ],
+   [
+    "Аш гьазир.",
+    "The food is ready."
+   ],
+   [
+    "Ашгъа гелигиз!",
+    "Come and eat!"
+   ]
+  ]
+ },
+ {
+  "level": "a2",
+  "title": "Asking the Way",
+  "titleNative": "Ёл сорав",
+  "items": [
+   [
+    "Базаргъа нечик барма ярай?",
+    "How can I get to the market?"
+   ],
+   [
+    "Тувра бар.",
+    "Go straight."
+   ],
+   [
+    "Онггъа бурул.",
+    "Turn right."
+   ],
+   [
+    "Солгъа бурул.",
+    "Turn left."
+   ]
+  ]
+ },
+ {
+  "level": "a2",
+  "title": "Near and Far",
+  "titleNative": "Ювукъ ва узакъ",
+  "items": [
+   [
+    "Школа ювукъ.",
+    "The school is near."
+   ],
+   [
+    "Базар узакъ тюгюл.",
+    "The market is not far."
+   ],
+   [
+    "Мени уьйюм шагьардан узакъ.",
+    "My house is far from the city."
+   ],
+   [
+    "Денгиз мундан ювукъ.",
+    "The sea is near here."
+   ]
+  ]
+ },
+ {
+  "level": "a2",
+  "title": "Months",
+  "titleNative": "Айлар",
+  "items": [
+   [
+    "Йылда он эки ай бар.",
+    "There are twelve months in a year."
+   ],
+   [
+    "Мени тувгъан гюнюм майда.",
+    "My birthday is in May."
+   ],
+   [
+    "Январда къар ява.",
+    "It snows in January."
+   ],
+   [
+    "Августда гьава бек исси.",
+    "In August the weather is very hot."
+   ]
+  ]
+ },
+ {
+  "level": "a2",
+  "title": "Birthday",
+  "titleNative": "Тувгъан гюн",
+  "items": [
+   [
+    "Бугюн мени тувгъан гюнюм.",
+    "Today is my birthday."
+   ],
+   [
+    "Тувгъан гюнюнг къутлу болсун!",
+    "Happy birthday!"
+   ],
+   [
+    "Сагъа савгъат гелтирдим.",
+    "I brought you a present."
+   ],
+   [
+    "Сен нече яшдасан?",
+    "How old are you?"
+   ]
+  ]
+ },
+ {
+  "level": "a2",
+  "title": "Health",
+  "titleNative": "Савлукъ",
+  "items": [
+   [
+    "Савлукъ – уллу байлыкъ.",
+    "Health is great wealth."
+   ],
+   [
+    "Сагъа савлукъ ёрайман.",
+    "I wish you good health."
+   ],
+   [
+    "Мен гьар эртен спорт этемен.",
+    "I do exercise every morning."
+   ],
+   [
+    "Тез сав бол!",
+    "Get well soon!"
+   ]
+  ]
+ },
+ {
+  "level": "b1",
+  "title": "Wishes",
+  "titleNative": "Алгъышлар",
+  "items": [
+   [
+    "Ёлунг ачыкъ болсун!",
+    "Have a good journey!"
+   ],
+   [
+    "Гьар ишинг онгуна гелсин!",
+    "May all your work go well!"
+   ],
+   [
+    "Аллагь сизге савлукъ берсин!",
+    "May God give you health!"
+   ],
+   [
+    "Уьюгюз берекетли болсун!",
+    "May your home be blessed!"
+   ]
+  ]
+ },
+ {
+  "level": "b1",
+  "title": "Thanks and Apologies",
+  "titleNative": "Баракалла",
+  "items": [
+   [
+    "Баракалла!",
+    "Thank you!"
+   ],
+   [
+    "Сизге бек баракалла.",
+    "Thank you very much."
+   ],
+   [
+    "Гечип къой.",
+    "Forgive me."
+   ],
+   [
+    "Гечигиз, мен гечге къалдым.",
+    "Sorry, I am late."
+   ]
+  ]
+ },
+ {
+  "level": "b1",
+  "title": "Every Day",
+  "titleNative": "Гьар гюн",
+  "items": [
+   [
+    "Мен гьар гюн эртен тураман.",
+    "I get up early every day."
+   ],
+   [
+    "Эртенлер чай ичемен.",
+    "In the mornings I drink tea."
+   ],
+   [
+    "Сонг ишге бараман.",
+    "Then I go to work."
+   ],
+   [
+    "Ахшам уьйге къайтаман.",
+    "In the evening I return home."
+   ]
+  ]
+ },
+ {
+  "level": "b1",
+  "title": "My Day Yesterday",
+  "titleNative": "Тюнегюн",
+  "items": [
+   [
+    "Тюнегюн мен эртен турдум.",
+    "Yesterday I got up early."
+   ],
+   [
+    "Ишге бардым ва гюн боюнча ишледим.",
+    "I went to work and worked all day."
+   ],
+   [
+    "Ахшам уьйге къайтдым.",
+    "In the evening I returned home."
+   ],
+   [
+    "Сонг китап охудум.",
+    "Then I read a book."
+   ]
+  ]
+ },
+ {
+  "level": "b1",
+  "title": "Plans",
+  "titleNative": "Муратлар",
+  "items": [
+   [
+    "Гележек жума мен шагьаргъа баражакъман.",
+    "Next week I will go to the city."
+   ],
+   [
+    "Биз язда денгизге баражакъбыз.",
+    "We will go to the sea in summer."
+   ],
+   [
+    "Ол янгы уьй къуражакъ.",
+    "He will build a new house."
+   ],
+   [
+    "Мен къумукъ тилни уьйренежекмен.",
+    "I will learn Kumyk."
+   ]
+  ]
+ },
+ {
+  "level": "b1",
+  "title": "Want To",
+  "titleNative": "Сюемен",
+  "items": [
+   [
+    "Мен денгизге бармагъа сюемен.",
+    "I want to go to the sea."
+   ],
+   [
+    "Ол доктор болмагъа сюе.",
+    "He wants to become a doctor."
+   ],
+   [
+    "Сен не этмеге сюесен?",
+    "What do you want to do?"
+   ],
+   [
+    "Биз сизин булан таныш болмагъа сюебиз.",
+    "We want to get to know you."
+   ]
+  ]
+ },
+ {
+  "level": "b1",
+  "title": "Can and Can't",
+  "titleNative": "Боламан",
+  "items": [
+   [
+    "Мен къумукъча сёйлеп боламан.",
+    "I can speak Kumyk."
+   ],
+   [
+    "Ол бугюн гелип болмай.",
+    "He can't come today."
+   ],
+   [
+    "Сен магъа кёмек этип боласанмы?",
+    "Can you help me?"
+   ],
+   [
+    "Мен шону англап болмадым.",
+    "I couldn't understand that."
+   ]
+  ]
+ },
+ {
+  "level": "b1",
+  "title": "Must",
+  "titleNative": "Герек",
+  "items": [
+   [
+    "Магъа ишге бармагъа герек.",
+    "I have to go to work."
+   ],
+   [
+    "Ана тилни билмек герек.",
+    "One must know one's mother tongue."
+   ],
+   [
+    "Сагъа дарсланы этмеге герек.",
+    "You have to do your lessons."
+   ],
+   [
+    "Уллулагъа гьюрмет этмек герек.",
+    "One must respect elders."
+   ]
+  ]
+ },
+ {
+  "level": "b1",
+  "title": "Because",
+  "titleNative": "Неге тюгюл",
+  "items": [
+   [
+    "Мен бугюн гелмедим, неге тюгюл авруйман.",
+    "I didn't come today because I am ill."
+   ],
+   [
+    "Ол шат, неге тюгюл янгы ишге гирди.",
+    "He is happy because he started a new job."
+   ],
+   [
+    "Биз уьйде къалдыкъ, неге тюгюл явун явды.",
+    "We stayed home because it rained."
+   ],
+   [
+    "Неге гелмединг?",
+    "Why didn't you come?"
+   ]
+  ]
+ },
+ {
+  "level": "b1",
+  "title": "If",
+  "titleNative": "Эгер",
+  "items": [
+   [
+    "Эгер явун явса, биз уьйде къалабыз.",
+    "If it rains, we stay at home."
+   ],
+   [
+    "Заманым болса, сагъа гелемен.",
+    "If I have time, I'll come to you."
+   ],
+   [
+    "Сен сюйсенг, бирче барайыкъ.",
+    "If you want, let's go together."
+   ],
+   [
+    "Билмесенг, сора.",
+    "If you don't know, ask."
+   ]
+  ]
+ },
+ {
+  "level": "b1",
+  "title": "Respect",
+  "titleNative": "Гьюрмет",
+  "items": [
+   [
+    "Къумукълар уллулагъа гьюрмет эте.",
+    "Kumyks respect their elders."
+   ],
+   [
+    "Къонакъ – Аллагьны къонагъы.",
+    "A guest is God's guest."
+   ],
+   [
+    "Яшлар ата-анагъа гьюрмет этмеге герек.",
+    "Children should respect their parents."
+   ],
+   [
+    "Хоншулар бир-бирине кёмек эте.",
+    "Neighbours help one another."
+   ]
+  ]
+ },
+ {
+  "level": "b1",
+  "title": "Dagestan",
+  "titleNative": "Дагъыстан",
+  "items": [
+   [
+    "Дагъыстан – тавлар уьлкеси.",
+    "Dagestan is the land of mountains."
+   ],
+   [
+    "Дагъыстанда кёп халкъ яшай.",
+    "Many peoples live in Dagestan."
+   ],
+   [
+    "Магьачкъала – Дагъыстанны тахшагьары.",
+    "Makhachkala is the capital of Dagestan."
+   ],
+   [
+    "Хазар денгиз Дагъыстанны янында.",
+    "The Caspian Sea is next to Dagestan."
+   ]
+  ]
+ },
+ {
+  "level": "b1",
+  "title": "The Kumyks",
+  "titleNative": "Къумукълар",
+  "items": [
+   [
+    "Къумукълар тюрк халкъ.",
+    "The Kumyks are a Turkic people."
+   ],
+   [
+    "Къумукълар Дагъыстанда яшай.",
+    "The Kumyks live in Dagestan."
+   ],
+   [
+    "Къумукъ тил – тюрк тиллерден бириси.",
+    "Kumyk is one of the Turkic languages."
+   ],
+   [
+    "Къумукъланы уллу тарихи бар.",
+    "The Kumyks have a long history."
+   ]
+  ]
+ },
+ {
+  "level": "b1",
+  "title": "Friends",
+  "titleNative": "Дослар",
+  "items": [
+   [
+    "Мени яхшы досум бар.",
+    "I have a good friend."
+   ],
+   [
+    "Биз школадан берли досларбыз.",
+    "We have been friends since school."
+   ],
+   [
+    "Дос къыйын гюнде билинер.",
+    "A friend is known on a hard day."
+   ],
+   [
+    "Досларым булан бирче денгизге бардым.",
+    "I went to the sea together with my friends."
+   ]
+  ]
+ }
 ]
