@@ -18,18 +18,38 @@ TOPICS = [
  ("Work and Village", "Лэжьыгъэ", r"work|worker|factory|tractor|plough|field|farm|blacksmith|shop|village|town|road|street|driver|doctor|artist|machine|elevator"),
  ("Places", "ЩӀыпӀэхэр", r"Istanbul|Ankara|Nalchik|Baksan|Maykop|Moscow|Berlin|India|Stalingrad"),
 ]
+# Construction-first ("Practice" lessons linked to grammar topics by topicId).
+CONSTRUCTS = [
+ ("Practice: Saying No (-къым)", "-къым", "kbd-negation", r"къым[.!?]?$|къым\b"),
+ ("Practice: Questions", "Сыт? Хэт? Дапщэ?", "kbd-questions", r"\?"),
+ ("Practice: If… (-мэ)", "-мэ", "kbd-conditional", r"[а-яӀ]{2,}мэ\b"),
+ ("Practice: Want & Must (хуейщ)", "хуейщ", "kbd-want", r"хуей"),
+ ("Practice: What Will Happen (-нщ / -нущ)", "-нщ / -нущ", "kbd-future", r"(нущ|нщ|нухэщ)[.!]?$"),
+ ("Practice: What Happened (-щ)", "-ащ", "kbd-past", r"(ащ|ахэщ)[.!]?$"),
+]
+# The English must show the same construction, so a free translation never lands in the wrong drill.
+EN_CHECK = {"kbd-negation": r"n't|\bnot\b|\bno\b|never|nobody|nothing|none|no one",
+            "kbd-conditional": r"\bif\b|would", "kbd-want": r"must|need|want|should|have to|supposed",
+            "kbd-future": r"\bwill\b|'ll\b|shall|going to", "kbd-past": r".", "kbd-questions": r"\?"}
+def construct(k, en):
+    low = k.replace("I", "Ӏ").replace("l", "Ӏ").replace("ӏ", "Ӏ").lower().strip()
+    for t, tn, tid, rx in CONSTRUCTS:
+        if re.search(rx, low) and re.search(EN_CHECK[tid], en.lower()): return t, tn, tid
+    return None
 def topic(en):
     for t, tn, rx in TOPICS:
         if re.search(rx, en, re.I): return t, tn
     return "Everyday Sentences", ""
 TN_FIX = {"ПсэущхьэхэмрэКъуалэбзухэмрэ": ""}
-def chunk(title, tn, items, out):
+def chunk(title, tn, items, out, tid=None):
     parts = [items[k:k + 4] for k in range(0, len(items), 4)]
     if len(parts) > 1 and len(parts[-1]) < 4: last = parts.pop(); parts[-1] += last
     tn = TN_FIX.get(tn, tn)
     for n, p in enumerate(parts, 1):
         s = f" {n}" if len(parts) > 1 else ""
-        out.append({"title": title + s, "titleNative": (tn + s) if tn else "", "items": p})
+        les = {"title": title + s, "titleNative": (tn + s) if tn else "", "items": p}
+        if tid: les["topicId"] = tid
+        out.append(les)
 def norm(s): return re.sub(r"[.!?\s]+$", "", s.replace("I", "Ӏ").replace("l", "Ӏ").replace("ӏ", "Ӏ")).lower()
 def main():
     lv = collections.defaultdict(list); have = set()
@@ -52,11 +72,19 @@ def main():
             if norm(k) in have: continue
             have.add(norm(k)); n = len(k.split())
             L = "a2" if n <= 3 else "b1" if n == 4 else "b1plus"
-            t, tn = topic(e); groups.setdefault((L, t, tn), []).append({"kbd": k, "en": e, "src": "kbd-ru-corpus"})
-    for (L, t, tn), items in groups.items(): chunk(t, tn, items, lv[L])
+            key = construct(k, e) or (*topic(e), None)
+            groups.setdefault((L, *key), []).append({"kbd": k, "en": e, "src": "kbd-ru-corpus"})
+    order = {"a2": 0, "b1": 1, "b1plus": 2}
+    for key in [k for k in groups if len(groups[k]) < 4]:
+        near = sorted((k for k in groups if k[1:] == key[1:] and k[0] != key[0] and len(groups[k]) >= 4), key=lambda k: abs(order[k[0]] - order[key[0]]))
+        if near: groups[near[0]].extend(groups.pop(key))
+    for (L, t, tn, tid), items in groups.items(): chunk(t, tn, items, lv[L], tid)
     for f in OUT.glob("*.json"): f.unlink()
     for L in ["a1", "a2", "b1", "b1plus"]:
         ls = lv[L]
-        (OUT / f"{L}.json").write_text(json.dumps({"level": L, "lessons": [{"number": n, **l} for n, l in enumerate(ls, 1)]}, ensure_ascii=False, indent=2) + "\n")
+        doc = {"level": L, "lessons": [{"number": n, **l} for n, l in enumerate(ls, 1)]}
+        if L == "a2" and (R / "authored/grammar_2026_12.json").exists():
+            doc["grammarTopics"] = json.load(open(R / "authored/grammar_2026_12.json"))
+        (OUT / f"{L}.json").write_text(json.dumps(doc, ensure_ascii=False, indent=2) + "\n")
         print(L, len(ls), sum(len(l["items"]) for l in ls))
 main()
