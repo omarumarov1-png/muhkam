@@ -1261,7 +1261,7 @@
     });
 
     document.documentElement.style.setProperty("--font-native", course.fontNative || "var(--font-arabic)");
-    document.title = `Tessera — ${course.title}`;
+    document.title = `Polyglot — ${course.title}`;
     const courseToggleLabel = document.getElementById("courseToggleLabel");
     if (courseToggleLabel) courseToggleLabel.textContent = course.flag || course.languageName || course.id;
     const hoardNativeLabel = document.getElementById("hoardNativeLabel");
@@ -2408,14 +2408,14 @@
     if (remindersOn()) { try { localStorage.removeItem(REMIND_KEY); } catch (e) {} showSoftToast("Reminders off"); return renderProfile(); }
     if (!("Notification" in window) || !("serviceWorker" in navigator)) { showSoftToast("This browser can't show reminders."); return; }
     const perm = await Notification.requestPermission();
-    if (perm !== "granted") { showSoftToast("Notifications are blocked for Tessera."); return; }
+    if (perm !== "granted") { showSoftToast("Notifications are blocked for Polyglot."); return; }
     try { localStorage.setItem(REMIND_KEY, "1"); } catch (e) {}
     saveReminderState();
     let periodic = false;
     try {
       const reg = await navigator.serviceWorker.ready;
       if (reg.periodicSync) { await reg.periodicSync.register("muhkam-reminder", { minInterval: 12 * 60 * 60 * 1000 }); periodic = true; }
-      reg.showNotification("Tessera reminders are on", { body: "We'll nudge you when today's lamp isn't lit yet.", icon: "icons/icon-192.png", tag: "muhkam-hello" });
+      reg.showNotification("Polyglot reminders are on", { body: "We'll nudge you when today's lamp isn't lit yet.", icon: "icons/icon-192.png", tag: "muhkam-hello" });
     } catch (e) {}
     showSoftToast(periodic ? "Reminders on" : "Reminders on (works best in the installed app on Android)");
     renderProfile();
@@ -2451,14 +2451,14 @@
     g.font = "bold 56px -apple-system, Helvetica, sans-serif"; g.fillStyle = "#13756c";
     g.fillText(`${progress.xp} XP  ·  ${done} lessons`, W / 2, 930);
     g.font = "bold 64px Georgia, serif"; g.fillStyle = "#a67812";
-    g.fillText("Tessera", W / 2, 1160);
+    g.fillText("Polyglot", W / 2, 1160);
     g.font = "600 34px -apple-system, Helvetica, sans-serif"; g.fillStyle = "#8a7a5c";
     g.fillText("omarumarov1-png.github.io/muhkam", W / 2, 1225);
     const blob = await new Promise(r => cv.toBlob(r, "image/png"));
     if (!blob) return;
     const file = new File([blob], `muhkam-streak-${progress.streak || 0}.png`, { type: "image/png" });
     try {
-      if (navigator.canShare && navigator.canShare({ files: [file] })) { await navigator.share({ files: [file], title: "My Tessera streak" }); return; }
+      if (navigator.canShare && navigator.canShare({ files: [file] })) { await navigator.share({ files: [file], title: "My Polyglot streak" }); return; }
     } catch (e) { if (e && e.name === "AbortError") return; }
     const a = document.createElement("a");
     a.href = URL.createObjectURL(blob); a.download = file.name;
