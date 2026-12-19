@@ -407,3 +407,37 @@ html.tx[data-theme="night"] .card::before, html.tx[data-theme="night"] .card::af
 html.tx .polyglot-emblem { width: 84px !important; height: 84px !important; margin: 0 auto 8px !important; display: block; animation: txPopIn .7s cubic-bezier(.3,1.6,.5,1) both, txPop 3.4s .7s ease-in-out infinite; filter: drop-shadow(0 16px 24px rgba(123, 76, 240, .4)); }
 html.tx .feedback.correct { background: linear-gradient(var(--teal-wash), var(--teal-wash)), var(--paper-raised) !important; }
 html.tx .feedback.incorrect { background: linear-gradient(var(--maroon-wash), var(--maroon-wash)), var(--paper-raised) !important; }
+
+/* ---------- Poly, the mascot ---------- */
+.poly-mascot { display: block; overflow: visible; }
+.poly-mascot .pm-body { transform-origin: 50% 90%; animation: pmBob 3s ease-in-out infinite; }
+.poly-mascot .pm-eyes { transform-box: fill-box; transform-origin: center; animation: pmBlink 4.6s infinite; }
+.poly-mascot .pm-back { transform-box: fill-box; transform-origin: 0% 100%; animation: pmBack 3s ease-in-out infinite; }
+.poly-mascot.cheer .pm-body { animation: pmJump .9s cubic-bezier(.3,1.5,.5,1) infinite alternate; }
+.poly-mascot.sad .pm-body { animation: pmSad 2.4s ease-in-out infinite; }
+.poly-mascot .pm-tear { animation: pmTear 1.6s ease-in infinite; }
+@keyframes pmBob { 50% { transform: translateY(-3px) rotate(-2deg); } }
+@keyframes pmBlink { 0%, 92%, 100% { transform: scaleY(1); } 95% { transform: scaleY(.1); } }
+@keyframes pmBack { 50% { transform: rotate(6deg); } }
+@keyframes pmJump { from { transform: translateY(0) scale(1.03, .97); } to { transform: translateY(-14px) rotate(-4deg); } }
+@keyframes pmSad { 50% { transform: translateY(2px) rotate(2deg); } }
+@keyframes pmTear { from { transform: translateY(0); opacity: 1; } to { transform: translateY(14px); opacity: 0; } }
+.poly-greet { display: flex; align-items: flex-end; gap: 10px; margin: 2px 0 12px; animation: txEnter .6s cubic-bezier(.2,.8,.2,1) both; }
+.poly-greet .poly-mascot { flex: none; filter: drop-shadow(0 12px 16px rgba(123, 76, 240, .35)); }
+.poly-say { position: relative; flex: 1; min-width: 0; margin-bottom: 18px; padding: 12px 14px; border-radius: 20px 20px 20px 6px;
+  background: var(--glass-strong); border: 1px solid var(--glass-edge); box-shadow: var(--glass-shadow); -webkit-backdrop-filter: blur(16px); backdrop-filter: blur(16px); }
+.poly-say b { display: block; font-family: var(--font-display); font-size: 1.05rem; font-weight: 800; letter-spacing: -0.02em; color: var(--ink); }
+.poly-say span { display: block; font-size: .9rem; color: var(--ink-soft); line-height: 1.35; margin-top: 2px; }
+.poly-say::before { content: ""; position: absolute; left: -7px; bottom: 10px; width: 14px; height: 14px; background: inherit; border-left: 1px solid var(--glass-edge); border-bottom: 1px solid var(--glass-edge); transform: rotate(45deg); border-radius: 0 0 0 4px; }
+html.tx .feedback-icon.has-poly { background: none !important; box-shadow: none !important; width: 60px !important; height: 60px !important; overflow: visible; }
+.poly-stage { display: grid; place-items: center; margin: 6px auto 4px; position: relative; }
+.poly-stage::before { content: ""; position: absolute; width: 190px; height: 190px; border-radius: 50%;
+  background: conic-gradient(from 0deg, #3b3fd8, #7b4cf0, #ff4f8b, #ff6a45, #f2b02a, #0fa38c, #3b3fd8); filter: blur(28px); opacity: .45; animation: txRing 6s linear infinite; }
+.poly-stage .poly-mascot { position: relative; }
+html.tx .summary h2 { font-family: var(--font-display); font-weight: 800; font-size: 2rem; letter-spacing: -0.035em; background: var(--grad); -webkit-background-clip: text; background-clip: text; color: transparent; }
+@media (prefers-reduced-motion: reduce) { .poly-mascot *, .poly-stage::before, .poly-greet { animation: none !important; } }
+html.tx .feedback.correct .feedback-icon.has-poly, html.tx .feedback.incorrect .feedback-icon.has-poly, html.tx .feedback .feedback-icon.has-poly {
+  background: none !important; box-shadow: none !important; clip-path: none !important; width: 64px !important; height: 64px !important; animation: txPopIn .5s cubic-bezier(.3,1.7,.5,1); }
+html.tx .feedback-icon.has-poly svg.poly-mascot { width: 64px !important; height: 64px !important; filter: drop-shadow(0 8px 12px rgba(80, 40, 160, .3)); }
+html.tx .summary::before, html.tx .summary::after { display: none !important; content: none !important; }
+.poly-greet .poly-mascot { width: 84px; height: 84px; }

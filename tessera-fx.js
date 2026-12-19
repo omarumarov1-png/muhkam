@@ -69,7 +69,69 @@
       setTimeout(() => el.remove(), 4600);
     }
   }
-  window.TesseraFX = { burst, confetti };
+
+  // ---- Poly, the mascot: the logo's front speech bubble with a face ----
+  let polyN = 0;
+  function poly(mood = "idle", size = 96) {
+    const id = "pm" + (++polyN);
+    const mouth = {
+      idle: '<path d="M41 62q9 7 18 0" fill="none" stroke="#2a1d6e" stroke-width="4" stroke-linecap="round"/>',
+      happy: '<path d="M38 58q12 14 24 0z" fill="#2a1d6e"/><path d="M43 63q7 4 14 0" fill="#ff7aa5"/>',
+      cheer: '<ellipse cx="50" cy="62" rx="10" ry="9" fill="#2a1d6e"/><ellipse cx="50" cy="66" rx="6" ry="4" fill="#ff7aa5"/>',
+      sad: '<path d="M41 66q9 -7 18 0" fill="none" stroke="#2a1d6e" stroke-width="4" stroke-linecap="round"/><path class="pm-tear" d="M70 50q4 7 0 9q-4 -2 0 -9z" fill="#8fd3ff"/>',
+    }[mood] || "";
+    const brows = mood === "sad" ? '<path d="M30 34l12 4M70 34l-12 4" stroke="#2a1d6e" stroke-width="3.5" stroke-linecap="round"/>' : "";
+    return `<svg class="poly-mascot ${mood}" viewBox="0 0 100 100" width="${size}" height="${size}" aria-hidden="true">
+      <defs><linearGradient id="${id}" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3b3fd8"/><stop offset=".6" stop-color="#7b4cf0"/><stop offset="1" stop-color="#ff4f8b"/></linearGradient></defs>
+      <g class="pm-body">
+        <rect x="56" y="6" width="38" height="28" rx="10" fill="#ff6a45" class="pm-back"/><circle cx="68" cy="20" r="2.6" fill="#fff"/><circle cx="76" cy="20" r="2.6" fill="#fff"/><circle cx="84" cy="20" r="2.6" fill="#fff"/>
+        <path d="M24 22h46a16 16 0 0 1 16 16v26a16 16 0 0 1-16 16H34l-16 13v-14A16 16 0 0 1 8 64V38a16 16 0 0 1 16-16z" fill="url(#${id})"/>
+        <ellipse cx="26" cy="58" rx="6" ry="3.5" fill="#ff9dc0" opacity=".55"/><ellipse cx="74" cy="58" rx="6" ry="3.5" fill="#ff9dc0" opacity=".55"/>
+        <g class="pm-eyes"><ellipse cx="37" cy="45" rx="7.5" ry="9" fill="#fff"/><ellipse cx="63" cy="45" rx="7.5" ry="9" fill="#fff"/>
+          <circle class="pm-pupil" cx="38.5" cy="47" r="4.2" fill="#1b1442"/><circle class="pm-pupil" cx="64.5" cy="47" r="4.2" fill="#1b1442"/>
+          <circle cx="40" cy="44.5" r="1.5" fill="#fff"/><circle cx="66" cy="44.5" r="1.5" fill="#fff"/></g>
+        ${brows}${mouth}
+      </g></svg>`;
+  }
+  const hour = () => new Date().getHours();
+  const greeting = () => hour() < 5 ? "Up late?" : hour() < 12 ? "Good morning!" : hour() < 18 ? "Good afternoon!" : "Good evening!";
+  function decorate(node) {
+    if (!(node instanceof Element) || !root.classList.contains("tx")) return;
+    // home: Poly greets above the continue card
+    const heroes = [...(node.matches && node.matches(".chapter-hero") ? [node] : []), ...(node.querySelectorAll ? node.querySelectorAll(".chapter-hero") : [])];
+    heroes.forEach(hero => {
+      if (hero.previousElementSibling && hero.previousElementSibling.classList.contains("poly-greet")) return;
+      const num = (hero.querySelector(".chapter-hero-num") || {}).textContent || "";
+      const streak = parseInt((document.querySelector(".stats .stat") || {}).textContent, 10) || 0;
+      const line = hero.classList.contains("chapter-hero--complete") ? "You finished this chapter. Onward!"
+        : streak > 1 ? `${streak} days in a row. Keep the streak alive with lesson ${num.trim()}!`
+        : /^\d+$/.test(num.trim()) ? `Ready for lesson ${num.trim()}? It only takes a few minutes.` : "Let's learn something new today.";
+      const g = document.createElement("div");
+      g.className = "poly-greet";
+      g.innerHTML = `${poly("happy", 74)}<div class="poly-say"><b>${greeting()}</b><span>${line}</span></div>`;
+      hero.parentNode.insertBefore(g, hero);
+    });
+    // answer panel: Poly reacts
+    const fbs = [...(node.matches && node.matches(".feedback") ? [node] : []), ...(node.querySelectorAll ? node.querySelectorAll(".feedback") : [])];
+    fbs.forEach(fb => {
+      const icon = fb.querySelector(".feedback-icon");
+      if (!icon) return;
+      const mood = fb.classList.contains("correct") ? "happy" : fb.classList.contains("incorrect") ? "sad" : "";
+      if (!mood || icon.dataset.poly === mood) return;
+      icon.dataset.poly = mood; icon.classList.add("has-poly"); icon.innerHTML = poly(mood, 56);
+    });
+    // results: Poly celebrates instead of the old medal
+    const sums = [...(node.matches && node.matches(".summary") ? [node] : []), ...(node.querySelectorAll ? node.querySelectorAll(".summary") : [])];
+    sums.forEach(sum => {
+      const medal = sum.querySelector(":scope > svg.medal");
+      if (!medal || sum.querySelector(".poly-mascot")) return;
+      const h = sum.querySelector("h2"); const sad = h && /Not this time/.test(h.textContent);
+      const wrap = document.createElement("div"); wrap.className = "poly-stage";
+      wrap.innerHTML = poly(sad ? "sad" : "cheer", 150);
+      medal.replaceWith(wrap);
+    });
+  }
+  window.TesseraFX = { burst, confetti, poly };
 
   // ripple on primary buttons
   document.addEventListener("pointerdown", e => {
@@ -99,10 +161,11 @@
   }
   function start() {
     buildBg();
+    decorate(document.body);
     new MutationObserver(muts => {
       for (const m of muts) {
-        if (m.type === "attributes") scan(m.target);
-        else m.addedNodes.forEach(scan);
+        if (m.type === "attributes") { scan(m.target); decorate(m.target); }
+        else m.addedNodes.forEach(n => { scan(n); decorate(n); });
       }
     }).observe(document.body, { subtree: true, childList: true, attributes: true, attributeFilter: ["class"] });
   }
