@@ -3,7 +3,7 @@
 
   const THEME_KEY = "muhkam-theme";
   const ACTIVE_COURSE_KEY = "muhkam-active-course";
-  const DATA_VERSION = "1790003500";
+  const DATA_VERSION = "1790003600";
   const MAX_MISSED = 150;
   const REVISION_SIZE = 20;
   const SRS_MIN_EASE = 1.3;
@@ -3177,7 +3177,8 @@
     // of about five lessons.
     const keyOf = l => l.readingPassage ? "§reading"
       : /\d+\s*$/.test(l.title || "") ? "s:" + stemOf(l.title)
-      : l.topicId ? "t:" + l.topicId : "s:" + (l.title || "");
+      // topicAuto = a grammar note attached to a themed lesson (Arabic); it must not regroup the path
+      : l.topicId && !l.topicAuto ? "t:" + l.topicId : "s:" + (l.title || "");
     let runs = [];
     levelLessons.forEach(lesson => {
       const key = keyOf(lesson);
