@@ -3,7 +3,7 @@
 
   const THEME_KEY = "muhkam-theme";
   const ACTIVE_COURSE_KEY = "muhkam-active-course";
-  const DATA_VERSION = "1786269698";
+  const DATA_VERSION = "1790003500";
   const MAX_MISSED = 150;
   const REVISION_SIZE = 20;
   const SRS_MIN_EASE = 1.3;
@@ -929,6 +929,7 @@
     const srs = progress.srs || {};
     const limit = Date.now() - 3 * 86400000;
     for (let i = 0; i < (lesson.exercises || []).length; i++) {
+      if (lesson.exercises[i].retired) continue;
       const c = srs[`${lesson.id}:${i}`];
       if (c && c.due < limit) return true;
     }
@@ -1254,7 +1255,10 @@
     course.levels.forEach(level => {
       level.lessons.forEach(lesson => {
         flatLessons.push({ ...lesson, levelId: level.id });
+        // "retired" exercises keep their slot so saved `lesson:index` ids (SRS,
+        // mistakes) still point at the same exercise; they are just never served.
         lesson.exercises.forEach((ex, i) => {
+          if (ex.retired) return;
           exerciseIndex.set(`${lesson.id}:${i}`, { lesson, exercise: ex });
         });
       });
@@ -1955,7 +1959,7 @@
 
   // --- #9 mastery ---
   function lessonMastery(lesson) {
-    const gids = lesson.exercises.map((_, i) => `${lesson.id}:${i}`);
+    const gids = lesson.exercises.map((ex, i) => ex.retired ? null : `${lesson.id}:${i}`).filter(Boolean);
     if (!gids.length) return 1;
     return gids.filter(g => (progress.srs[g] && progress.srs[g].days >= 2)).length / gids.length;
   }
@@ -2838,6 +2842,7 @@
   function setTab(name) {
     document.body.classList.toggle("in-lesson", name === "lesson");
     document.querySelectorAll(".tabbar-btn").forEach(b => b.classList.toggle("active", b.dataset.tab === name));
+    if (_unitScroll) _unitScroll();
   }
   function wireTabbar() {
     const bar = document.getElementById("tabbar");
@@ -2852,6 +2857,8 @@
       else if (tab === "course") document.getElementById("courseToggle").click();
       else if (tab === "me") renderProfile();
       else if (tab === "review") renderPracticeHub();
+      // the chapter bar only re-checks on scroll; a tab switch swaps the screen without one
+      if (_unitScroll) _unitScroll();
     });
   }
   function showSoftToast(text) {
@@ -3561,7 +3568,7 @@
     // _idx/gid keep each exercise's ORIGINAL position, so filtering out
     // word-order items never changes which exercise a gid / SRS card means.
     let queue = lessonWithoutWordOrder(
-      lesson.exercises.map((ex, i) => buildQueueItem(ex, `${lesson.id}:${i}`, i, lesson)),
+      lesson.exercises.map((ex, i) => buildQueueItem(ex, `${lesson.id}:${i}`, i, lesson)).filter(item => !item.retired),
       item => item);
     // Reading lessons keep their questions in story order.
     if (!lesson.readingPassage && queue.length > 2) {
@@ -3640,7 +3647,7 @@
   function startJumpTest(kind, target, scope) {
     const pool = [];
     scope.filter(l => !l.readingPassage).forEach(l => l.exercises.forEach((ex, i) => {
-      if (exerciseAllowed(ex) && ex.type !== "comprehension") pool.push(buildQueueItem(ex, `${l.id}:${i}`, pool.length, l));
+      if (!ex.retired && exerciseAllowed(ex) && ex.type !== "comprehension") pool.push(buildQueueItem(ex, `${l.id}:${i}`, pool.length, l));
     }));
     if (!pool.length) return;
     const want = kind === "lesson" ? 10 : kind === "chapter" ? 14 : kind === "legendary" ? 16 : 18;
@@ -3689,7 +3696,7 @@
     const completedLessons = flatLessons.filter(l => progress.completedLessons.includes(l.id));
     const pool = [];
     completedLessons.forEach(lesson => {
-      lesson.exercises.forEach((ex, i) => pool.push({ gid: `${lesson.id}:${i}`, lesson, ex }));
+      lesson.exercises.forEach((ex, i) => { if (!ex.retired) pool.push({ gid: `${lesson.id}:${i}`, lesson, ex }); });
     });
     return withoutWordOrder(pool, item => item.ex);
   }
