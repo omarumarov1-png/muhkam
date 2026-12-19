@@ -1261,7 +1261,7 @@
     });
 
     document.documentElement.style.setProperty("--font-native", course.fontNative || "var(--font-arabic)");
-    document.title = `Muḥkam — ${course.title}`;
+    document.title = `Tessera — ${course.title}`;
     const courseToggleLabel = document.getElementById("courseToggleLabel");
     if (courseToggleLabel) courseToggleLabel.textContent = course.flag || course.languageName || course.id;
     const hoardNativeLabel = document.getElementById("hoardNativeLabel");
@@ -1433,6 +1433,8 @@
     const dlLabel = courseDlLabel(meta.id, dlState);
     return `
       <div class="course-card course-card--${meta.accent} ${meta.id === activeCourseId ? "active" : ""}">
+        ${meta.id === activeCourseId ? `<span class="atlas-now">Learning now</span>` : ""}
+        <span class="course-card-photo" aria-hidden="true"><img src="${coursePhoto(meta.id)}" alt="" loading="lazy" decoding="async" onerror="this.parentNode.remove()"></span>
         <button class="course-card-main" data-course="${meta.id}">
           <span class="course-card-native" dir="auto">${meta.native}</span>
           <span class="course-card-en">${meta.en}</span>
@@ -1447,19 +1449,65 @@
     `;
   }
 
+  // The course "Atlas": languages grouped by where they're spoken, each
+  // region opened by a landscape; search + region chips jump/filter.
+  const REGIONS = [
+    { id: "europe", name: "Europe & the Americas", blurb: "Romance, Germanic and Semitic voices of the Mediterranean and beyond", photo: "land-14", ids: ["spanish", "french", "german", "maltese", "greek"] },
+    { id: "caucasus", name: "The Caucasus", blurb: "Mountain languages between the Black Sea and the Caspian", photo: "land-1", ids: ["georgian", "chechen", "avar", "kabardian", "ossetian", "kumyk"] },
+    { id: "turkic", name: "Anatolia, the Volga & Central Asia", blurb: "Along the Silk Road, from the Bosphorus to the steppe", photo: "land-12", ids: ["turkish", "tatar", "kazakh", "uzbek", "turkmen", "tajik"] },
+    { id: "mideast", name: "The Middle East", blurb: "Arabic in its many voices, and Hebrew", photo: "land-5", ids: ["arabic", "syrian", "emirati", "hebrew"] },
+    { id: "southasia", name: "Afghanistan & South Asia", blurb: "Persian, Pashto and Urdu, from Kabul to Lahore", photo: "land-3", ids: ["dari", "pashto", "urdu"] },
+    { id: "eastasia", name: "East Asia", blurb: "Mandarin, through pinyin", photo: "land-4", ids: ["chinese"] },
+    { id: "sacred", name: "Sacred texts", blurb: "Devotional reading, line by line", photo: "land-10", ids: ["dalail"] },
+  ];
+  function regionCourses(r) { return r.ids.map(id => COURSES.find(c => c.id === id)).filter(Boolean); }
+  function atlasRegions() {
+    const placed = new Set(REGIONS.flatMap(r => r.ids));
+    const rest = COURSES.filter(c => !placed.has(c.id));
+    return rest.length ? [...REGIONS, { id: "more", name: "More languages", blurb: "", photo: "land-2", ids: rest.map(c => c.id) }] : REGIONS;
+  }
+
   async function renderCoursePicker() {
     await hydrateDownloadedCourses();
     const list = document.getElementById("courseList");
-    list.innerHTML = COURSE_SECTIONS.map(sec => {
-      const courses = COURSES.filter(c => c.group === sec.group);
-      if (!courses.length) return "";
-      return `
-        <section class="course-section">
-          <h4 class="course-section-title">${sec.title}</h4>
-          <div class="course-grid">${courses.map(courseCardHtml).join("")}</div>
-        </section>
-      `;
-    }).join("");
+    const regions = atlasRegions().filter(r => regionCourses(r).length);
+    const total = COURSES.length;
+    list.innerHTML = `
+      <div class="atlas-intro">
+        <div class="atlas-search"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="M20 20l-3.5-3.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          <input type="search" id="atlasSearch" placeholder="Search ${total} languages" autocomplete="off" aria-label="Search languages"></div>
+        <nav class="atlas-chips" aria-label="Regions">${regions.map(r => `<button type="button" class="atlas-chip" data-region="${r.id}"><img src="img/photo/${r.photo}.webp" alt="" loading="lazy">${r.name.replace(/^The /, "")}<b>${regionCourses(r).length}</b></button>`).join("")}</nav>
+      </div>
+      ${regions.map((r, i) => `
+        <section class="course-section atlas-region" id="region-${r.id}" style="--ri:${i}">
+          <header class="atlas-banner">
+            <img src="img/photo/${r.photo}.webp" alt="" loading="lazy" decoding="async">
+            <div class="atlas-banner-text"><h4 class="course-section-title">${r.name}</h4>${r.blurb ? `<p>${r.blurb}</p>` : ""}</div>
+            <span class="atlas-count">${regionCourses(r).length}</span>
+          </header>
+          <div class="course-grid atlas-grid">${regionCourses(r).map(courseCardHtml).join("")}</div>
+        </section>`).join("")}
+      <p class="atlas-empty hidden" id="atlasEmpty">No language matches that search.</p>
+    `;
+    list.querySelectorAll(".atlas-chip").forEach(chip => chip.addEventListener("click", () => {
+      const sec = document.getElementById("region-" + chip.dataset.region);
+      if (sec) sec.scrollIntoView({ behavior: "smooth", block: "start" });
+    }));
+    const search = document.getElementById("atlasSearch");
+    search.addEventListener("input", () => {
+      const q = search.value.trim().toLowerCase();
+      let any = false;
+      list.querySelectorAll(".atlas-region").forEach(sec => {
+        const regionName = sec.querySelector(".course-section-title").textContent.toLowerCase();
+        let shown = 0;
+        sec.querySelectorAll(".course-card").forEach(card => {
+          const hit = !q || card.textContent.toLowerCase().includes(q) || regionName.includes(q);
+          card.classList.toggle("hidden", !hit); if (hit) shown++;
+        });
+        sec.classList.toggle("hidden", !shown); if (shown) any = true;
+      });
+      document.getElementById("atlasEmpty").classList.toggle("hidden", any);
+    });
     renderDownloadsSummary();
     list.querySelectorAll(".course-card-main").forEach(btn => {
       btn.addEventListener("click", async () => {
@@ -2361,14 +2409,14 @@
     if (remindersOn()) { try { localStorage.removeItem(REMIND_KEY); } catch (e) {} showSoftToast("Reminders off"); return renderProfile(); }
     if (!("Notification" in window) || !("serviceWorker" in navigator)) { showSoftToast("This browser can't show reminders."); return; }
     const perm = await Notification.requestPermission();
-    if (perm !== "granted") { showSoftToast("Notifications are blocked for Muhkam."); return; }
+    if (perm !== "granted") { showSoftToast("Notifications are blocked for Tessera."); return; }
     try { localStorage.setItem(REMIND_KEY, "1"); } catch (e) {}
     saveReminderState();
     let periodic = false;
     try {
       const reg = await navigator.serviceWorker.ready;
       if (reg.periodicSync) { await reg.periodicSync.register("muhkam-reminder", { minInterval: 12 * 60 * 60 * 1000 }); periodic = true; }
-      reg.showNotification("Muhkam reminders are on", { body: "We'll nudge you when today's lamp isn't lit yet.", icon: "icons/icon-192.png", tag: "muhkam-hello" });
+      reg.showNotification("Tessera reminders are on", { body: "We'll nudge you when today's lamp isn't lit yet.", icon: "icons/icon-192.png", tag: "muhkam-hello" });
     } catch (e) {}
     showSoftToast(periodic ? "Reminders on" : "Reminders on (works best in the installed app on Android)");
     renderProfile();
@@ -2404,14 +2452,14 @@
     g.font = "bold 56px -apple-system, Helvetica, sans-serif"; g.fillStyle = "#13756c";
     g.fillText(`${progress.xp} XP  ·  ${done} lessons`, W / 2, 930);
     g.font = "bold 64px Georgia, serif"; g.fillStyle = "#a67812";
-    g.fillText("Muḥkam", W / 2, 1160);
+    g.fillText("Tessera", W / 2, 1160);
     g.font = "600 34px -apple-system, Helvetica, sans-serif"; g.fillStyle = "#8a7a5c";
     g.fillText("omarumarov1-png.github.io/muhkam", W / 2, 1225);
     const blob = await new Promise(r => cv.toBlob(r, "image/png"));
     if (!blob) return;
     const file = new File([blob], `muhkam-streak-${progress.streak || 0}.png`, { type: "image/png" });
     try {
-      if (navigator.canShare && navigator.canShare({ files: [file] })) { await navigator.share({ files: [file], title: "My Muhkam streak" }); return; }
+      if (navigator.canShare && navigator.canShare({ files: [file] })) { await navigator.share({ files: [file], title: "My Tessera streak" }); return; }
     } catch (e) { if (e && e.name === "AbortError") return; }
     const a = document.createElement("a");
     a.href = URL.createObjectURL(blob); a.download = file.name;
@@ -2913,6 +2961,28 @@
     [/sport|game|play|health|body/i, '<circle cx="12" cy="12" r="8"/><path d="M12 4c2.5 2.3 2.5 13.7 0 16M4 12c2.3-2.5 13.7-2.5 16 0"/>'],
     [/proverb|wisdom|saying|faith|custom|culture|history|society/i, '<path d="M12 3l2.2 4.6 5 .6-3.7 3.5 1 5L12 14.3 7.5 16.7l1-5L4.8 8.2l5-.6z"/>'],
   ];
+  // Real photos: one per course (its country/city) and two per chapter theme,
+  // picked by the same keyword families as the emblems. Files in img/photo/.
+  const PHOTO_THEMES = [
+    [/greet|hello|polite|welcome/i, "greet"], [/family|kin|mother|father|parent|child/i, "family"],
+    [/home|house|room|flat|apartment/i, "home"], [/food|drink|cook|meal|café|tea|eat|restaurant|market/i, "food"],
+    [/read|book|story|stories|tale|literature|poem/i, "read"], [/travel|trip|road|direction|transport|getting around|city|town/i, "travel"],
+    [/weather|nature|season|winter|summer|sky|forest/i, "weather"], [/work|job|office|business|money|shop|wealth/i, "work"],
+    [/school|study|studying|learn|language|letter|word|knowledge/i, "school"], [/number|time|day|week|date|clock/i, "time"],
+    [/feel|love|heart|friend|people|emotion/i, "feel"], [/sport|game|play|health|body/i, "sport"],
+    [/proverb|wisdom|saying|faith|custom|culture|history|society/i, "culture"],
+  ];
+  const photoHash = s => { let h = 7; for (const c of String(s || "")) h = (h * 31 + c.charCodeAt(0)) | 0; return Math.abs(h); };
+  const LANDSCAPES = 16;
+  function chapterPhoto(title) {
+    const hit = PHOTO_THEMES.find(([re]) => re.test(title || ""));
+    const h = photoHash(title);
+    // Unthemed chapters, and every third themed one, get a landscape.
+    if (!hit || h % 3 === 0) return `img/photo/land-${(h >> 2) % LANDSCAPES + 1}.webp`;
+    return `img/photo/theme-${hit[1]}-${(h >> 3) % 2 + 1}.webp`;
+  }
+  const coursePhoto = id => `img/photo/course-${id}.webp`;
+
   function chapterEmblem(title) {
     const hit = EMBLEMS.find(([re]) => re.test(title || ""));
     const body = hit ? hit[1] : '<polygon points="12,2.5 14.8,6.4 19.6,6 18.4,10.6 21.5,14.3 17.1,16.2 16.4,21 12,18.8 7.6,21 6.9,16.2 2.5,14.3 5.6,10.6 4.4,6 9.2,6.4"/>';
@@ -3198,6 +3268,7 @@
         <section class="path-chapter" data-ch="${ci}" style="--unit:${UNIT_COLORS[ci % UNIT_COLORS.length][0]};--unit-deep:${UNIT_COLORS[ci % UNIT_COLORS.length][1]}">
           ${ch.single ? "" : `<span class="path-art ${ci % 2 ? "left" : "right"}" aria-hidden="true">${chapterEmblem(ch.stem)}</span>`}
           ${ch.single ? "" : `
+          <div class="cd-photo" aria-hidden="true"><img src="${chapterPhoto(ch.stem)}" alt="" loading="lazy" decoding="async" onload="this.classList.add('in')"></div>
           <div class="chapter-divider">
             <span class="cd-line" aria-hidden="true"></span>
             <div class="cd-label">
@@ -3230,7 +3301,14 @@
 
     const levelSkipHtml = (!levelComplete && levelLessons.length > 4)
       ? `<button class="jump-link" id="jumpLevelBtn">Know ${level.cefr || "this level"} already? Test out of the whole level</button>` : "";
+    const cMeta = COURSES.find(c => c.id === activeCourseId) || {};
+    const photoHero = `
+      <div class="course-photo-hero" aria-hidden="true">
+        <img src="${coursePhoto(activeCourseId)}" alt="" decoding="async" onload="this.classList.add('in')" onerror="this.parentNode.remove()">
+        <div class="cph-text"><span class="cph-native" dir="auto">${cMeta.native || ""}</span><span class="cph-level">${level.cefr || ""}${level.label ? " · " + level.label : ""}</span></div>
+      </div>`;
     screenEl.innerHTML = `
+      ${photoHero}
       ${levelLessons.length ? heroHtml : ""}
       ${levelLessons.length ? levelSkipHtml : ""}
       <div class="level-progress-card">

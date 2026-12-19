@@ -3978,3 +3978,238 @@ h1, h2, h3 { letter-spacing: -0.01em; }
 .guide-tips ul { margin: 0; padding-left: 20px; display: flex; flex-direction: column; gap: 6px; color: var(--ink); line-height: 1.5; }
 bdi[dir="rtl"] { font-family: var(--font-native); font-weight: 800; }
 .guide-sub { margin: 10px 0 0; font-family: var(--font-display); font-size: 1.1rem; color: var(--primary); }
+
+/* ============ Mobile stability ============
+   On phones the browser toolbar shows/hides while scrolling, which changes
+   the viewport height. Full-screen fixed layers sized with inset:0 / 100vh
+   (paper grain = feTurbulence + blend mode, lattice = SVG mask) were being
+   re-rasterised on every toolbar step, so animations and the page visibly
+   shuddered. Size them to the LARGEST viewport (lvh, never changes while
+   scrolling), put them on their own compositor layer, and use the small
+   viewport (svh) for min-heights so content never relayouts mid-scroll. */
+html { overflow-x: clip; -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+body, .app { min-height: 100vh; min-height: 100svh; }
+body::before, body::after, :root[data-theme="night"] body::before {
+  inset: auto; top: 0; left: 0; width: 100%;
+  height: 100vh; height: 100lvh;
+  transform: translateZ(0); backface-visibility: hidden; contain: strict;
+}
+@media (hover: none), (max-width: 760px) {
+  body { background-attachment: scroll; }
+}
+/* Infinite animations get their own layer; on touch devices the current
+   star no longer scales an element that carries a big drop-shadow filter
+   (re-rasterised every frame = visible shimmer on phones). */
+.path-node.current .path-star, .path-node.current::after, .story-node.ready, .chest-ready svg,
+.milestone-lamp svg, .level-rosette .rosette-petals, .audio-stage.playing .listen-play-btn { will-change: transform; }
+@media (hover: none) {
+  .path-node.current .path-star { filter: drop-shadow(0 6px 10px color-mix(in srgb, var(--unit, var(--primary)) 35%, transparent)); animation: none; }
+  .path-node.current .path-inner { animation: boldBreath 2.4s ease-in-out infinite; will-change: transform; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .path-node.current .path-star, .path-node.current .path-inner, .path-node.current::after, .story-node.ready, .chest-ready svg { animation: none !important; }
+}
+
+/* ============ Photos (course hero, chapter banners, course cards) ============ */
+.course-photo-hero {
+  position: relative; border-radius: 20px; overflow: hidden; margin: 0 0 14px;
+  aspect-ratio: 19 / 8; max-height: 230px; width: 100%;
+  background: color-mix(in srgb, var(--primary, #888) 18%, var(--paper, #fff));
+  box-shadow: 0 6px 0 color-mix(in srgb, var(--line) 70%, transparent);
+  contain: layout paint;
+}
+.course-photo-hero img, .cd-photo img, .course-card-photo img {
+  width: 100%; height: 100%; object-fit: cover; display: block;
+}
+.course-photo-hero img { opacity: 0; transform: scale(1.06); transition: opacity .6s ease, transform 1.6s cubic-bezier(.2,.7,.2,1); }
+.course-photo-hero img.in { opacity: 1; transform: scale(1); }
+.course-photo-hero::after {
+  content: ""; position: absolute; inset: 0; pointer-events: none;
+  background: linear-gradient(180deg, transparent 35%, rgba(10,12,20,.72) 100%);
+}
+.cph-text { position: absolute; left: 16px; right: 16px; bottom: 12px; z-index: 1; color: #fff; display: flex; flex-direction: column; gap: 2px; text-shadow: 0 1px 3px rgba(0,0,0,.45); }
+.cph-native { font-size: clamp(1.4rem, 5.5vw, 2rem); font-weight: 800; line-height: 1.1; }
+.cph-level { font-size: .85rem; opacity: .92; font-weight: 600; }
+
+.cd-photo {
+  align-self: stretch; height: 110px; border-radius: 16px; overflow: hidden; margin: 14px 0 0;
+  background: color-mix(in srgb, var(--unit, var(--primary, #888)) 16%, var(--paper, #fff));
+  position: relative; contain: layout paint;
+}
+.cd-photo::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, color-mix(in srgb, var(--unit, var(--primary, #333)) 45%, transparent), transparent 70%); mix-blend-mode: multiply; pointer-events: none; }
+.cd-photo img { opacity: 0; transition: opacity .5s ease; }
+.cd-photo img.in { opacity: 1; }
+.cd-photo + .chapter-divider { margin-top: -30px; position: relative; z-index: 1; padding: 0 12px; }
+.cd-photo + .chapter-divider .cd-title { background: var(--paper, #fff); padding: 4px 10px; border-radius: 10px; box-shadow: 0 2px 0 var(--line); }
+
+.course-card-photo { display: block; height: 72px; margin: -14px -14px 10px; overflow: hidden; background: var(--card-accent-wash, #eee); }
+.course-card-photo img { transition: transform .5s ease; }
+.course-card:hover .course-card-photo img { transform: scale(1.05); }
+
+:root[data-theme="night"] .course-photo-hero img, :root[data-theme="night"] .cd-photo img, :root[data-theme="night"] .course-card-photo img { filter: brightness(.82) saturate(.9); }
+@media (prefers-reduced-motion: reduce) {
+  .course-photo-hero img, .cd-photo img { transition: none; opacity: 1; transform: none; }
+}
+
+/* =====================================================================
+   TESSERA brand layer — "every language, one mosaic".
+   Overrides only tokens + brand surfaces; storage keys and routes
+   are unchanged so accounts and the URL keep working.
+   ===================================================================== */
+:root {
+  --paper: #f5f3ee; --paper-raised: #ffffff; --paper-deep: #e9e5dc;
+  --ink: #151a2d; --ink-soft: #5a6072;
+  --gold: #c48a12; --gold-bright: #e9a823; --gold-wash: #fbefd2;
+  --maroon: #d4532e; --maroon-wash: #fbe3da;
+  --teal: #11867a; --teal-wash: #d6efe9;
+  --indigo: #2f3c9e; --indigo-wash: #e1e4f7;
+  --line: #e2ddd2; --shadow: rgba(21, 26, 45, 0.12);
+  --primary: #2f3c9e; --primary-deep: #222c7a; --btn-shadow: #1c2466;
+  --pattern-ink: #2f3c9e; --glow: rgba(47, 60, 158, 0.12);
+  --font-display: "Bricolage Grotesque", "Fraunces", system-ui, sans-serif;
+  --t-lapis: #2f3c9e; --t-coral: #e2683c; --t-jade: #11867a; --t-saffron: #e9a823;
+}
+
+/* Wordmark */
+.brand-name { font-family: var(--font-display); font-weight: 750; letter-spacing: -0.03em; font-variation-settings: normal; }
+.brand-tag { display: none; font-size: .78rem; font-weight: 600; color: var(--ink-soft); letter-spacing: .01em; }
+.brand-mark { filter: none; }
+.brand-mark svg rect, .brand-mark svg circle { transform-box: fill-box; transform-origin: center; }
+.topbar .brand:hover .brand-mark svg > *:nth-child(4) { transition: transform .5s cubic-bezier(.3,1.6,.5,1); }
+
+/* Sign-in: drifting photo mosaic behind a clean glass card */
+.auth-gate { background: #10131f !important; }
+.auth-gate::before { display: none !important; }
+.auth-mosaic {
+  position: fixed; inset: -6vh -6vw; z-index: -1; display: grid;
+  grid-template-columns: repeat(4, 1fr); grid-auto-rows: 26vh; gap: 10px;
+  transform: rotate(-8deg) scale(1.12); opacity: .9;
+  animation: mosaicDrift 60s linear infinite alternate;
+}
+.auth-mosaic img { width: 100%; height: 100%; object-fit: cover; border-radius: 18px; opacity: 0;
+  animation: tileIn .9s cubic-bezier(.2,.7,.2,1) forwards; animation-delay: calc(var(--i) * 70ms); }
+.auth-mosaic img:nth-child(4n+2) { border-radius: 50% 50% 18px 18px; }
+.auth-mosaic img:nth-child(5n+3) { border-radius: 999px; }
+.auth-gate::after { content: ""; position: fixed; inset: 0; z-index: -1; pointer-events: none;
+  background: radial-gradient(ellipse 70% 60% at 50% 45%, rgba(16,19,31,.35), rgba(16,19,31,.82)); }
+@keyframes mosaicDrift { from { transform: rotate(-8deg) scale(1.12) translateY(0); } to { transform: rotate(-8deg) scale(1.12) translateY(-12vh); } }
+@keyframes tileIn { from { opacity: 0; transform: scale(.92); } to { opacity: 1; transform: none; } }
+
+.auth-card {
+  --arch-h: 0px; padding: 34px 26px 24px !important; border-radius: 28px !important;
+  background: color-mix(in srgb, var(--paper-raised) 88%, transparent) !important;
+  -webkit-backdrop-filter: blur(18px) saturate(1.3); backdrop-filter: blur(18px) saturate(1.3);
+  border: 1px solid rgba(255,255,255,.5) !important; box-shadow: 0 30px 80px rgba(0,0,0,.35) !important;
+  -webkit-mask: none !important; mask: none !important;
+}
+.auth-card::before, .auth-card::after { display: none !important; }
+.tessera-emblem { width: 76px !important; height: 76px !important; margin: 0 auto 10px !important; }
+.tessera-emblem .te { transform-box: fill-box; transform-origin: center; animation: teIn .7s cubic-bezier(.3,1.5,.5,1) both; }
+.tessera-emblem .t1 { animation-delay: .05s } .tessera-emblem .t2 { animation-delay: .15s }
+.tessera-emblem .t3 { animation-delay: .25s } .tessera-emblem .t4 { animation-delay: .35s }
+@keyframes teIn { from { transform: scale(0) rotate(-30deg); opacity: 0; } to { opacity: 1; } }
+.tessera-emblem .t4 { transform: rotate(45deg); animation-name: teIn4; }
+@keyframes teIn4 { from { transform: scale(0) rotate(0deg); opacity: 0; } to { transform: rotate(45deg); opacity: 1; } }
+.auth-brand .brand-name { font-size: 2.3rem !important; font-weight: 800 !important; letter-spacing: -0.045em; line-height: 1; }
+.auth-brand .brand-tag { display: block; margin-top: 6px; }
+.auth-title { font-family: var(--font-display); font-weight: 700 !important; letter-spacing: -0.02em; }
+.auth-submit-btn { background: linear-gradient(135deg, var(--t-lapis), #4a3fb5) !important; }
+
+/* Loader: four tiles assembling */
+.app-loading-mark { clip-path: none !important; background: none !important; animation: none !important;
+  display: grid !important; grid-template-columns: 1fr 1fr; gap: 5px; width: 52px !important; height: 52px !important; }
+.app-loading-mark i { border-radius: 6px; animation: tilePulse 1.2s ease-in-out infinite; }
+.app-loading-mark i:nth-child(1) { background: var(--t-lapis); }
+.app-loading-mark i:nth-child(2) { background: var(--t-coral); border-radius: 50%; animation-delay: .15s; }
+.app-loading-mark i:nth-child(3) { background: var(--t-jade); animation-delay: .45s; }
+.app-loading-mark i:nth-child(4) { background: var(--t-saffron); transform: rotate(45deg) scale(.72); animation-delay: .3s; }
+@keyframes tilePulse { 50% { opacity: .35; } }
+
+/* Photo surfaces get the mosaic-tile shape language */
+.course-photo-hero { border-radius: 26px 26px 26px 8px; box-shadow: 0 18px 40px -18px rgba(21,26,45,.45); }
+.cd-photo { border-radius: 22px 22px 22px 6px; height: 128px; }
+.cd-photo::after { mix-blend-mode: normal; background: linear-gradient(180deg, transparent 40%, rgba(16,19,31,.35)); }
+
+@media (prefers-reduced-motion: reduce) {
+  .auth-mosaic, .auth-mosaic img, .tessera-emblem .te, .app-loading-mark i { animation: none !important; opacity: 1; }
+}
+
+/* ---------- Tessera: global motifs (replace arch / star lattice) ---------- */
+:root {
+  --m-pattern: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='72' height='72' viewBox='0 0 72 72'%3E%3Cg fill='black'%3E%3Crect x='6' y='6' width='24' height='24' rx='7' opacity='.55'/%3E%3Ccircle cx='54' cy='18' r='11' opacity='.35'/%3E%3Crect x='42' y='42' width='24' height='24' rx='7' opacity='.5'/%3E%3Crect x='10' y='46' width='16' height='16' rx='4' transform='rotate(45 18 54)' opacity='.4'/%3E%3C/g%3E%3C/svg%3E");
+  --m-band: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='28' height='12' viewBox='0 0 28 12'%3E%3Crect x='4' y='3' width='6' height='6' rx='1.6'/%3E%3Ccircle cx='21' cy='6' r='3'/%3E%3C/svg%3E");
+  --m-arch: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 50' preserveAspectRatio='none'%3E%3Crect width='100' height='50'/%3E%3C/svg%3E");
+  --m-arch-line: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 50'%3E%3C/svg%3E");
+  --pattern-op: 0.045;
+}
+.chapter-hero, .level-complete-card { --arch-h: 0px !important; border-radius: 26px !important; padding-top: 22px !important; }
+.chapter-hero::before, .level-complete-card::before { border-radius: 25px !important; }
+.chapter-hero::after, .level-complete-card::after { display: none !important; }
+
+/* ---------- The language atlas ---------- */
+.atlas-sheet { max-width: 920px !important; max-height: 88vh !important; border-radius: 30px !important; padding-bottom: 28px !important; }
+.atlas-sheet .modal-header h3 { font-family: var(--font-display); font-weight: 800; font-size: clamp(1.6rem, 6vw, 2.3rem); letter-spacing: -0.04em; }
+@media (max-width: 640px) {
+  #courseModal { align-items: flex-end; padding: 0 !important; }
+  .atlas-sheet { max-height: 94svh !important; width: 100% !important; border-radius: 30px 30px 0 0 !important; padding-left: 16px !important; padding-right: 16px !important; }
+}
+.atlas-intro { position: sticky; top: -1px; z-index: 3; margin: 0 -4px 10px; padding: 8px 4px 10px;
+  background: linear-gradient(var(--paper-raised) 80%, color-mix(in srgb, var(--paper-raised) 0%, transparent)); }
+.atlas-search { display: flex; align-items: center; gap: 10px; padding: 0 16px; height: 48px; border-radius: 999px;
+  background: var(--paper); border: 1.5px solid var(--line); color: var(--ink-soft); }
+.atlas-search:focus-within { border-color: var(--primary); box-shadow: 0 0 0 4px color-mix(in srgb, var(--primary) 14%, transparent); }
+.atlas-search input { flex: 1; min-width: 0; border: 0; background: none; font: inherit; font-size: 1rem; color: var(--ink); outline: none; }
+.atlas-chips { display: flex; gap: 8px; overflow-x: auto; padding: 12px 2px 2px; scrollbar-width: none; scroll-snap-type: x proximity; }
+.atlas-chips::-webkit-scrollbar { display: none; }
+.atlas-chip { flex: none; scroll-snap-align: start; display: inline-flex; align-items: center; gap: 8px; height: 40px; padding: 0 12px 0 4px;
+  border-radius: 999px; border: 1.5px solid var(--line); background: var(--paper-raised); color: var(--ink); font-weight: 700; font-size: .88rem; cursor: pointer;
+  transition: transform .15s ease, border-color .15s ease; }
+.atlas-chip:hover { border-color: var(--primary); transform: translateY(-1px); }
+.atlas-chip img { width: 32px; height: 32px; border-radius: 50%; object-fit: cover; }
+.atlas-chip b { font-size: .72rem; color: var(--ink-soft); background: var(--paper); border-radius: 999px; padding: 2px 7px; }
+
+.atlas-region { margin: 0 0 30px; scroll-margin-top: 120px; animation: regionIn .6s cubic-bezier(.2,.7,.2,1) both; animation-delay: calc(var(--ri) * 60ms); }
+@keyframes regionIn { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
+.atlas-banner { position: relative; height: 132px; border-radius: 24px 24px 24px 6px; overflow: hidden; margin-bottom: 12px; isolation: isolate; }
+.atlas-banner img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: -2; transition: transform 6s ease; }
+.atlas-region:hover .atlas-banner img { transform: scale(1.06); }
+.atlas-banner::after { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(100deg, rgba(12,14,24,.78) 0%, rgba(12,14,24,.35) 55%, transparent 100%); }
+.atlas-banner-text { position: absolute; left: 18px; right: 64px; bottom: 14px; color: #fff; }
+.atlas-banner .course-section-title { all: unset; display: block; font-family: var(--font-display); font-weight: 800; font-size: clamp(1.25rem, 4.8vw, 1.7rem); letter-spacing: -0.03em; line-height: 1.05; text-wrap: balance; }
+.atlas-banner .course-section-title::before, .atlas-banner .course-section-title::after { display: none !important; }
+.atlas-banner p { margin: 5px 0 0; font-size: .84rem; opacity: .88; line-height: 1.35; }
+.atlas-count { position: absolute; top: 12px; right: 12px; min-width: 34px; height: 34px; display: grid; place-items: center; border-radius: 12px;
+  background: rgba(255,255,255,.2); -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px); color: #fff; font-weight: 800; }
+
+.atlas-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(158px, 1fr)); gap: 12px; }
+.atlas-grid .course-card {
+  position: relative; min-height: 196px; padding: 0 !important; border: 0 !important; border-radius: 22px !important; overflow: hidden;
+  background: #1b1f30 !important; box-shadow: 0 10px 24px -14px rgba(12,14,24,.6) !important; isolation: isolate;
+  transition: transform .2s cubic-bezier(.2,.7,.2,1), box-shadow .2s ease !important;
+}
+.atlas-grid .course-card:nth-child(4n+2) { border-radius: 22px 22px 6px 22px !important; }
+.atlas-grid .course-card:nth-child(4n+3) { border-radius: 6px 22px 22px 22px !important; }
+.atlas-grid .course-card::before, .atlas-grid .course-card::after { display: none !important; }
+.atlas-grid .course-card:hover { transform: translateY(-3px); box-shadow: 0 18px 34px -16px rgba(12,14,24,.7) !important; }
+.atlas-grid .course-card:active { transform: scale(.98); }
+.atlas-grid .course-card-photo { position: absolute; inset: 0; height: auto; margin: 0; z-index: -2; }
+.atlas-grid .course-card-photo img { transition: transform .8s cubic-bezier(.2,.7,.2,1); }
+.atlas-grid .course-card:hover .course-card-photo img { transform: scale(1.08); }
+.atlas-grid .course-card-photo::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(12,14,24,.05) 20%, rgba(12,14,24,.82) 78%); }
+.atlas-grid .course-card-main { position: absolute; inset: 0; display: flex !important; flex-direction: column; justify-content: flex-end; align-items: flex-start;
+  padding: 14px 14px 14px !important; min-height: 0 !important; background: none !important; color: #fff !important; text-align: left; gap: 2px; }
+.atlas-grid .course-card-native { color: #fff !important; font-family: var(--font-display); font-size: clamp(1.2rem, 5vw, 1.5rem) !important; letter-spacing: -0.02em; text-shadow: 0 1px 8px rgba(0,0,0,.35); }
+.atlas-grid .course-card-en { color: rgba(255,255,255,.82) !important; text-transform: none; letter-spacing: 0 !important; font-size: .8rem !important; font-weight: 700 !important; }
+.atlas-grid .course-card-progress { width: 100%; height: 5px; border-radius: 99px; background: rgba(255,255,255,.22) !important; margin-top: 8px; overflow: hidden; }
+.atlas-grid .course-card-progress-fill { background: linear-gradient(90deg, var(--t-saffron), var(--t-coral)) !important; height: 100%; }
+.atlas-grid .course-card-pct, .atlas-grid .course-card-empty { color: rgba(255,255,255,.78) !important; font-size: .72rem !important; }
+.atlas-grid .course-card-stats { display: none; }
+.atlas-grid .course-card-dl { top: 10px !important; right: 10px !important; bottom: auto !important; background: rgba(255,255,255,.2) !important; color: #fff !important;
+  border: 0 !important; -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px); box-shadow: none !important; }
+.atlas-grid .course-card-dl-pct { top: 16px !important; right: 50px !important; bottom: auto !important; color: #fff !important; font-size: .7rem; text-shadow: 0 1px 4px rgba(0,0,0,.5); }
+.atlas-grid .course-card.active { box-shadow: 0 0 0 3px var(--paper-raised), 0 0 0 6px var(--t-saffron), 0 16px 30px -14px rgba(12,14,24,.6) !important; }
+.atlas-now { position: absolute; top: 12px; left: 12px; z-index: 2; padding: 4px 10px; border-radius: 999px; background: var(--t-saffron); color: #1a1406; font-size: .7rem; font-weight: 800; }
+.atlas-empty { text-align: center; color: var(--ink-soft); padding: 30px 0; }
+@media (prefers-reduced-motion: reduce) { .atlas-region { animation: none; } }
+.atlas-grid .course-card.active .course-card-dl-pct { display: none; }
+.downloads-summary { font-family: var(--font-body) !important; font-size: .82rem !important; }
