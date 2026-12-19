@@ -1,4 +1,4 @@
-// tessera-fx.js — the "Mosaic" skin's moving parts: theme flag, living
+// tessera-fx.js — the Polyglot skin's moving parts: theme flag, living
 // background, button ripples, tile bursts on correct answers and tile
 // confetti when a lesson ends. Purely visual; never touches app state.
 (() => {
@@ -11,9 +11,11 @@
 
   function syncTheme() {
     const t = root.getAttribute("data-theme");
-    const on = t !== "book" && t !== "night";
-    root.classList.toggle("tx", on);
-    root.classList.toggle("tx-dark", on && (t === "dark" || (!t && darkMq.matches)));
+    // every theme wears the Polyglot skin; Night and Book get their own palettes
+    root.classList.add("tx");
+    root.classList.toggle("tx-night", t === "night");
+    root.classList.toggle("tx-book", t === "book");
+    root.classList.toggle("tx-dark", t === "night" || t === "dark" || (!t && darkMq.matches));
   }
   syncTheme();
   new MutationObserver(syncTheme).observe(root, { attributes: true, attributeFilter: ["data-theme"] });

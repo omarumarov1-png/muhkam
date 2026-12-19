@@ -347,3 +347,63 @@ html.tx .ach-disc { r: 30; fill: color-mix(in srgb, var(--ink) 8%, transparent) 
 html.tx .ach.got .ach-disc { fill: url(#none) var(--t-violet) !important; }
 html.tx .ach.got .ach-medal { filter: drop-shadow(0 10px 16px color-mix(in srgb, var(--t-violet) 50%, transparent)); }
 html.tx .ach { background: var(--glass) !important; border: 1px solid var(--glass-edge) !important; border-radius: 22px 22px 22px 7px !important; box-shadow: var(--glass-shadow) !important; }
+
+/* =====================================================================
+   Night (true black) and Book (warm paper) in the Polyglot style.
+   The selectors carry data-theme so they outrank style.css's own
+   :root[data-theme=…] palettes.
+   ===================================================================== */
+html.tx.tx-night[data-theme="night"] {
+  --paper: #000; --paper-raised: #0d0d16; --paper-deep: #000;
+  --ink: #f4f3ff; --ink-soft: #9a9cc0;
+  --gold: #ffcf5c; --gold-bright: #ffcf5c; --gold-wash: rgba(255, 207, 92, 0.12);
+  --maroon: #ff7b66; --maroon-wash: rgba(255, 106, 69, 0.14);
+  --teal: #3cf0cc; --teal-wash: rgba(60, 240, 204, 0.12);
+  --indigo: #9fa2ff; --indigo-wash: rgba(139, 140, 255, 0.14);
+  --line: #1d1d33; --shadow: rgba(0, 0, 0, 0.8);
+  --primary: #8b8eff; --primary-deep: #4b3fd0; --primary-ink: #fff; --btn-shadow: #3b31a8;
+  --reading-highlight: #1d1a4a;
+  --glass: rgba(18, 18, 34, 0.66); --glass-strong: rgba(16, 16, 30, 0.92); --glass-edge: rgba(150, 155, 255, 0.14);
+  --glass-shadow: 0 1px 0 rgba(255,255,255,.05) inset, 0 24px 50px -24px rgba(0, 0, 0, 0.9), 0 0 0 1px rgba(123, 76, 240, .08);
+  --aurora-op: 0.42;
+  --font-display: "Bricolage Grotesque", system-ui, sans-serif; --font-body: "Nunito Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  color-scheme: dark;
+}
+html.tx-night .tx-bg .b1 { background: radial-gradient(circle, #3b2fd0, transparent 62%); }
+html.tx-night .tx-bg .b2 { background: radial-gradient(circle, #c0207a, transparent 60%); }
+html.tx-night .tx-bg .b3 { background: radial-gradient(circle, #068a78, transparent 60%); }
+html.tx-night .tx-bg .b4 { opacity: .25; }
+html.tx-night .tx-bg .grid { opacity: .35; }
+html.tx-night .tx-bg .tx-t { opacity: .5; box-shadow: 0 0 18px var(--c); }
+html.tx-night .brand-name, html.tx-night .chapter-hero-num { filter: drop-shadow(0 0 12px rgba(123, 76, 240, .55)); }
+html.tx-night .btn-primary { box-shadow: 0 5px 0 #2a22a0, 0 0 28px -6px rgba(123, 76, 240, .8) !important; }
+
+html.tx.tx-book[data-theme="book"] {
+  --paper: #f4ecdc; --paper-raised: #fffaf0; --paper-deep: #e9dcc2;
+  --ink: #2b2118; --ink-soft: #75644f;
+  --gold: #b97a10; --gold-bright: #e0a12c; --gold-wash: #f7e6c0;
+  --maroon: #c2412b; --maroon-wash: #f8dfd5;
+  --teal: #237a62; --teal-wash: #dcefe4;
+  --indigo: #4a3fc2; --indigo-wash: #e6e1f6;
+  --line: #e2d3b6; --shadow: rgba(70, 45, 10, 0.16);
+  --primary: #4a3fc2; --primary-deep: #34289a; --primary-ink: #fff; --btn-shadow: #34289a;
+  --reading-highlight: #f7e3b5;
+  --glass: rgba(255, 250, 240, 0.76); --glass-strong: rgba(255, 250, 240, 0.94); --glass-edge: rgba(255, 255, 255, 0.85);
+  --glass-shadow: 0 1px 0 rgba(255,255,255,.9) inset, 0 18px 40px -22px rgba(90, 55, 10, 0.35);
+  --aurora-op: 0.55;
+  --font-display: "Bricolage Grotesque", system-ui, sans-serif; --font-body: "Nunito Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  color-scheme: light;
+}
+html.tx-book .tx-bg .b1 { background: radial-gradient(circle, #f0b56a, transparent 62%); }
+html.tx-book .tx-bg .b2 { background: radial-gradient(circle, #ff9d7e, transparent 60%); }
+html.tx-book .tx-bg .b3 { background: radial-gradient(circle, #b9a3ff, transparent 60%); }
+html.tx-book .tx-bg .b4 { background: radial-gradient(circle, #9fd9b9, transparent 60%); }
+/* Book keeps a reading serif only where long text is read */
+html.tx-book .passage-panel, html.tx-book .passage-text, html.tx-book .guide-body { font-family: "Lora", Georgia, serif; }
+/* the old themes' own paper/star textures and corner flourishes */
+html.tx[data-theme] body::before, html.tx[data-theme] body::after { display: none !important; content: none !important; }
+html.tx[data-theme="book"] .card::before, html.tx[data-theme="book"] .card::after,
+html.tx[data-theme="night"] .card::before, html.tx[data-theme="night"] .card::after { display: none !important; }
+html.tx .polyglot-emblem { width: 84px !important; height: 84px !important; margin: 0 auto 8px !important; display: block; animation: txPopIn .7s cubic-bezier(.3,1.6,.5,1) both, txPop 3.4s .7s ease-in-out infinite; filter: drop-shadow(0 16px 24px rgba(123, 76, 240, .4)); }
+html.tx .feedback.correct { background: linear-gradient(var(--teal-wash), var(--teal-wash)), var(--paper-raised) !important; }
+html.tx .feedback.incorrect { background: linear-gradient(var(--maroon-wash), var(--maroon-wash)), var(--paper-raised) !important; }
