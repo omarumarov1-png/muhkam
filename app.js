@@ -24,10 +24,10 @@
   // at a glance -- it carries no other meaning.
   const COURSES = [
     { id: "arabic", file: "data/courses.json", audioManifest: "data/audio-arabic/manifest.json", legacyProgressKey: "muhkam-progress-v2", label: "Arabic — العربية", native: "العربية", en: "Arabic", flag: "العربية", group: "established", accent: "gold" },
-    { id: "tajik", file: "data/courses-tajik.json", label: "Tajik — Тоҷикӣ", native: "Тоҷикӣ", en: "Tajik", flag: "Тоҷикӣ", group: "established", accent: "teal" },
-    { id: "hebrew", file: "data/courses-hebrew.json", label: "Hebrew — עברית", native: "עברית", en: "Hebrew", flag: "עברית", group: "established", accent: "indigo" },
+    { id: "tajik", file: "data/courses-tajik.json", audioManifest: "data/audio-tajik/manifest.json", label: "Tajik — Тоҷикӣ", native: "Тоҷикӣ", en: "Tajik", flag: "Тоҷикӣ", group: "established", accent: "teal" },
+    { id: "hebrew", file: "data/courses-hebrew.json", audioManifest: "data/audio-hebrew/manifest.json", label: "Hebrew — עברית", native: "עברית", en: "Hebrew", flag: "עברית", group: "established", accent: "indigo" },
     { id: "kazakh", file: "data/courses-kazakh.json", audioManifest: "data/audio-kazakh/manifest.json", label: "Kazakh — Қазақша", native: "Қазақша", en: "Kazakh", flag: "Қазақша", group: "established", accent: "sage" },
-    { id: "chinese", file: "data/courses-chinese.json", label: "Chinese (Pinyin) — Zhōngwén", native: "Zhōngwén", en: "Chinese (Pinyin)", flag: "Zhōngwén", group: "established", accent: "rust" },
+    { id: "chinese", file: "data/courses-chinese.json", audioManifest: "data/audio-chinese/manifest.json", label: "Chinese (Pinyin) — Zhōngwén", native: "Zhōngwén", en: "Chinese (Pinyin)", flag: "Zhōngwén", group: "established", accent: "rust" },
     { id: "uzbek", file: "data/courses-uzbek.json", audioManifest: "data/audio-uzbek/manifest.json", label: "Uzbek — Oʻzbekcha", native: "Oʻzbekcha", en: "Uzbek", flag: "Oʻzbekcha", group: "underserved", accent: "gold" },
     { id: "chechen", file: "data/courses-chechen.json", audioManifest: "data/audio-chechen/manifest.json", label: "Chechen — Нохчийн", native: "Нохчийн", en: "Chechen", flag: "Нохчийн", group: "underserved", accent: "maroon" },
     { id: "avar", file: "data/courses-avar.json", audioManifest: "data/audio-avar/manifest.json", label: "Avar — МагӀарул мацӏ", native: "МагӀарул мацӏ", en: "Avar", flag: "МагӀарул мацӏ", group: "underserved", accent: "teal" },
@@ -44,7 +44,7 @@
     { id: "french", file: "data/courses-french.json", audioManifest: "data/audio-french/manifest.json", label: "French — Français", native: "Français", en: "French", flag: "Français", group: "world", accent: "indigo" },
     { id: "german", file: "data/courses-german.json", audioManifest: "data/audio-german/manifest.json", label: "German — Deutsch", native: "Deutsch", en: "German", flag: "Deutsch", group: "world", accent: "rust" },
     { id: "greek", file: "data/courses-greek.json", audioManifest: "data/audio-greek/manifest.json", label: "Greek — Ελληνικά", native: "Ελληνικά", en: "Greek", flag: "Ελληνικά", group: "world", accent: "indigo" },
-    { id: "turkish", file: "data/courses-turkish.json", label: "Turkish — Türkçe", native: "Türkçe", en: "Turkish", flag: "Türkçe", group: "world", accent: "teal" },
+    { id: "turkish", file: "data/courses-turkish.json", audioManifest: "data/audio-turkish/manifest.json", label: "Turkish — Türkçe", native: "Türkçe", en: "Turkish", flag: "Türkçe", group: "world", accent: "teal" },
     // Georgian: bundled Microsoft neural audio (Eka/Giorgi) -- no Apple/on-device Georgian voice exists. "underserved": mainstream apps don't teach it.
     { id: "georgian", file: "data/courses-georgian.json", audioManifest: "data/audio-georgian/manifest.json", label: "Georgian — ქართული", native: "ქართული", en: "Georgian", flag: "ქართული", group: "underserved", accent: "rust" },
     { id: "tatar", file: "data/courses-tatar.json", audioManifest: "data/audio-tatar/manifest.json", label: "Tatar — Татарча", native: "Татарча", en: "Tatar", flag: "Татарча", group: "underserved", accent: "sage" },
@@ -199,12 +199,21 @@
   let wordOrderOn = true;
   try { wordOrderOn = localStorage.getItem(WORD_ORDER_KEY) !== "off"; } catch (e) { /* storage blocked -- default on */ }
   function isWordOrderExercise(ex) { return !!ex && WORD_ORDER_TYPES.includes(ex.type); }
-  function exerciseAllowed(ex) { return wordOrderOn || !isWordOrderExercise(ex); }
+  // Listening items are only served when they can actually be heard: a
+  // bundled recording, or a device voice for the language. A course with no
+  // TTS anywhere (Kabardian) would otherwise show unplayable "listen" cards.
+  function canHear(ex) {
+    if (!ex || (ex.type !== "listening" && ex.type !== "listening-tap")) return true;
+    if (typeof manifestEntry !== "function") return true;
+    const t = (course && course.lang === "zh" && ex.nativeHanzi) || ex.native;
+    return !!(manifestEntry(t) || _preferredVoiceTarget);
+  }
+  function exerciseAllowed(ex) { return (wordOrderOn || !isWordOrderExercise(ex)) && canHear(ex); }
   // Practice / mistakes-review pools: strictly drop word-order items while
   // the toggle is off (they stay in missedBank / srs untouched and come
   // back as soon as it's switched on again).
   function withoutWordOrder(items, getEx) {
-    return wordOrderOn ? items : items.filter(it => exerciseAllowed(getEx(it)));
+    return items.filter(it => exerciseAllowed(getEx(it)));
   }
   // Lessons: same filter, but if it would leave nothing, the full lesson is
   // kept -- an empty lesson can't be completed (and silently auto-completing
@@ -479,85 +488,116 @@
   // bundled .m4a playback (Urdu/Dari/Uzbek etc., no browser voice) or real
   // speechSynthesis (languages with one) — since a passage can switch
   // between the two paragraph-to-paragraph depending on what's available.
-  function stopPassageAudio() {
-    window.speechSynthesis.cancel();
-    if (_currentBundledAudio) { _currentBundledAudio.pause(); _currentBundledAudio = null; }
+  // ONE shared <audio> element for every bundled recording. iOS Safari (and
+  // the installed PWA) only lets an element play outside a fresh tap once that
+  // SAME element has been played inside a tap; a new Audio() per sentence
+  // therefore went silent as soon as playback was chained (reading passages,
+  // "you, then the speaker", replay after a timer). The first tap anywhere
+  // plays a 0.1 s silent clip on it, after which it may play at any time.
+  const _player = new Audio();
+  const _recPlayer = new Audio(); // the learner's own recording ("you, then the speaker")
+  _player.preload = "auto";
+  const SILENT_CLIP = "data:audio/mpeg;base64,SUQzBAAAAAAAI1RTU0UAAAAPAAADTGF2ZjYyLjEyLjEwMgAAAAAAAAAAAAAA//NwwAAAAAAAAAAAAEluZm8AAAAPAAAABgAAAykAWlpaWlpaWlpaWlpaWlpaWnt7e3t7e3t7e3t7e3t7e3t7nJycnJycnJycnJycnJycnL29vb29vb29vb29vb29vb293t7e3t7e3t7e3t7e3t7e3t7/////////////////////AAAAAExhdmM2Mi4yOAAAAAAAAAAAAAAAACQCowAAAAAAAAMpEpf5vwAAAAAAAAAAAAAAAAD/80DEAAAAA0gAAAAATEFNRTQuMFVVVVVVVVVVVVVVVUxBTUU0LjBVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVf/zQsRbAAADSAAAAABVVVVVVVVVVVVVVVVVVVVVVVVVVUxBTUU0LjBVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVf/zQMSkAAADSAAAAABVVVVVVVVVVVVVVVVVVVVVVVVVTEFNRTQuMFVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVV//NCxKMAAANIAAAAAFVVVVVVVVVVVVVVVVVVVVVVVVVVTEFNRTQuMFVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVV//NAxKQAAANIAAAAAFVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVX/80LEowAAA0gAAAAAVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVU=";
+  let _playerUnlocked = false, _playSeq = 0, _playWatchdog = null;
+  function unlockPlayer() {
+    if (_playerUnlocked || _currentBundledAudio) return;
+    _playerUnlocked = true;
+    try {
+      _player.src = SILENT_CLIP;
+      const p = _player.play();
+      if (p && p.catch) p.catch(() => { _playerUnlocked = false; });
+    } catch (e) { _playerUnlocked = false; }
   }
-  function playBundledAudio(entry, onEnd, onError) {
-    if (_currentBundledAudio) { _currentBundledAudio.pause(); _currentBundledAudio = null; }
-    // Directory derived from the ACTIVE course's own audioManifest path
-    // (e.g. "data/audio-avar/manifest.json" -> "data/audio-avar/"), not
-    // hardcoded to Uzbek -- this used to always point at data/audio-uzbek/
-    // regardless of which course was active, so Avar's real bundled audio
-    // (data/audio-avar/, a separate set of files) silently 404'd every
-    // time and was never actually heard.
+  document.addEventListener("pointerdown", unlockPlayer, { passive: true });
+  document.addEventListener("keydown", unlockPlayer, { passive: true });
+  // Manifest lookups tolerate invisible differences (NFC/NFD, doubled or
+  // non-breaking spaces, stray edge whitespace) between the text on screen
+  // and the text the recording was made for.
+  const normSpeech = t => String(t || "").normalize("NFC").replace(/[\s ​]+/g, " ").trim();
+  let _normManifest = new Map();
+  function setAudioManifest(m) {
+    audioManifest = m || {};
+    _normManifest = new Map();
+    for (const k of Object.keys(audioManifest)) _normManifest.set(normSpeech(k), manifestEntry(k));
+  }
+  function manifestEntry(text) {
+    if (!text) return null;
+    return audioManifest[text] || _normManifest.get(normSpeech(text)) || null;
+  }
+  function stopBundledAudio() {
+    _playSeq++;
+    clearTimeout(_playWatchdog);
+    if (_currentBundledAudio) { try { _currentBundledAudio.pause(); } catch (e) {} _currentBundledAudio = null; }
+  }
+  // Stops whichever audio source a reading passage happens to be using.
+  function stopPassageAudio() {
+    if ("speechSynthesis" in window) window.speechSynthesis.cancel();
+    stopBundledAudio();
+  }
+  // Plays one bundled recording. onEnd ALWAYS fires exactly once (ended,
+  // failed, or stalled -- a watchdog sized to the clip's own length), so a
+  // lesson can never hang waiting for audio; it never fires for a clip that
+  // was interrupted by a newer one or stopped on purpose.
+  function playBundledAudio(entry, onEnd, onError, speed) {
+    stopBundledAudio();
+    const seq = _playSeq;
     const meta = COURSES.find(c => c.id === activeCourseId);
     const dir = (meta && meta.audioManifest) ? meta.audioManifest.replace(/manifest\.json$/, "") : "data/audio-uzbek/";
-    // A downloaded blob is always preferred over a fresh network request --
-    // this is a synchronous Map lookup (no IDB round-trip in the hot path,
-    // same reasoning as Wird's cachedBlobFor), so unlike Wird there's no
-    // need to gate this on navigator.onLine: cached audio is strictly
-    // faster online too, not just an offline fallback.
+    // A downloaded (offline) copy is preferred over a network request.
     const cachedUrl = _audioBlobUrls.get(audioFileId(activeCourseId, entry.file));
     const url = cachedUrl || `${dir}${entry.file}`;
-    const audio = new Audio(url);
-    _currentBundledAudio = audio;
-    let settled = false;
-    let retried = false;
-    // A failed load fires BOTH the play() promise rejection AND the
-    // element's own 'error' event for the same failure -- same pattern
-    // (and same real-world "plays sometimes, not others" symptom) already
-    // found and fixed in Wird's playAudio(). This used to treat ANY
-    // failure identically to a real completion (settle() either way),
-    // silently -- a caller relying on onError (wireAudioStage's listening
-    // exercise, which shows a diagnostic message) never found out a
-    // bundled-audio file failed to load at all.
-    let handledThisAttempt = false;
-    const settle = () => { if (settled) return; settled = true; if (onEnd) onEnd(); };
-    function retryPlay() {
-      handledThisAttempt = false;
-      audio.load();
-      audio.play().catch(handleError);
-    }
-    function handleError() {
-      if (_currentBundledAudio !== audio || settled || handledThisAttempt) return;
-      handledThisAttempt = true;
-      if (!retried) {
+    const a = _player;
+    _currentBundledAudio = a;
+    _playerUnlocked = true;
+    let settled = false, retried = false;
+    const rate = speed || 1;
+    const done = err => {
+      if (settled || seq !== _playSeq) return;
+      settled = true;
+      clearTimeout(_playWatchdog);
+      if (_currentBundledAudio === a) _currentBundledAudio = null;
+      if (err && onError) onError(err);
+      if (onEnd) onEnd();
+    };
+    const arm = ms => { clearTimeout(_playWatchdog); _playWatchdog = setTimeout(() => done(settled ? null : (a.currentTime > 0 ? null : "bundled-audio-stalled")), ms); };
+    const start = src => {
+      a.src = src;
+      a.defaultPlaybackRate = rate;
+      a.playbackRate = rate;
+      try { a.preservesPitch = true; a.webkitPreservesPitch = true; } catch (e) {}
+      arm(12000); // loading budget; replaced by the real length once known
+      const p = a.play();
+      if (p && p.catch) p.catch(err => {
+        if (seq !== _playSeq || settled) return;
+        if (err && err.name === "AbortError") return; // superseded by a newer clip
+        if (err && err.name === "NotAllowedError") { done("blocked"); return; }
+        fail();
+      });
+    };
+    function fail() {
+      if (seq !== _playSeq || settled) return;
+      if (!retried) { // one immediate retry, bypassing any bad cached copy
         retried = true;
-        setTimeout(() => { if (_currentBundledAudio === audio && !settled) retryPlay(); }, 500);
+        start(cachedUrl ? `${dir}${entry.file}` : `${url}${url.includes("?") ? "&" : "?"}r=${Date.now()}`);
         return;
       }
-      settled = true;
-      // Always call BOTH, matching speak()'s speechSynthesis path (u.onerror
-      // there calls onError then unconditionally onEnd too) -- a caller
-      // that passes both (as the reading-passage listener now does, to
-      // advance to the next paragraph even after a failure) used to get
-      // silently stuck forever on a bundled-audio error, since only one of
-      // the two ever fired here.
-      if (onError) onError("bundled-audio-failed");
-      if (onEnd) onEnd();
+      done("bundled-audio-failed");
     }
-    audio.addEventListener("ended", settle, { once: true });
-    audio.addEventListener("error", handleError);
-    audio.play().catch(handleError);
+    a.onended = () => done();
+    a.onerror = () => fail();
+    a.onloadedmetadata = () => { if (seq === _playSeq && isFinite(a.duration) && a.duration > 0) arm(a.duration * 1000 / rate + 3000); };
+    start(url);
   }
   function speak(text, voice, onEnd, rate, onError) {
     if (!soundEnabled) { if (onEnd) onEnd(); return; }
-    // Only the normal rate has a bundled recording -- slow replay falls
-    // through to speechSynthesis (silently doing nothing if there's no
-    // voice either, same as before bundled audio existed).
-    // Slow replay of a bundled recording: same file, played at 0.75x with pitch kept.
-    if (rate && rate !== SPEECH_RATE && audioManifest[text] && !voice) {
-      playBundledAudio(audioManifest[text], onEnd, onError);
-      if (_currentBundledAudio) { _currentBundledAudio.preservesPitch = true; _currentBundledAudio.playbackRate = 0.75; }
-      return;
-    }
-    const bundled = (!rate || rate === SPEECH_RATE) && audioManifest[text];
+    // A bundled recording always wins over the device voice, at any speed:
+    // slow replay is the same file at 0.75x with the pitch kept.
+    const bundled = manifestEntry(text);
     if (bundled) {
       if (window.speechSynthesis && (window.speechSynthesis.speaking || window.speechSynthesis.pending)) {
         window.speechSynthesis.cancel();
       }
-      playBundledAudio(bundled, onEnd, onError);
+      playBundledAudio(bundled, onEnd, onError, rate && rate !== SPEECH_RATE ? 0.75 : 1);
       return;
     }
     if (!("speechSynthesis" in window) || !voice) { if (onEnd) onEnd(); return; }
@@ -611,11 +651,13 @@
     // before this particular device finished loading its voice list.
     if (!_preferredVoiceEn && !_preferredVoiceTarget && !_preferredVoiceFa) refreshVoices();
     if (isEnglish) return _preferredVoiceEn ? { text, voice: _preferredVoiceEn } : null;
+    // bundled recording first: same voice on every device, works with no installed voice
+    if (manifestEntry(text)) return { text, voice: null };
     if (_preferredVoiceTarget) return { text, voice: _preferredVoiceTarget };
     // No browser voice for this target language -- bundled audio (Uzbek)
     // still counts as speakable even with voice: null, since speak() checks
     // the manifest before it ever looks at the voice argument.
-    if (audioManifest[text]) return { text, voice: null };
+    if (manifestEntry(text)) return { text, voice: null };
     if (ex && ex.farsi && _preferredVoiceFa) return { text: ex.farsi, voice: _preferredVoiceFa };
     return null;
   }
@@ -1245,7 +1287,7 @@
     }
     course = data.course;
     course.id = meta.id;
-    audioManifest = manifestJson;
+    setAudioManifest(manifestJson);
     warmCourseAudioFromIdb(courseId).catch(() => {});
     _voicePollAttempts = 0;
     pollVoicesUntilFound();
@@ -1739,7 +1781,7 @@
       return;
     }
     list.setAttribute("dir", course.dir);
-    const withAudio = new Set(progress.wordHoard.filter(w => audioManifest[w]));
+    const withAudio = new Set(progress.wordHoard.filter(w => manifestEntry(w)));
     list.innerHTML = `<p class="hoard-count" dir="ltr"><b>${progress.wordHoard.length}</b> words · tap one to hear it and see it in use</p>` + progress.wordHoard.slice().reverse()
       .map((w, i) => `<button class="hoard-word tap-word ${withAudio.has(w) ? "has-audio" : ""}" style="--d:${Math.min(i, 40) * 18}ms" dir="${course.dir}" lang="${course.lang}">${w}</button>`).join("");
   }
@@ -2056,8 +2098,11 @@
       clearTimeout(auto); _rec = null; stream.getTracks().forEach(tr => tr.stop());
       btn.classList.remove("rec"); btn.querySelector("span").textContent = "Say it again";
       const url = URL.createObjectURL(new Blob(chunks, { type: mr.mimeType || "audio/webm" }));
-      const a = new Audio(url);
-      a.onended = () => { URL.revokeObjectURL(url); setTimeout(() => { const sp = resolveSpeech(false, native, null); if (sp) speak(sp.text, sp.voice); }, 350); };
+      // one reused element (Android Chrome caps live media players per page;
+      // a fresh Audio() per take eventually silenced the whole app)
+      const a = _recPlayer;
+      a.onended = () => { a.removeAttribute("src"); a.load(); URL.revokeObjectURL(url); setTimeout(() => { const sp = resolveSpeech(false, native, null); if (sp) speak(sp.text, sp.voice); }, 350); };
+      a.src = url;
       a.play().catch(() => {});
       const cmp = document.getElementById("shadowNote"); if (cmp) cmp.textContent = "You, then the speaker. Compare the rhythm and sounds.";
     };
@@ -2183,7 +2228,7 @@
     tip.style.top = (window.scrollY + r.bottom + 8) + "px";
     el.classList.add("tapped");
     const sp = resolveSpeech(false, el.textContent.trim(), null);
-    if (sp && audioManifest[sp.text]) speak(sp.text, sp.voice);
+    if (sp && manifestEntry(sp.text)) speak(sp.text, sp.voice);
     setTimeout(() => {
       const off = e => { if (!tip.contains(e.target) && e.target !== el) { tip.remove(); el.classList.remove("tapped"); document.removeEventListener("pointerdown", off, true); } };
       document.addEventListener("pointerdown", off, true);
@@ -2281,7 +2326,7 @@
     const qs = shuffled(pick).slice(0, 3).map((line, qi) => {
       const wrong = shuffled(pool.filter(o => o.en !== line.en)).slice(0, 3).map(o => o.en);
       const options = shuffled([line.en, ...wrong]);
-      return { line, options, answer: options.indexOf(line.en), listen: qi === 1 && !!audioManifest[line.native] };
+      return { line, options, answer: options.indexOf(line.en), listen: qi === 1 && !!manifestEntry(line.native) };
     });
     return { lines: pick, qs };
   }
@@ -3913,7 +3958,7 @@
       // One last synchronous re-scan in case the background poll gave up
       // before this particular device finished loading its voice list.
       if (!_preferredVoiceTarget) refreshVoices();
-      const hasAnyAudio = paragraphs.some(p => _preferredVoiceTarget || audioManifest[textFor(p)]);
+      const hasAnyAudio = paragraphs.some(p => _preferredVoiceTarget || manifestEntry(textFor(p)));
       if (!hasAnyAudio) { showAudioDiag(diagEl, "no-voice"); return; }
       if (!soundEnabled) return;
       if (diagEl) diagEl.classList.add("hidden");
@@ -3978,7 +4023,7 @@
   // Before a new lesson's exercises: meet each new sentence once, with audio.
   function renderIntroCard() {
     const pr = session.intro[session.introIdx];
-    const hasAudio = !!audioManifest[pr.native] || !!resolveSpeech(false, pr.native, null);
+    const hasAudio = !!manifestEntry(pr.native) || !!resolveSpeech(false, pr.native, null);
     const listenFirst = featureOn("listenFirst") && hasAudio && !session.introRevealed;
     const canRec = featureOn("shadow") && hasAudio && !!(navigator.mediaDevices && window.MediaRecorder);
     renderLessonChrome(`
@@ -4314,7 +4359,7 @@
       // Bundled audio (Uzbek) is speakable even with no browser voice at
       // all -- speak() checks the manifest before it ever looks at the
       // voice argument, so only bail out here if neither exists.
-      if (!_preferredVoiceTarget && !audioManifest[text]) { showAudioDiag(diagEl, "no-voice"); return; }
+      if (!_preferredVoiceTarget && !manifestEntry(text)) { showAudioDiag(diagEl, "no-voice"); return; }
       if (diagEl) diagEl.classList.add("hidden");
       stage.classList.add("playing");
       speak(text, _preferredVoiceTarget, () => stage.classList.remove("playing"), rate,
