@@ -3,37 +3,37 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-<title>Polyglot — Every language, one mosaic</title>
+<title>Polyglot: one app for every language</title>
 <link rel="manifest" href="manifest.json?v=3" />
-<meta name="theme-color" media="(prefers-color-scheme: light)" content="#f6efe1" />
-<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0d1925" />
+<meta name="theme-color" content="#f3f5f9" />
+<script>/* theme before first paint; keep in step with savedTheme() in app.js */try{var t=localStorage.getItem("muhkam-theme");document.documentElement.setAttribute("data-theme",t==="book"||t==="light"?"light":t==="night"||t==="dark"?"dark":matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")}catch(e){document.documentElement.setAttribute("data-theme","light")}document.documentElement.classList.add("gx")</script>
 <!-- iOS: makes "Add to Home Screen" launch full-screen and standalone
      instead of opening inside a bare Safari tab. -->
 <meta name="apple-mobile-web-app-capable" content="yes" />
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
 <meta name="apple-mobile-web-app-title" content="Polyglot" />
-<link rel="apple-touch-icon" href="icons/apple-touch-icon-180.png?v=3" />
-<link rel="icon" href="icons/favicon-32.png?v=3" sizes="32x32" type="image/png" />
+<link rel="apple-touch-icon" href="icons/apple-touch-icon-180.png?v=4" />
+<link rel="icon" href="icons/favicon-32.png?v=4" sizes="32x32" type="image/png" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Amiri:ital,wght@0,400;0,700;1,400&family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..600&family=Nunito:wght@600;700;800;900&family=Nunito+Sans:opsz,wght@6..12,400..800&family=Inter:wght@400;500;600;700&family=Lora:ital,wght@0,400;0,500;0,600;1,400&family=Frank+Ruhl+Libre:wght@400;500;700&family=Noto+Sans+Hebrew:wght@400;500;700&family=Noto+Naskh+Arabic:wght@400;600&family=Noto+Sans+Arabic:wght@400;600&family=Vazirmatn:wght@400;600&family=Noto+Nastaliq+Urdu:wght@400;600&family=Noto+Sans:wght@400;600&family=Noto+Sans+Georgian:wght@400;600&display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="style.css?v=1790003100" />
-<link rel="stylesheet" href="tessera.css?v=4" />
+<link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Lora:ital,wght@0,400;0,500;0,600;1,400&family=Frank+Ruhl+Libre:wght@400;500;700&family=Noto+Sans+Hebrew:wght@400;500;700&family=Noto+Naskh+Arabic:wght@400;600&family=Noto+Sans+Arabic:wght@400;600&family=Vazirmatn:wght@400;600&family=Noto+Nastaliq+Urdu:wght@400;600&family=Noto+Sans:wght@400;600&family=Noto+Sans+Georgian:wght@400;600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="style.css?v=1798200000" />
+<link rel="stylesheet" href="glass.css?v=1" />
 </head>
 <body>
 
-<div class="app-loading" id="appLoading"><div class="app-loading-mark"><i></i><i></i><i></i><i></i></div></div>
+<div class="app-loading" id="appLoading"><div class="app-loading-mark"><svg viewBox="12.69 6 82.62 82.62" width="64" height="64" aria-hidden="true"><path d="M22 38A32 32 0 1 1 54 70A32 32 0 0 0 25.41 87.63A1.8 1.8 0 0 1 22 86.82ZM41.5 38a12.5 12.5 0 1 0 25 0a12.5 12.5 0 1 0-25 0Z" fill="currentColor" fill-rule="evenodd"/></svg></div></div>
 
 <div class="auth-gate hidden" id="authGate">
   <div class="auth-mosaic" aria-hidden="true"><img src="img/photo/course-spanish.webp" alt="" decoding="async" style="--i:0"><img src="img/photo/land-2.webp" alt="" decoding="async" style="--i:1"><img src="img/photo/course-greek.webp" alt="" decoding="async" style="--i:2"><img src="img/photo/land-8.webp" alt="" decoding="async" style="--i:3"><img src="img/photo/course-georgian.webp" alt="" decoding="async" style="--i:4"><img src="img/photo/land-5.webp" alt="" decoding="async" style="--i:5"><img src="img/photo/course-turkish.webp" alt="" decoding="async" style="--i:6"><img src="img/photo/land-14.webp" alt="" decoding="async" style="--i:7"><img src="img/photo/course-chinese.webp" alt="" decoding="async" style="--i:8"><img src="img/photo/land-11.webp" alt="" decoding="async" style="--i:9"><img src="img/photo/course-french.webp" alt="" decoding="async" style="--i:10"><img src="img/photo/land-9.webp" alt="" decoding="async" style="--i:11"><img src="img/photo/course-hebrew.webp" alt="" decoding="async" style="--i:12"><img src="img/photo/land-1.webp" alt="" decoding="async" style="--i:13"><img src="img/photo/course-uzbek.webp" alt="" decoding="async" style="--i:14"><img src="img/photo/land-15.webp" alt="" decoding="async" style="--i:15"></div>
   <div class="auth-card">
-    <svg class="auth-emblem tessera-emblem polyglot-emblem" viewBox="0 0 64 64" aria-hidden="true">  <defs>    <linearGradient id="pgA" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3b3fd8"/><stop offset=".6" stop-color="#7b4cf0"/><stop offset="1" stop-color="#ff4f8b"/></linearGradient>  </defs>  <path d="M30 6h20a10 10 0 0 1 10 10v14a10 10 0 0 1-10 10h-1v8l-9-8H30a10 10 0 0 1-10-10V16A10 10 0 0 1 30 6z" fill="#ff6a45"/>  <path d="M14 18h22a10 10 0 0 1 10 10v16a10 10 0 0 1-10 10H21l-11 8v-9.2A10 10 0 0 1 4 44V28a10 10 0 0 1 10-10z" fill="url(#pgA)"/>  <path d="M18.5 27.5h8.2c5 0 8.3 3 8.3 7.4s-3.3 7.4-8.3 7.4h-3.4v6.2h-4.8z M23.3 31.6v6.6h3.2c2.3 0 3.6-1.2 3.6-3.3s-1.3-3.3-3.6-3.3z" fill="#fff" fill-rule="evenodd"/>  <circle cx="41" cy="14.5" r="2.3" fill="#fff" opacity=".75"/><circle cx="48" cy="14.5" r="2.3" fill="#fff" opacity=".88"/><circle cx="55" cy="14.5" r="2.3" fill="#fff"/></svg>
+    <svg class="auth-emblem logo-emblem" viewBox="12.69 6 82.62 82.62" width="76" height="76" aria-hidden="true"><path d="M22 38A32 32 0 1 1 54 70A32 32 0 0 0 25.41 87.63A1.8 1.8 0 0 1 22 86.82ZM41.5 38a12.5 12.5 0 1 0 25 0a12.5 12.5 0 1 0-25 0Z" fill="currentColor" fill-rule="evenodd"/></svg>
     <div class="auth-brand">
       <span class="brand-mark" aria-hidden="true">
-        <svg viewBox="0 0 64 64" width="36" height="36">  <defs>    <linearGradient id="pg1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3b3fd8"/><stop offset=".6" stop-color="#7b4cf0"/><stop offset="1" stop-color="#ff4f8b"/></linearGradient>  </defs>  <path d="M30 6h20a10 10 0 0 1 10 10v14a10 10 0 0 1-10 10h-1v8l-9-8H30a10 10 0 0 1-10-10V16A10 10 0 0 1 30 6z" fill="#ff6a45"/>  <path d="M14 18h22a10 10 0 0 1 10 10v16a10 10 0 0 1-10 10H21l-11 8v-9.2A10 10 0 0 1 4 44V28a10 10 0 0 1 10-10z" fill="url(#pg1)"/>  <path d="M18.5 27.5h8.2c5 0 8.3 3 8.3 7.4s-3.3 7.4-8.3 7.4h-3.4v6.2h-4.8z M23.3 31.6v6.6h3.2c2.3 0 3.6-1.2 3.6-3.3s-1.3-3.3-3.6-3.3z" fill="#fff" fill-rule="evenodd"/>  <circle cx="41" cy="14.5" r="2.3" fill="#fff" opacity=".75"/><circle cx="48" cy="14.5" r="2.3" fill="#fff" opacity=".88"/><circle cx="55" cy="14.5" r="2.3" fill="#fff"/></svg>
+        <svg viewBox="12.69 6 82.62 82.62" width="36" height="36" aria-hidden="true"><path d="M22 38A32 32 0 1 1 54 70A32 32 0 0 0 25.41 87.63A1.8 1.8 0 0 1 22 86.82ZM41.5 38a12.5 12.5 0 1 0 25 0a12.5 12.5 0 1 0-25 0Z" fill="currentColor" fill-rule="evenodd"/></svg>
       </span>
       <span class="brand-name">Polyglot</span>
-      <span class="brand-tag" aria-hidden="true">every language, one mosaic</span>
+      <span class="brand-tag" aria-hidden="true">One app for every language</span>
     </div>
     <h2 class="auth-title">Sign in to continue</h2>
     <p class="auth-sub">Your progress is saved to your account and synced across every device you use.</p>
@@ -58,13 +58,13 @@
 <div class="auth-gate hidden" id="pendingGate">
   <div class="auth-mosaic" aria-hidden="true"><img src="img/photo/course-spanish.webp" alt="" decoding="async" style="--i:0"><img src="img/photo/land-2.webp" alt="" decoding="async" style="--i:1"><img src="img/photo/course-greek.webp" alt="" decoding="async" style="--i:2"><img src="img/photo/land-8.webp" alt="" decoding="async" style="--i:3"><img src="img/photo/course-georgian.webp" alt="" decoding="async" style="--i:4"><img src="img/photo/land-5.webp" alt="" decoding="async" style="--i:5"><img src="img/photo/course-turkish.webp" alt="" decoding="async" style="--i:6"><img src="img/photo/land-14.webp" alt="" decoding="async" style="--i:7"><img src="img/photo/course-chinese.webp" alt="" decoding="async" style="--i:8"><img src="img/photo/land-11.webp" alt="" decoding="async" style="--i:9"><img src="img/photo/course-french.webp" alt="" decoding="async" style="--i:10"><img src="img/photo/land-9.webp" alt="" decoding="async" style="--i:11"><img src="img/photo/course-hebrew.webp" alt="" decoding="async" style="--i:12"><img src="img/photo/land-1.webp" alt="" decoding="async" style="--i:13"><img src="img/photo/course-uzbek.webp" alt="" decoding="async" style="--i:14"><img src="img/photo/land-15.webp" alt="" decoding="async" style="--i:15"></div>
   <div class="auth-card">
-    <svg class="auth-emblem tessera-emblem" viewBox="0 0 120 120" aria-hidden="true"><g class="te-tiles"><rect class="te t1" x="14" y="14" width="42" height="42" rx="12" fill="#2f3c9e"/><circle class="te t2" cx="85" cy="35" r="21" fill="#e2683c"/><rect class="te t3" x="14" y="64" width="42" height="42" rx="12" fill="#11867a"/><rect class="te t4" x="70" y="70" width="30" height="30" rx="7" fill="#e9a823" transform="rotate(45 85 85)"/></g></svg>
+    <svg class="auth-emblem logo-emblem" viewBox="12.69 6 82.62 82.62" width="76" height="76" aria-hidden="true"><path d="M22 38A32 32 0 1 1 54 70A32 32 0 0 0 25.41 87.63A1.8 1.8 0 0 1 22 86.82ZM41.5 38a12.5 12.5 0 1 0 25 0a12.5 12.5 0 1 0-25 0Z" fill="currentColor" fill-rule="evenodd"/></svg>
     <div class="auth-brand">
       <span class="brand-mark" aria-hidden="true">
-        <svg viewBox="0 0 64 64" width="36" height="36">  <defs>    <linearGradient id="pg2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3b3fd8"/><stop offset=".6" stop-color="#7b4cf0"/><stop offset="1" stop-color="#ff4f8b"/></linearGradient>  </defs>  <path d="M30 6h20a10 10 0 0 1 10 10v14a10 10 0 0 1-10 10h-1v8l-9-8H30a10 10 0 0 1-10-10V16A10 10 0 0 1 30 6z" fill="#ff6a45"/>  <path d="M14 18h22a10 10 0 0 1 10 10v16a10 10 0 0 1-10 10H21l-11 8v-9.2A10 10 0 0 1 4 44V28a10 10 0 0 1 10-10z" fill="url(#pg2)"/>  <path d="M18.5 27.5h8.2c5 0 8.3 3 8.3 7.4s-3.3 7.4-8.3 7.4h-3.4v6.2h-4.8z M23.3 31.6v6.6h3.2c2.3 0 3.6-1.2 3.6-3.3s-1.3-3.3-3.6-3.3z" fill="#fff" fill-rule="evenodd"/>  <circle cx="41" cy="14.5" r="2.3" fill="#fff" opacity=".75"/><circle cx="48" cy="14.5" r="2.3" fill="#fff" opacity=".88"/><circle cx="55" cy="14.5" r="2.3" fill="#fff"/></svg>
+        <svg viewBox="12.69 6 82.62 82.62" width="36" height="36" aria-hidden="true"><path d="M22 38A32 32 0 1 1 54 70A32 32 0 0 0 25.41 87.63A1.8 1.8 0 0 1 22 86.82ZM41.5 38a12.5 12.5 0 1 0 25 0a12.5 12.5 0 1 0-25 0Z" fill="currentColor" fill-rule="evenodd"/></svg>
       </span>
       <span class="brand-name">Polyglot</span>
-      <span class="brand-tag" aria-hidden="true">every language, one mosaic</span>
+      <span class="brand-tag" aria-hidden="true">One app for every language</span>
     </div>
     <h2 class="auth-title">Waiting for approval</h2>
     <p class="auth-sub">Signed in as <strong id="pendingEmail"></strong>. The app owner needs to approve your account before you can use it — check back soon.</p>
@@ -76,14 +76,14 @@
   <header class="topbar">
     <div class="brand">
       <span class="brand-mark" aria-hidden="true">
-        <svg viewBox="0 0 64 64" width="36" height="36">  <defs>    <linearGradient id="pg3" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3b3fd8"/><stop offset=".6" stop-color="#7b4cf0"/><stop offset="1" stop-color="#ff4f8b"/></linearGradient>  </defs>  <path d="M30 6h20a10 10 0 0 1 10 10v14a10 10 0 0 1-10 10h-1v8l-9-8H30a10 10 0 0 1-10-10V16A10 10 0 0 1 30 6z" fill="#ff6a45"/>  <path d="M14 18h22a10 10 0 0 1 10 10v16a10 10 0 0 1-10 10H21l-11 8v-9.2A10 10 0 0 1 4 44V28a10 10 0 0 1 10-10z" fill="url(#pg3)"/>  <path d="M18.5 27.5h8.2c5 0 8.3 3 8.3 7.4s-3.3 7.4-8.3 7.4h-3.4v6.2h-4.8z M23.3 31.6v6.6h3.2c2.3 0 3.6-1.2 3.6-3.3s-1.3-3.3-3.6-3.3z" fill="#fff" fill-rule="evenodd"/>  <circle cx="41" cy="14.5" r="2.3" fill="#fff" opacity=".75"/><circle cx="48" cy="14.5" r="2.3" fill="#fff" opacity=".88"/><circle cx="55" cy="14.5" r="2.3" fill="#fff"/></svg>
+        <svg viewBox="12.69 6 82.62 82.62" width="36" height="36" aria-hidden="true"><path d="M22 38A32 32 0 1 1 54 70A32 32 0 0 0 25.41 87.63A1.8 1.8 0 0 1 22 86.82ZM41.5 38a12.5 12.5 0 1 0 25 0a12.5 12.5 0 1 0-25 0Z" fill="currentColor" fill-rule="evenodd"/></svg>
       </span>
       <span class="brand-name">Polyglot</span>
-      <span class="brand-tag" aria-hidden="true">every language, one mosaic</span>
+      <span class="brand-tag" aria-hidden="true">One app for every language</span>
     </div>
     <div class="stats" id="topStats">
       <div class="stat stat-streak" title="Day streak">
-        <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M12 1.2v2.2" stroke="var(--gold)" stroke-width="1.4" stroke-linecap="round"/><path d="M8.2 7.2C8.6 4.6 10.2 3.4 12 3.4s3.4 1.2 3.8 3.8z" fill="var(--gold)"/><path d="M7.6 7.4h8.8l1.4 4.4-1.4 6H7.6l-1.4-6z" fill="var(--gold-wash)" stroke="var(--gold)" stroke-width="1.4" stroke-linejoin="round"/><path class="lamp-flame" d="M12 9.4c1.5 1.7 2 2.8 2 3.9a2 2 0 01-4 0c0-1.1.5-2.2 2-3.9z" fill="var(--maroon)"/><path d="M9 17.8h6l-.9 2.6H9.9z" fill="var(--gold)"/><path d="M10.6 22.2h2.8" stroke="var(--gold)" stroke-width="1.4" stroke-linecap="round"/></svg>
+        <svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><path d="M12 2c1 3-2.5 4-2.5 7a2.5 2.5 0 005 0c0-1.2-.6-2-1-2.8 2.3 1 4 3.4 4 6.3a5.5 5.5 0 01-11 0C6.5 8 9 5.5 12 2z" fill="currentColor"/></svg>
         <span id="streakCount">0</span>
       </div>
       <div class="stat stat-xp" title="Total experience">
@@ -119,11 +119,9 @@
             <svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><path d="M3 5h11M8.5 3v2.3C8.2 9 6 12.3 3 14.3M6 9.5c1 2 3.6 4.3 6.5 5.3" fill="none" stroke="var(--gold)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M13 21l3.8-9 3.8 9M14.3 18h5" fill="none" stroke="var(--gold)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
             <span class="course-toggle-label" id="courseToggleLabel">العربية</span>
           </button>
-          <button class="theme-toggle" id="themeToggle" title="Switch between light, dark, book and night" aria-label="Cycle theme">
+          <button class="theme-toggle" id="themeToggle" title="Switch between Day and Night" aria-label="Switch between Day and Night">
             <svg class="icon-sun" viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><circle cx="12" cy="12" r="4.5" fill="none" stroke="var(--gold)" stroke-width="1.6"/><path d="M12 2v2.5M12 19.5V22M4.2 4.2l1.8 1.8M18 18l1.8 1.8M2 12h2.5M19.5 12H22M4.2 19.8L6 18M18 6l1.8-1.8" stroke="var(--gold)" stroke-width="1.6" stroke-linecap="round"/></svg>
             <svg class="icon-moon" viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 1 1 9.5 4a7 7 0 0 0 10.5 10.5z" fill="none" stroke="var(--gold)" stroke-width="1.6" stroke-linejoin="round"/></svg>
-            <svg class="icon-book" viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><path d="M12 5.5c-1.6-1.2-3.8-1.8-6.5-1.8v13.6c2.7 0 4.9.6 6.5 1.8m0-13.6c1.6-1.2 3.8-1.8 6.5-1.8v13.6c-2.7 0-4.9.6-6.5 1.8m0-13.6v13.6" fill="none" stroke="var(--gold)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/></svg>
-            <svg class="icon-night" viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 1 1 9.5 4a7 7 0 0 0 10.5 10.5z" fill="var(--gold)"/><path d="M18.3 4.8l.55 1.35 1.35.55-1.35.55-.55 1.35-.55-1.35-1.35-.55 1.35-.55z" fill="var(--gold)"/></svg>
             <span class="menu-label">Theme</span>
           </button>
           <button class="sound-toggle" id="soundToggle" title="Mute or unmute sound effects" aria-label="Toggle sound effects">
@@ -223,9 +221,9 @@
   <button type="button" id="updateBannerBtn">Refresh</button>
 </div>
 
-<script src="tessera-fx.js?v=3"></script>
+<script src="glass-fx.js?v=1"></script>
 <script src="firebase-config.js?v=1"></script>
-<script src="app.js?v=1798149240"></script>
+<script src="app.js?v=1798200000"></script>
 <script src="auth.js?v=10"></script>
 <script>
   // sw.js is now network-first for the app shell (see its own comments for

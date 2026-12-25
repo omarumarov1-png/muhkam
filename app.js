@@ -97,24 +97,27 @@
   const courseModal = document.getElementById("courseModal");
 
   // ---------- theme ----------
-  const THEME_CYCLE = ["light", "dark", "book", "night"];
-  function initTheme() {
-    const stored = localStorage.getItem(THEME_KEY);
-    if (THEME_CYCLE.includes(stored)) {
-      document.documentElement.setAttribute("data-theme", stored);
-    }
+  // Two themes: Day ("light") and Night ("dark"). With no choice saved, the
+  // device decides. index.html sets the attribute before first paint.
+  const darkMq = window.matchMedia("(prefers-color-scheme: dark)");
+  function savedTheme() {
+    const t = localStorage.getItem(THEME_KEY);
+    // the retired Book and black Night themes map to their nearest survivor
+    return t === "book" ? "light" : t === "night" ? "dark" : t === "light" || t === "dark" ? t : null;
   }
-
-  function currentEffectiveTheme() {
-    const attr = document.documentElement.getAttribute("data-theme");
-    if (THEME_CYCLE.includes(attr)) return attr;
-    return window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+  function applyTheme(t) {
+    document.documentElement.setAttribute("data-theme", t);
+    const label = themeToggleEl && themeToggleEl.querySelector(".menu-label");
+    if (label) label.textContent = t === "dark" ? "Switch to Day" : "Switch to Night";
+  }
+  function initTheme() {
+    applyTheme(savedTheme() || (darkMq.matches ? "dark" : "light"));
+    darkMq.addEventListener && darkMq.addEventListener("change", () => { if (!savedTheme()) applyTheme(darkMq.matches ? "dark" : "light"); });
   }
 
   function toggleTheme() {
-    const cur = THEME_CYCLE.indexOf(currentEffectiveTheme());
-    const next = THEME_CYCLE[(cur + 1) % THEME_CYCLE.length];
-    document.documentElement.setAttribute("data-theme", next);
+    const next = document.documentElement.getAttribute("data-theme") === "dark" ? "light" : "dark";
+    applyTheme(next);
     localStorage.setItem(THEME_KEY, next);
   }
 
@@ -2466,7 +2469,7 @@
     try {
       const reg = await navigator.serviceWorker.ready;
       if (reg.periodicSync) { await reg.periodicSync.register("muhkam-reminder", { minInterval: 12 * 60 * 60 * 1000 }); periodic = true; }
-      reg.showNotification("Polyglot reminders are on", { body: "We'll nudge you when today's lamp isn't lit yet.", icon: "icons/icon-192.png", tag: "muhkam-hello" });
+      reg.showNotification("Polyglot reminders are on", { body: "We'll nudge you when you haven't reached today's goal yet.", icon: "icons/icon-192.png", tag: "muhkam-hello" });
     } catch (e) {}
     showSoftToast(periodic ? "Reminders on" : "Reminders on (works best in the installed app on Android)");
     renderProfile();
@@ -2477,34 +2480,23 @@
     const W = 1080, H = 1350, cv = document.createElement("canvas");
     cv.width = W; cv.height = H;
     const g = cv.getContext("2d");
-    const css = getComputedStyle(document.documentElement);
-    const col = (v, d) => (css.getPropertyValue(v) || d).trim() || d;
+    const F = '-apple-system, "Segoe UI", Roboto, "Noto Sans", sans-serif';
     const bg = g.createLinearGradient(0, 0, 0, H);
-    bg.addColorStop(0, "#f8efdd"); bg.addColorStop(1, "#e7f0ea");
+    bg.addColorStop(0, "#4b78ff"); bg.addColorStop(1, "#1a3bd8");
     g.fillStyle = bg; g.fillRect(0, 0, W, H);
-    g.strokeStyle = "#d9c497"; g.lineWidth = 6; g.strokeRect(40, 40, W - 80, H - 80);
-    // eight-point star
-    const star = (cx, cy, r, fill) => {
-      g.beginPath();
-      for (let i = 0; i < 16; i++) { const a = Math.PI / 8 * i - Math.PI / 2, rr = i % 2 ? r * 0.72 : r; g.lineTo(cx + Math.cos(a) * rr, cy + Math.sin(a) * rr); }
-      g.closePath(); g.fillStyle = fill; g.fill();
-    };
-    star(W / 2, 400, 210, "#a67812"); star(W / 2, 392, 200, "#d6a33a");
-    g.beginPath(); g.arc(W / 2, 392, 120, 0, Math.PI * 2); g.fillStyle = "#fffaf1"; g.fill();
-    g.fillStyle = "#1f4a7c"; g.textAlign = "center"; g.textBaseline = "middle";
-    g.font = "bold 150px Georgia, serif"; g.fillText(String(progress.streak || 0), W / 2, 400);
-    g.font = "bold 76px Georgia, serif"; g.fillStyle = "#172a3d";
-    g.fillText(`${progress.streak || 0}-day streak`, W / 2, 720);
+    g.textAlign = "center"; g.textBaseline = "alphabetic"; g.fillStyle = "#fff";
+    g.font = `700 340px ${F}`; g.fillText(String(progress.streak || 0), W / 2, 560);
+    g.font = `600 76px ${F}`; g.fillText("day streak", W / 2, 680);
     const meta = COURSES.find(c => c.id === activeCourseId) || {};
-    g.font = "600 52px -apple-system, Helvetica, sans-serif"; g.fillStyle = "#4f5e6a";
-    g.fillText(`learning ${meta.en || course.title}`, W / 2, 810);
     const done = flatLessons.filter(l => progress.completedLessons.includes(l.id)).length;
-    g.font = "bold 56px -apple-system, Helvetica, sans-serif"; g.fillStyle = "#13756c";
-    g.fillText(`${progress.xp} XP  ·  ${done} lessons`, W / 2, 930);
-    g.font = "bold 64px Georgia, serif"; g.fillStyle = "#a67812";
-    g.fillText("Polyglot", W / 2, 1160);
-    g.font = "600 34px -apple-system, Helvetica, sans-serif"; g.fillStyle = "#8a7a5c";
-    g.fillText("omarumarov1-png.github.io/muhkam", W / 2, 1225);
+    g.fillStyle = "rgba(255,255,255,.86)"; g.font = `400 48px ${F}`;
+    g.fillText(`Learning ${meta.en || course.title}`, W / 2, 800);
+    g.fillText(`${progress.xp} XP, ${done} lessons`, W / 2, 870);
+    // the logo, drawn from the same path as index.html
+    g.save(); g.translate(W / 2 - 54 * 1.5, 1030); g.scale(1.5, 1.5); g.fillStyle = "#fff";
+    g.fill(new Path2D("M22 38A32 32 0 1 1 54 70A32 32 0 0 0 25.41 87.63A1.8 1.8 0 0 1 22 86.82ZM41.5 38a12.5 12.5 0 1 0 25 0a12.5 12.5 0 1 0-25 0Z"), "evenodd"); g.restore();
+    g.fillStyle = "#fff"; g.font = `600 52px ${F}`; g.fillText("Polyglot", W / 2, 1240);
+    g.fillStyle = "rgba(255,255,255,.8)"; g.font = `400 32px ${F}`; g.fillText("omarumarov1-png.github.io/muhkam", W / 2, 1295);
     const blob = await new Promise(r => cv.toBlob(r, "image/png"));
     if (!blob) return;
     const file = new File([blob], `muhkam-streak-${progress.streak || 0}.png`, { type: "image/png" });
@@ -2657,7 +2649,7 @@
         </section>
         <section class="profile-section">
           <h3>Daily goal</h3>
-          <p class="profile-sub">${xpToday >= goal ? "Today's lamp is lit." : `${goal - xpToday} XP more to light today's lamp.`}</p>
+          <p class="profile-sub">${xpToday >= goal ? "You reached today's goal." : `${goal - xpToday} XP to today's goal.`}</p>
           <div class="goal-choices">
             ${GOAL_CHOICES.map(g => `<button class="goal-choice ${g.xp === goal ? "active" : ""}" data-goal="${g.xp}"><b>${g.name}</b><span>${g.xp} XP a day</span></button>`).join("")}
           </div>
@@ -3074,7 +3066,7 @@
     return `<div class="xp-chart" role="img" aria-label="XP over the last 7 days: ${total} total">
       <div class="xp-chart-head"><b>${total} XP</b><span>last 7 days</span></div>
       <div class="xp-bars">
-        <span class="xp-goal-line" style="bottom:${Math.round(dailyGoal() / max * 100)}%"></span>
+        <span class="xp-goal-line" style="bottom:calc(20px + (100% - 20px) * ${(dailyGoal() / max).toFixed(3)});margin:0"></span>
         ${days.map((d, i) => `<div class="xp-col ${d.today ? "today" : ""}"><span class="xp-val">${vals[i] || ""}</span><span class="xp-bar ${vals[i] >= dailyGoal() ? "met" : ""}" style="height:${Math.max(vals[i] ? 6 : 2, Math.round(vals[i] / max * 100))}%"></span><span class="xp-day">${d.l}</span></div>`).join("")}
       </div>
     </div>`;
@@ -3087,7 +3079,7 @@
       <div class="lamp-goal ${pct >= 1 ? "lit" : ""}">
         <svg viewBox="0 0 48 48" width="48" height="48" aria-hidden="true"><circle cx="24" cy="24" r="19" fill="none" class="lamp-goal-track" stroke-width="6"/><circle cx="24" cy="24" r="19" fill="none" class="lamp-goal-fill" stroke-width="6" stroke-dasharray="${C}" stroke-dashoffset="${(C * (1 - pct)).toFixed(1)}" stroke-linecap="round" transform="rotate(-90 24 24)"/><path d="M24 16.5c2.4 2.8 3.3 4.6 3.3 6.3a3.3 3.3 0 01-6.6 0c0-1.7.9-3.5 3.3-6.3z" class="lamp-goal-flame"/></svg>
         <div class="lamp-goal-text">
-          <b>${pct >= 1 ? "Lamp lit for today" : "Light today's lamp"}</b>
+          <b>${pct >= 1 ? "Daily goal reached" : "Daily goal"}</b>
           <span>${Math.min(xp, dailyGoal())} / ${dailyGoal()} XP</span>
         </div>
       </div>`;
@@ -3100,7 +3092,7 @@
   // navigate along. Replaces the old circle-and-rail trail entirely.
   // Each chapter gets its own colour from the Muhkam palette (Duolingo colours
   // its units); done/current stars and the divider take it on.
-  const UNIT_COLORS = [["#2f6f9f", "#1f4d70"], ["#13756c", "#0c4f49"], ["#b05a2a", "#7c3d1b"], ["#6b4c9a", "#4a336c"], ["#a3392b", "#72281e"], ["#4f7a4a", "#365533"], ["#a67812", "#755409"]];
+  const UNIT_COLORS = [["#2f5bff", "#1a3be0"], ["#0a8fd6", "#066a9f"], ["#7a45ff", "#5a28d6"], ["#d633a8", "#a31f7e"], ["#0a9f86", "#067462"], ["#f0553a", "#bd3820"], ["#4b46e8", "#332fb8"]];
   let _pathChapters = [];
   let _unitScroll = null;
   function setupUnitBar() {
@@ -4697,7 +4689,7 @@
         ${inkBonus && session.mode === "lesson" ? `<p class="summary-ink">+${inkBonus} XP for ink left in the well</p>` : ""}
         <div class="summary-lamp">
           <span class="summary-lamp-icon">${ICON_FLAME}</span>
-          <div><b>${progress.streak}-day streak</b><span>${todayXp() >= dailyGoal() ? "Today's lamp is lit" : `${Math.max(0, dailyGoal() - todayXp())} XP more to light today's lamp`}</span></div>
+          <div><b>${progress.streak}-day streak</b><span>${todayXp() >= dailyGoal() ? "You reached today's goal" : `${Math.max(0, dailyGoal() - todayXp())} XP to today's goal`}</span></div>
         </div>
         <button class="btn btn-primary" id="continueHome">Continue</button>
       </div>

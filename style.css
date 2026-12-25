@@ -116,90 +116,6 @@
   }
 }
 
-/* Book: a warm hardcover-and-lamplight reading room rather than the
-   illuminated-manuscript gold/maroon of light/dark -- muted brass and
-   leather-burgundy instead of bright gold, a library-green third accent
-   instead of teal, and Lora (a screen-tuned book serif) standing in for
-   Inter as --font-body everywhere, not just headings. See the drop-cap,
-   paper-grain and page-shadow rules further down, all scoped to this theme
-   only so light/dark are untouched. */
-:root[data-theme="book"] {
-  --paper: #efe3cc;
-  --paper-raised: #f7efdd;
-  --paper-deep: #e2d2ab;
-  --ink: #2b2118;
-  --ink-soft: #6b5d48;
-  --gold: #8a6a2f;
-  --gold-bright: #ab8a44;
-  --gold-wash: #ecdfc0;
-  --maroon: #6b2e2e;
-  --maroon-wash: #e9d9d3;
-  --teal: #3f5d43;
-  --teal-wash: #dfe6dd;
-  --indigo: #4a5570;
-  --indigo-wash: #dee1e9;
-  --sage: #6b7a4a;
-  --sage-wash: #e4e6d7;
-  --rust: #9c5a35;
-  --rust-wash: #ecdccb;
-  --line: #cbb98f;
-  --shadow: rgba(43, 30, 10, 0.24);
-  --btn-shadow: #4a1f1f;
-  --font-body: "Lora", Georgia, serif;
-  --reading-highlight: #ecdfc0;
-}
-
-/* Night: a genuinely true-black theme, separate from --data-theme="dark"'s
-   warm near-black -- this one's --paper is literal #000 (real OLED black,
-   zero stray glow in a dark room) and every accent is dialed down a notch
-   from dark theme's brightened versions, plus --ink itself is a dimmer
-   cream rather than dark theme's fairly bright #ecdfc4, since max-contrast
-   bright text on pure black is exactly the glare that makes a screen
-   uncomfortable at 2am. Kept fully separate from the dark theme's own
-   rules throughout this file (never edited) so dark is untouched. */
-:root[data-theme="night"] {
-  --paper: #000000;
-  --paper-raised: #141414;
-  --paper-deep: #000000;
-  --ink: #d4c9b2;
-  --ink-soft: #8a8070;
-  /* Gold and maroon retuned to actually feel good at 2am, not just be
-     "dark theme colors" -- c49a35/c26b76 (this block's first draft) were
-     direct dims of the --data-theme="dark" accents, which kept dark
-     theme's saturation and, for maroon specifically, its hue (352°, a
-     cool rose-pink). Both read as noticeably more "neon sign on black"
-     than intended once actually seen against literal #000: saturated
-     hues vibrate/glow at night far more than the same hue does against
-     dark theme's #1a1510. Fix: desaturate + dim both, and for maroon
-     also shift hue from rose-pink toward a warm brick/ember red (~9°) --
-     warmer reds read as candlelight/embers rather than an alert color,
-     and (per the Purkinje effect) warm/red-shifted light is gentler on
-     eyes already adapted to darkness than cooler or pinker tones are.
-     Kept far enough from --rust's hue (~24°) that the two stay
-     distinguishable as separate course-picker accent colors. */
-  --gold: #b8923e;
-  --gold-bright: #cba852;
-  --gold-wash: rgba(184, 146, 62, 0.14);
-  --maroon: #c16959;
-  --maroon-wash: rgba(193, 105, 89, 0.14);
-  /* Teal and indigo muted the same way as gold/maroon above (same hue,
-     less saturation, slightly less light) so the whole accent set reads
-     as one consistently-dimmed night palette rather than two tuned
-     colors next to four still-vivid ones. */
-  --teal: #59887d;
-  --teal-wash: rgba(89, 136, 125, 0.14);
-  --indigo: #727e9d;
-  --indigo-wash: rgba(114, 126, 157, 0.14);
-  --sage: #82a070;
-  --sage-wash: rgba(130, 160, 112, 0.14);
-  --rust: #b8764e;
-  --rust-wash: rgba(184, 118, 78, 0.14);
-  --line: #262320;
-  --shadow: rgba(0, 0, 0, 0.7);
-  --btn-shadow: #3d160e;
-  --reading-highlight: #0e2a26;
-}
-
 * { box-sizing: border-box; }
 
 html, body {
@@ -264,52 +180,6 @@ body::before {
   opacity: 0.38;
   mix-blend-mode: overlay;
   background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix type='matrix' values='0 0 0 0 0.85  0 0 0 0 0.78  0 0 0 0 0.6  0 0 0 0.05 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
-}
-@media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]):not([data-theme="book"]) body::before {
-    opacity: 0.38;
-    mix-blend-mode: overlay;
-    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix type='matrix' values='0 0 0 0 0.85  0 0 0 0 0.78  0 0 0 0 0.6  0 0 0 0.05 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
-  }
-}
-
-/* Night's own texture: a scattered starfield tile instead of the
-   paper-grain feTurbulence wash every other theme uses -- this is meant
-   to read as a night sky, not as "old paper, but darker". Also the
-   feTurbulence grain would be functionally invisible here anyway: on
-   literal #000 both multiply(0,x) and overlay(0,x) evaluate to 0, so it
-   would render as nothing. mix-blend-mode: screen instead of
-   multiply/overlay so the dots add faint light on top of black rather
-   than trying to darken an already-black base. */
-:root[data-theme="night"] body::before {
-  content: "";
-  position: fixed;
-  inset: 0;
-  z-index: 0;
-  pointer-events: none;
-  opacity: 0.9;
-  mix-blend-mode: screen;
-  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cg fill='%23eee6d2'%3E%3Ccircle cx='18' cy='34' r='1' opacity='0.8'/%3E%3Ccircle cx='64' cy='12' r='0.7' opacity='0.5'/%3E%3Ccircle cx='110' cy='60' r='1.1' opacity='0.7'/%3E%3Ccircle cx='150' cy='20' r='0.6' opacity='0.4'/%3E%3Ccircle cx='190' cy='90' r='0.9' opacity='0.6'/%3E%3Ccircle cx='40' cy='120' r='0.8' opacity='0.55'/%3E%3Ccircle cx='95' cy='150' r='1.2' opacity='0.75'/%3E%3Ccircle cx='170' cy='170' r='0.7' opacity='0.45'/%3E%3Ccircle cx='20' cy='190' r='0.6' opacity='0.5'/%3E%3Ccircle cx='130' cy='200' r='1' opacity='0.65'/%3E%3Ccircle cx='200' cy='40' r='0.5' opacity='0.35'/%3E%3Ccircle cx='60' cy='75' r='0.5' opacity='0.3'/%3E%3Ccircle cx='210' cy='150' r='0.6' opacity='0.4'/%3E%3Ccircle cx='140' cy='100' r='0.5' opacity='0.3'/%3E%3C/g%3E%3C/svg%3E");
-  background-size: 220px 220px;
-}
-
-/* Book theme's own corner ornament -- an open flourish/vine curl rather
-   than the geometric square-and-circle medallion the manuscript themes
-   use, so it reads as "old book endpaper" rather than "illuminated tile".
-   Layered with a fine feTurbulence paper-grain wash (::before, below) so
-   the page itself has tooth instead of looking like flat, unconsidered
-   cream -- the single detail that reads as "computer generated" fastest
-   when it's missing. */
-:root[data-theme="book"] body::before {
-  content: "";
-  position: fixed;
-  inset: 0;
-  z-index: 0;
-  pointer-events: none;
-  opacity: 0.5;
-  mix-blend-mode: multiply;
-  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix type='matrix' values='0 0 0 0 0.16  0 0 0 0 0.13  0 0 0 0 0.09  0 0 0 0.05 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
-  background-size: 180px 180px;
 }
 
 @keyframes content-in {
@@ -498,10 +368,6 @@ button.stat:hover { color: var(--teal); }
 .theme-toggle .icon-night { display: none; }
 :root[data-theme="dark"] .theme-toggle .icon-sun { display: none; }
 :root[data-theme="dark"] .theme-toggle .icon-moon { display: block; }
-:root[data-theme="book"] .theme-toggle .icon-sun { display: none; }
-:root[data-theme="book"] .theme-toggle .icon-book { display: block; }
-:root[data-theme="night"] .theme-toggle .icon-sun { display: none; }
-:root[data-theme="night"] .theme-toggle .icon-night { display: block; }
 
 .sound-toggle {
   background: none;
@@ -1483,7 +1349,6 @@ button.stat:hover { color: var(--teal); }
   to { transform: scaleX(0); }
 }
 
-
 /* ============ Summary / Fail ============ */
 .summary {
   text-align: center;
@@ -1877,77 +1742,6 @@ button.stat:hover { color: var(--teal); }
    panels. The corner brackets stay (via --corner-gold/--corner-maroon
    swapped above) but fade further back so this new shadow carries the
    depth instead. */
-:root[data-theme="book"] .card {
-  border-color: var(--paper-deep);
-  border-radius: 10px;
-  box-shadow:
-    0 1px 0 var(--paper-deep),
-    0 14px 30px -18px var(--shadow),
-    0 2px 10px -4px var(--shadow);
-}
-:root[data-theme="book"] .card::before,
-:root[data-theme="book"] .card::after {
-  opacity: 0.16;
-}
-
-/* Drop cap on the two places actual prose appears -- a reading passage's
-   opening line and a grammar note's explanation -- the single strongest
-   "this is a book, not an app" signal typography can give. Restricted to
-   ltr text: a floated initial breaks RTL scripts (Arabic/Hebrew), where
-   the "first" glyph visually sits on the wrong side of the line. */
-:root[data-theme="book"] .grammar-explanation::first-letter,
-:root[data-theme="book"] .passage-line:first-child .passage-native[dir="ltr"]::first-letter {
-  float: left;
-  font-family: var(--font-display);
-  font-size: 3.1em;
-  line-height: 0.78;
-  font-weight: 600;
-  padding: 0.04em 0.09em 0 0;
-  color: var(--maroon);
-}
-
-:root[data-theme="book"] .passage-native {
-  line-height: 2;
-}
-
-/* Space Mono's tight geometric digits read as "app UI", not "book" --
-   swap the level/exercise counters onto the display serif's oldstyle
-   figures so page numbers feel typeset rather than dashboard-metric. */
-:root[data-theme="book"] .level-progress-info .pct,
-:root[data-theme="book"] .level-count,
-:root[data-theme="book"] .q-kicker {
-  font-family: var(--font-display);
-}
-:root[data-theme="book"] .q-kicker {
-  font-style: italic;
-  letter-spacing: 0.02em;
-  text-transform: none;
-  font-size: 0.98rem;
-}
-
-/* Progress bar as a ribbon bookmark rather than a flat UI meter -- needs
-   the track's overflow opened up so the ribbon's pointed tail can hang
-   below it instead of being clipped. */
-:root[data-theme="book"] .progress-track {
-  background: var(--paper-deep);
-  border-radius: 2px;
-  overflow: visible;
-}
-:root[data-theme="book"] .progress-fill {
-  background: linear-gradient(180deg, var(--maroon) 0%, var(--btn-shadow) 100%);
-  border-radius: 2px 2px 0 0;
-  position: relative;
-}
-:root[data-theme="book"] .progress-fill::after {
-  content: "";
-  position: absolute;
-  right: 0;
-  top: 100%;
-  width: 10px;
-  height: 8px;
-  background: var(--btn-shadow);
-  clip-path: polygon(0 0, 100% 0, 100% 100%, 50% 55%, 0 100%);
-}
 
 /* =====================================================================
    LAPIS & SAFFRON -- ornament + component layer
@@ -1959,22 +1753,6 @@ button.stat:hover { color: var(--teal); }
 
 /* Book and Night keep their own palettes, but need the newer tokens too
    (otherwise a dark OS would hand them the lapis-night values below). */
-:root[data-theme="book"] {
-  --primary: var(--maroon);
-  --primary-deep: var(--btn-shadow);
-  --primary-ink: #fbf5e8;
-  --pattern-ink: #8a6a2f;
-  --pattern-op: 0.07;
-  --glow: rgba(138, 106, 47, 0.12);
-}
-:root[data-theme="night"] {
-  --primary: #b8923e;
-  --primary-deep: #5c4719;
-  --primary-ink: #000;
-  --pattern-ink: #b8923e;
-  --pattern-op: 0.05;
-  --glow: rgba(184, 146, 62, 0.08);
-}
 
 /* ---------- shared ornament helpers ---------- */
 :root {
@@ -2904,10 +2682,6 @@ button.stat:hover { border-color: var(--gold); color: var(--ink); }
 .streak-toast, .update-banner { border-radius: 999px; font-family: var(--font-body); }
 .update-banner button { background: var(--primary); color: var(--primary-ink); min-height: 36px; }
 
-/* ---------- Book & Night: keep their own character ---------- */
-:root[data-theme="night"] .card,
-:root[data-theme="night"] .level-progress-card { background: var(--paper-raised); }
-
 /* ---------- Motion safety ---------- */
 @media (prefers-reduced-motion: reduce) {
   .index-dot, .summary .medal, .level-complete-card .medal,
@@ -3182,19 +2956,18 @@ button.stat:hover { border-color: var(--gold); color: var(--ink); }
 /* chapter band: theme-aware (dark/night primary is gold, so the band turns
    into an ink panel with a gold frame instead of a gold slab) */
 :root { --band-bg: var(--primary); --band-ink: var(--primary-ink); --band-accent: var(--gold-wash); --band-ring: var(--gold-bright); --band-shadow: var(--primary-deep); }
-:root[data-theme="book"] { --band-accent: #f3dcc0; }
-:root[data-theme="dark"], :root[data-theme="night"] {
+:root[data-theme="dark"] {
   --band-bg: var(--paper-raised); --band-ink: var(--ink); --band-accent: var(--gold-bright); --band-ring: var(--gold); --band-shadow: #000;
 }
 .chapter-band { background: var(--band-bg); color: var(--band-ink); box-shadow: 0 5px 0 var(--band-shadow); }
-:root[data-theme="dark"] .chapter-band, :root[data-theme="night"] .chapter-band { border: 2px solid var(--gold); }
+:root[data-theme="dark"] .chapter-band { border: 2px solid var(--gold); }
 .chapter-band-eyebrow, .chapter-band-native { color: var(--band-accent); }
 .chapter-band-count { color: var(--band-accent); border-color: var(--band-ring); }
 .chapter-notes-btn { color: var(--band-accent); border-color: var(--band-ring); }
-:root[data-theme="dark"] .path-node.current .path-star-face, :root[data-theme="night"] .path-node.current .path-star-face { fill: var(--gold-bright); }
-:root[data-theme="dark"] .path-node.current .path-inner, :root[data-theme="night"] .path-node.current .path-inner { color: #000; }
-:root[data-theme="dark"] .path-node.done .path-star-face, :root[data-theme="night"] .path-node.done .path-star-face { fill: var(--gold); }
-:root[data-theme="dark"] .path-node.done .path-inner, :root[data-theme="night"] .path-node.done .path-inner { color: #000; }
+:root[data-theme="dark"] .path-node.current .path-star-face { fill: var(--gold-bright); }
+:root[data-theme="dark"] .path-node.current .path-inner { color: #000; }
+:root[data-theme="dark"] .path-node.done .path-star-face { fill: var(--gold); }
+:root[data-theme="dark"] .path-node.done .path-inner { color: #000; }
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme]) { --band-bg: var(--paper-raised); --band-ink: var(--ink); --band-accent: var(--gold-bright); --band-ring: var(--gold); --band-shadow: #000; }
   :root:not([data-theme]) .chapter-band { border: 2px solid var(--gold); }
@@ -3832,11 +3605,11 @@ h1, h2, h3 { letter-spacing: -0.01em; }
   .path-node.current .path-star, .summary-card, .option.correct, .option.incorrect, .feedback, .screen-fade-in { animation: none !important; }
 }
 /* dark/night: keep unit colours on the path, lifted for contrast */
-:root[data-theme="dark"] .path-chapter .path-node.done .path-star-face, :root[data-theme="night"] .path-chapter .path-node.done .path-star-face,
-:root[data-theme="dark"] .path-chapter .path-node.current .path-star-face, :root[data-theme="night"] .path-chapter .path-node.current .path-star-face { fill: color-mix(in srgb, var(--unit) 80%, #fff); }
-:root[data-theme="dark"] .path-chapter .path-node.done .path-star-shadow, :root[data-theme="night"] .path-chapter .path-node.done .path-star-shadow,
-:root[data-theme="dark"] .path-chapter .path-node.current .path-star-shadow, :root[data-theme="night"] .path-chapter .path-node.current .path-star-shadow { fill: var(--unit); }
-:root[data-theme="dark"] .path-chapter .path-node.done .path-inner, :root[data-theme="night"] .path-chapter .path-node.done .path-inner { color: #fffaf1; }
+:root[data-theme="dark"] .path-chapter .path-node.done .path-star-face,
+:root[data-theme="dark"] .path-chapter .path-node.current .path-star-face { fill: color-mix(in srgb, var(--unit) 80%, #fff); }
+:root[data-theme="dark"] .path-chapter .path-node.done .path-star-shadow,
+:root[data-theme="dark"] .path-chapter .path-node.current .path-star-shadow { fill: var(--unit); }
+:root[data-theme="dark"] .path-chapter .path-node.done .path-inner { color: #fffaf1; }
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme]) .path-chapter .path-node.done .path-star-face, :root:not([data-theme]) .path-chapter .path-node.current .path-star-face { fill: color-mix(in srgb, var(--unit) 80%, #fff); }
   :root:not([data-theme]) .path-chapter .path-node.done .path-star-shadow, :root:not([data-theme]) .path-chapter .path-node.current .path-star-shadow { fill: var(--unit); }
@@ -3989,7 +3762,7 @@ bdi[dir="rtl"] { font-family: var(--font-native); font-weight: 800; }
    viewport (svh) for min-heights so content never relayouts mid-scroll. */
 html { overflow-x: clip; -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
 body, .app { min-height: 100vh; min-height: 100svh; }
-body::before, body::after, :root[data-theme="night"] body::before {
+body::before, body::after {
   inset: auto; top: 0; left: 0; width: 100%;
   height: 100vh; height: 100lvh;
   transform: translateZ(0); backface-visibility: hidden; contain: strict;
@@ -4045,8 +3818,6 @@ body::before, body::after, :root[data-theme="night"] body::before {
 .course-card-photo { display: block; height: 72px; margin: -14px -14px 10px; overflow: hidden; background: var(--card-accent-wash, #eee); }
 .course-card-photo img { transition: transform .5s ease; }
 .course-card:hover .course-card-photo img { transform: scale(1.05); }
-
-:root[data-theme="night"] .course-photo-hero img, :root[data-theme="night"] .cd-photo img, :root[data-theme="night"] .course-card-photo img { filter: brightness(.82) saturate(.9); }
 @media (prefers-reduced-motion: reduce) {
   .course-photo-hero img, .cd-photo img { transition: none; opacity: 1; transform: none; }
 }
@@ -4074,8 +3845,6 @@ body::before, body::after, :root[data-theme="night"] body::before {
 .brand-name { font-family: var(--font-display); font-weight: 750; letter-spacing: -0.03em; font-variation-settings: normal; }
 .brand-tag { display: none; font-size: .78rem; font-weight: 600; color: var(--ink-soft); letter-spacing: .01em; }
 .brand-mark { filter: none; }
-.brand-mark svg rect, .brand-mark svg circle { transform-box: fill-box; transform-origin: center; }
-.topbar .brand:hover .brand-mark svg > *:nth-child(4) { transition: transform .5s cubic-bezier(.3,1.6,.5,1); }
 
 /* Sign-in: drifting photo mosaic behind a clean glass card */
 .auth-gate { background: #10131f !important; }
@@ -4103,12 +3872,7 @@ body::before, body::after, :root[data-theme="night"] body::before {
   -webkit-mask: none !important; mask: none !important;
 }
 .auth-card::before, .auth-card::after { display: none !important; }
-.tessera-emblem { width: 76px !important; height: 76px !important; margin: 0 auto 10px !important; }
-.tessera-emblem .te { transform-box: fill-box; transform-origin: center; animation: teIn .7s cubic-bezier(.3,1.5,.5,1) both; }
-.tessera-emblem .t1 { animation-delay: .05s } .tessera-emblem .t2 { animation-delay: .15s }
-.tessera-emblem .t3 { animation-delay: .25s } .tessera-emblem .t4 { animation-delay: .35s }
 @keyframes teIn { from { transform: scale(0) rotate(-30deg); opacity: 0; } to { opacity: 1; } }
-.tessera-emblem .t4 { transform: rotate(45deg); animation-name: teIn4; }
 @keyframes teIn4 { from { transform: scale(0) rotate(0deg); opacity: 0; } to { transform: rotate(45deg); opacity: 1; } }
 .auth-brand .brand-name { font-size: 2.3rem !important; font-weight: 800 !important; letter-spacing: -0.045em; line-height: 1; }
 .auth-brand .brand-tag { display: block; margin-top: 6px; }
@@ -4116,13 +3880,6 @@ body::before, body::after, :root[data-theme="night"] body::before {
 .auth-submit-btn { background: linear-gradient(135deg, var(--t-lapis), #4a3fb5) !important; }
 
 /* Loader: four tiles assembling */
-.app-loading-mark { clip-path: none !important; background: none !important; animation: none !important;
-  display: grid !important; grid-template-columns: 1fr 1fr; gap: 5px; width: 52px !important; height: 52px !important; }
-.app-loading-mark i { border-radius: 6px; animation: tilePulse 1.2s ease-in-out infinite; }
-.app-loading-mark i:nth-child(1) { background: var(--t-lapis); }
-.app-loading-mark i:nth-child(2) { background: var(--t-coral); border-radius: 50%; animation-delay: .15s; }
-.app-loading-mark i:nth-child(3) { background: var(--t-jade); animation-delay: .45s; }
-.app-loading-mark i:nth-child(4) { background: var(--t-saffron); transform: rotate(45deg) scale(.72); animation-delay: .3s; }
 @keyframes tilePulse { 50% { opacity: .35; } }
 
 /* Photo surfaces get the mosaic-tile shape language */
@@ -4131,7 +3888,7 @@ body::before, body::after, :root[data-theme="night"] body::before {
 .cd-photo::after { mix-blend-mode: normal; background: linear-gradient(180deg, transparent 40%, rgba(16,19,31,.35)); }
 
 @media (prefers-reduced-motion: reduce) {
-  .auth-mosaic, .auth-mosaic img, .tessera-emblem .te, .app-loading-mark i { animation: none !important; opacity: 1; }
+  .auth-mosaic, .auth-mosaic img, .app-loading-mark i { animation: none !important; opacity: 1; }
 }
 
 /* ---------- Tessera: global motifs (replace arch / star lattice) ---------- */
