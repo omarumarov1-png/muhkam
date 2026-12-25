@@ -3,7 +3,7 @@
 
   const THEME_KEY = "muhkam-theme";
   const ACTIVE_COURSE_KEY = "muhkam-active-course";
-  const DATA_VERSION = "1790003600";
+  const DATA_VERSION = "1798149240";
   const MAX_MISSED = 150;
   const REVISION_SIZE = 20;
   const SRS_MIN_EASE = 1.3;
@@ -42,6 +42,8 @@
     { id: "syrian", file: "data/courses-syrian.json", audioManifest: "data/audio-syrian/manifest.json", label: "Syrian Arabic — شامي", native: "شامي", en: "Syrian Arabic", flag: "شامي", group: "underserved", accent: "maroon" },
     { id: "spanish", file: "data/courses-spanish.json", audioManifest: "data/audio-spanish/manifest.json", label: "Spanish — Español", native: "Español", en: "Spanish", flag: "Español", group: "world", accent: "gold" },
     { id: "french", file: "data/courses-french.json", audioManifest: "data/audio-french/manifest.json", label: "French — Français", native: "Français", en: "French", flag: "Français", group: "world", accent: "indigo" },
+    // Italian: bundled Microsoft neural audio (Isabella/Elsa/Diego/Giuseppe). Same shape as the Spanish course.
+    { id: "italian", file: "data/courses-italian.json", audioManifest: "data/audio-italian/manifest.json", label: "Italian — Italiano", native: "Italiano", en: "Italian", flag: "Italiano", group: "world", accent: "sage" },
     { id: "german", file: "data/courses-german.json", audioManifest: "data/audio-german/manifest.json", label: "German — Deutsch", native: "Deutsch", en: "German", flag: "Deutsch", group: "world", accent: "rust" },
     { id: "greek", file: "data/courses-greek.json", audioManifest: "data/audio-greek/manifest.json", label: "Greek — Ελληνικά", native: "Ελληνικά", en: "Greek", flag: "Ελληνικά", group: "world", accent: "indigo" },
     { id: "turkish", file: "data/courses-turkish.json", audioManifest: "data/audio-turkish/manifest.json", label: "Turkish — Türkçe", native: "Türkçe", en: "Turkish", flag: "Türkçe", group: "world", accent: "teal" },
@@ -1498,7 +1500,7 @@
   // The course "Atlas": languages grouped by where they're spoken, each
   // region opened by a landscape; search + region chips jump/filter.
   const REGIONS = [
-    { id: "europe", name: "Europe & the Americas", blurb: "Romance, Germanic and Semitic voices of the Mediterranean and beyond", photo: "land-14", ids: ["spanish", "french", "german", "maltese", "greek"] },
+    { id: "europe", name: "Europe & the Americas", blurb: "Romance, Germanic and Semitic voices of the Mediterranean and beyond", photo: "land-14", ids: ["spanish", "french", "italian", "german", "maltese", "greek"] },
     { id: "caucasus", name: "The Caucasus", blurb: "Mountain languages between the Black Sea and the Caspian", photo: "land-1", ids: ["georgian", "chechen", "avar", "kabardian", "ossetian", "kumyk"] },
     { id: "turkic", name: "Anatolia, the Volga & Central Asia", blurb: "Along the Silk Road, from the Bosphorus to the steppe", photo: "land-12", ids: ["turkish", "tatar", "kazakh", "uzbek", "turkmen", "tajik"] },
     { id: "mideast", name: "The Middle East", blurb: "Arabic in its many voices, and Hebrew", photo: "land-5", ids: ["arabic", "syrian", "emirati", "hebrew"] },
