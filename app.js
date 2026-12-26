@@ -3,7 +3,7 @@
 
   const THEME_KEY = "muhkam-theme";
   const ACTIVE_COURSE_KEY = "muhkam-active-course";
-  const DATA_VERSION = "1798149240";
+  const DATA_VERSION = "1798280000";
   const MAX_MISSED = 150;
   const REVISION_SIZE = 20;
   const SRS_MIN_EASE = 1.3;

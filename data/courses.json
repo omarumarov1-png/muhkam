@@ -2043,13 +2043,13 @@
               {
                 "type": "fill-blank",
                 "native": "أَنْتَ تُسَلِّمُ الْوَثِيقَةَ لِلْمُوَظَّفِ.",
-                "blankedEn": "You (m.) run in the park every ___.",
-                "answer": "morning",
+                "blankedEn": "You (m.) hand over the ___ to the employee.",
+                "answer": "document",
                 "options": [
-                  "morning",
-                  "mosque",
-                  "yesterday",
-                  "school"
+                  "document",
+                  "key",
+                  "price",
+                  "fruit"
                 ]
               },
               {
@@ -2810,13 +2810,13 @@
               {
                 "type": "fill-blank",
                 "native": "أَنْتِ تَخْفِضِينَ السِّعْرَ فِي نِهَايَةِ الْمَوْسِمِ.",
-                "blankedEn": "You (f.) run in the park every ___.",
-                "answer": "morning",
+                "blankedEn": "You (f.) lower the ___ at the end of the season.",
+                "answer": "price",
                 "options": [
-                  "morning",
-                  "vacation",
-                  "tree",
-                  "yesterday"
+                  "price",
+                  "door",
+                  "voice",
+                  "book"
                 ]
               },
               {
@@ -4279,13 +4279,13 @@
               {
                 "type": "fill-blank",
                 "native": "هِيَ تَقْطِفُ الثِّمَارَ مِنَ الشَّجَرَةِ.",
-                "blankedEn": "She runs in the park every ___.",
-                "answer": "morning",
+                "blankedEn": "She picks the ___ from the tree.",
+                "answer": "fruit",
                 "options": [
-                  "morning",
-                  "yesterday",
-                  "vacation",
-                  "market"
+                  "fruit",
+                  "letter",
+                  "water",
+                  "homework"
                 ]
               },
               {
@@ -5045,13 +5045,13 @@
               {
                 "type": "fill-blank",
                 "native": "نَحْنُ نَطْبَعُ الْكِتَابَ فِي الْمَطْبَعَةِ.",
-                "blankedEn": "We run in the park every ___.",
-                "answer": "morning",
+                "blankedEn": "We print the ___ at the printing house.",
+                "answer": "book",
                 "options": [
-                  "morning",
                   "book",
-                  "vacation",
-                  "school"
+                  "fruit",
+                  "dinner",
+                  "coat"
                 ]
               },
               {
@@ -5807,13 +5807,13 @@
               {
                 "type": "fill-blank",
                 "native": "هُمْ يَسْأَلُونَ الْمُعَلِّمَ عَنِ الْوَاجِبِ.",
-                "blankedEn": "They run in the park every ___.",
-                "answer": "morning",
+                "blankedEn": "They ask the teacher about the ___.",
+                "answer": "homework",
                 "options": [
-                  "morning",
-                  "table",
-                  "school",
-                  "book"
+                  "homework",
+                  "weather",
+                  "restaurant",
+                  "fruit"
                 ]
               },
               {
@@ -9348,13 +9348,13 @@
               {
                 "type": "fill-blank",
                 "native": "أَنْتَ قَبِلْتَ الدَّعْوَةَ إِلَى الْحَفْلِ.",
-                "blankedEn": "You (m.) ran in the park this ___.",
-                "answer": "morning",
+                "blankedEn": "You (m.) accepted the ___ to the party.",
+                "answer": "invitation",
                 "options": [
-                  "morning",
-                  "tree",
-                  "airport",
-                  "summer"
+                  "invitation",
+                  "medicine",
+                  "document",
+                  "homework"
                 ]
               },
               {
@@ -10097,13 +10097,13 @@
               {
                 "type": "fill-blank",
                 "native": "أَنْتِ رَاقَبْتِ الْأَطْفَالَ طَوَالَ الْمَسَاءِ.",
-                "blankedEn": "You (f.) ran in the park this ___.",
-                "answer": "morning",
+                "blankedEn": "You (f.) watched over the ___ all evening.",
+                "answer": "children",
                 "options": [
-                  "morning",
-                  "teacher",
-                  "summer",
-                  "table"
+                  "children",
+                  "guests",
+                  "birds",
+                  "dishes"
                 ]
               },
               {
@@ -10783,13 +10783,13 @@
               {
                 "type": "fill-blank",
                 "native": "هُوَ حَجَزَ طَاوِلَةً فِي مَطْعَمٍ فَاخِرٍ.",
-                "blankedEn": "He ran in the park this ___.",
-                "answer": "morning",
+                "blankedEn": "He reserved a ___ at a fancy restaurant.",
+                "answer": "table",
                 "options": [
-                  "morning",
-                  "teacher",
-                  "tree",
-                  "mosque"
+                  "table",
+                  "car",
+                  "ticket",
+                  "taxi"
                 ]
               },
               {
@@ -11077,11 +11077,11 @@
                 "bank": [
                   "زَمِيلَاتِهَا",
                   "مَعَ",
-                  "أَكَلَتْ",
+                  "أَكَلَتِ",
                   "الْغَدَاءَ"
                 ],
                 "answer": [
-                  "أَكَلَتْ",
+                  "أَكَلَتِ",
                   "الْغَدَاءَ",
                   "مَعَ",
                   "زَمِيلَاتِهَا"
@@ -11198,13 +11198,13 @@
                 "prompt": "She loved reading since she was young.",
                 "bank": [
                   "كَانَتْ",
-                  "أَحَبَّتْ",
+                  "أَحَبَّتِ",
                   "مُنْذُ",
                   "صَغِيرَةً",
                   "الْقِرَاءَةَ"
                 ],
                 "answer": [
-                  "أَحَبَّتْ",
+                  "أَحَبَّتِ",
                   "الْقِرَاءَةَ",
                   "مُنْذُ",
                   "كَانَتْ",
@@ -11231,12 +11231,12 @@
                   "الْمَطْبَخِ.",
                   "فِي",
                   "الزُّجَاجَةَ",
-                  "كَسَرَتْ",
+                  "كَسَرَتِ",
                   "هِيَ"
                 ],
                 "answer": [
                   "هِيَ",
-                  "كَسَرَتْ",
+                  "كَسَرَتِ",
                   "الزُّجَاجَةَ",
                   "فِي",
                   "الْمَطْبَخِ."
@@ -11245,7 +11245,7 @@
               {
                 "type": "multiple-choice",
                 "direction": "ar-en",
-                "prompt": "هِيَ أَصْلَحَتْ الْحَاسُوبَ فِي الشَّرِكَةِ.",
+                "prompt": "هِيَ أَصْلَحَتِ الْحَاسُوبَ فِي الشَّرِكَةِ.",
                 "options": [
                   "She laughed a lot that night.",
                   "She ran in the park this morning.",
@@ -11312,7 +11312,7 @@
               },
               {
                 "type": "listening",
-                "native": "أَكَلَتْ الْغَدَاءَ مَعَ زَمِيلَاتِهَا",
+                "native": "أَكَلَتِ الْغَدَاءَ مَعَ زَمِيلَاتِهَا",
                 "options": [
                   "She worked in education for ten years.",
                   "She ate lunch with her colleagues.",
@@ -11369,9 +11369,9 @@
               },
               {
                 "type": "listening-tap",
-                "native": "أَكَلَتْ الْغَدَاءَ مَعَ زَمِيلَاتِهَا",
+                "native": "أَكَلَتِ الْغَدَاءَ مَعَ زَمِيلَاتِهَا",
                 "answer": [
-                  "أَكَلَتْ",
+                  "أَكَلَتِ",
                   "الْغَدَاءَ",
                   "مَعَ",
                   "زَمِيلَاتِهَا"
@@ -11415,12 +11415,12 @@
                   "الْبِئْرِ.",
                   "مِنَ",
                   "الْمَاءَ",
-                  "جَلَبَتْ",
+                  "جَلَبَتِ",
                   "هِيَ"
                 ],
                 "answer": [
                   "هِيَ",
-                  "جَلَبَتْ",
+                  "جَلَبَتِ",
                   "الْمَاءَ",
                   "مِنَ",
                   "الْبِئْرِ."
@@ -11429,7 +11429,7 @@
               {
                 "type": "multiple-choice",
                 "direction": "ar-en",
-                "prompt": "هِيَ مَلَأَتْ الِاسْتِمَارَةَ بِعِنَايَةٍ.",
+                "prompt": "هِيَ مَلَأَتِ الِاسْتِمَارَةَ بِعِنَايَةٍ.",
                 "options": [
                   "She stamped the document at the office.",
                   "She filled the form carefully.",
@@ -11446,12 +11446,12 @@
                   "الْأَوْرَاقِ.",
                   "مِنَ",
                   "الصُّنْدُوقَ",
-                  "فَرَّغَتْ",
+                  "فَرَّغَتِ",
                   "هِيَ"
                 ],
                 "answer": [
                   "هِيَ",
-                  "فَرَّغَتْ",
+                  "فَرَّغَتِ",
                   "الصُّنْدُوقَ",
                   "مِنَ",
                   "الْأَوْرَاقِ."
@@ -11460,7 +11460,7 @@
               {
                 "type": "multiple-choice",
                 "direction": "ar-en",
-                "prompt": "هِيَ حَرَقَتْ الْأَوْرَاقَ الْقَدِيمَةَ.",
+                "prompt": "هِيَ حَرَقَتِ الْأَوْرَاقَ الْقَدِيمَةَ.",
                 "options": [
                   "She fetched water from the well.",
                   "She filled the form carefully.",
@@ -11477,12 +11477,12 @@
                   "حَادٍّ.",
                   "بِسِكِّينٍ",
                   "الْخُبْزَ",
-                  "قَطَعَتْ",
+                  "قَطَعَتِ",
                   "هِيَ"
                 ],
                 "answer": [
                   "هِيَ",
-                  "قَطَعَتْ",
+                  "قَطَعَتِ",
                   "الْخُبْزَ",
                   "بِسِكِّينٍ",
                   "حَادٍّ."
@@ -11491,7 +11491,7 @@
               {
                 "type": "multiple-choice",
                 "direction": "ar-en",
-                "prompt": "هِيَ خَلَطَتْ الطَّحِينَ بِالْمَاءِ.",
+                "prompt": "هِيَ خَلَطَتِ الطَّحِينَ بِالْمَاءِ.",
                 "options": [
                   "She mixed the flour with water.",
                   "She sat on the couch all evening.",
@@ -11508,12 +11508,12 @@
                   "الْمَطْبَخِ.",
                   "فِي",
                   "الْبَطَاطِسَ",
-                  "قَشَّرَتْ",
+                  "قَشَّرَتِ",
                   "هِيَ"
                 ],
                 "answer": [
                   "هِيَ",
-                  "قَشَّرَتْ",
+                  "قَشَّرَتِ",
                   "الْبَطَاطِسَ",
                   "فِي",
                   "الْمَطْبَخِ."
@@ -11539,12 +11539,12 @@
                   "الشَّجَرَةِ.",
                   "مِنَ",
                   "الثِّمَارَ",
-                  "قَطَفَتْ",
+                  "قَطَفَتِ",
                   "هِيَ"
                 ],
                 "answer": [
                   "هِيَ",
-                  "قَطَفَتْ",
+                  "قَطَفَتِ",
                   "الثِّمَارَ",
                   "مِنَ",
                   "الشَّجَرَةِ."
@@ -11553,7 +11553,7 @@
               {
                 "type": "multiple-choice",
                 "direction": "ar-en",
-                "prompt": "هِيَ حَرَثَتْ الْأَرْضَ فِي الرَّبِيعِ.",
+                "prompt": "هِيَ حَرَثَتِ الْأَرْضَ فِي الرَّبِيعِ.",
                 "options": [
                   "She plowed the land in spring.",
                   "She stood in front of the door for a long time.",
@@ -11570,12 +11570,12 @@
                   "مُلَوَّنٍ.",
                   "بِوَرَقٍ",
                   "الْهَدَايَا",
-                  "غَلَّفَتْ",
+                  "غَلَّفَتِ",
                   "هِيَ"
                 ],
                 "answer": [
                   "هِيَ",
-                  "غَلَّفَتْ",
+                  "غَلَّفَتِ",
                   "الْهَدَايَا",
                   "بِوَرَقٍ",
                   "مُلَوَّنٍ."
@@ -11584,7 +11584,7 @@
               {
                 "type": "multiple-choice",
                 "direction": "ar-en",
-                "prompt": "هِيَ خَتَمَتْ الْمُسْتَنَدَ فِي الْمَكْتَبِ.",
+                "prompt": "هِيَ خَتَمَتِ الْمُسْتَنَدَ فِي الْمَكْتَبِ.",
                 "options": [
                   "She stamped the document at the office.",
                   "She stood in front of the door for a long time.",
@@ -11595,19 +11595,19 @@
               },
               {
                 "type": "fill-blank",
-                "native": "هِيَ جَلَبَتْ الْمَاءَ مِنَ الْبِئْرِ.",
-                "blankedEn": "She ran in the park this ___.",
-                "answer": "morning",
+                "native": "هِيَ جَلَبَتِ الْمَاءَ مِنَ الْبِئْرِ.",
+                "blankedEn": "She fetched ___ from the well.",
+                "answer": "water",
                 "options": [
-                  "morning",
-                  "table",
-                  "market",
-                  "airport"
+                  "water",
+                  "bread",
+                  "fruit",
+                  "milk"
                 ]
               },
               {
                 "type": "listening",
-                "native": "هِيَ جَلَبَتْ الْمَاءَ مِنَ الْبِئْرِ.",
+                "native": "هِيَ جَلَبَتِ الْمَاءَ مِنَ الْبِئْرِ.",
                 "options": [
                   "She emptied the box of papers.",
                   "She fetched water from the well.",
@@ -11620,11 +11620,11 @@
                 "type": "matching",
                 "pairs": [
                   {
-                    "native": "هِيَ مَلَأَتْ الِاسْتِمَارَةَ بِعِنَايَةٍ.",
+                    "native": "هِيَ مَلَأَتِ الِاسْتِمَارَةَ بِعِنَايَةٍ.",
                     "en": "She filled the form carefully."
                   },
                   {
-                    "native": "هِيَ خَتَمَتْ الْمُسْتَنَدَ فِي الْمَكْتَبِ.",
+                    "native": "هِيَ خَتَمَتِ الْمُسْتَنَدَ فِي الْمَكْتَبِ.",
                     "en": "She stamped the document at the office."
                   },
                   {
@@ -11632,14 +11632,14 @@
                     "en": "She planted a tree in the garden."
                   },
                   {
-                    "native": "هِيَ قَطَعَتْ الْخُبْزَ بِسِكِّينٍ حَادٍّ.",
+                    "native": "هِيَ قَطَعَتِ الْخُبْزَ بِسِكِّينٍ حَادٍّ.",
                     "en": "She cut the bread with a sharp knife."
                   }
                 ]
               },
               {
                 "type": "listening",
-                "native": "هِيَ جَلَبَتْ الْمَاءَ مِنَ الْبِئْرِ.",
+                "native": "هِيَ جَلَبَتِ الْمَاءَ مِنَ الْبِئْرِ.",
                 "options": [
                   "She picked the fruit from the tree.",
                   "She fetched water from the well.",
@@ -11651,7 +11651,7 @@
               },
               {
                 "type": "listening",
-                "native": "هِيَ مَلَأَتْ الِاسْتِمَارَةَ بِعِنَايَةٍ.",
+                "native": "هِيَ مَلَأَتِ الِاسْتِمَارَةَ بِعِنَايَةٍ.",
                 "options": [
                   "She filled the form carefully.",
                   "She mixed the flour with water.",
@@ -11663,7 +11663,7 @@
               },
               {
                 "type": "listening",
-                "native": "هِيَ فَرَّغَتْ الصُّنْدُوقَ مِنَ الْأَوْرَاقِ.",
+                "native": "هِيَ فَرَّغَتِ الصُّنْدُوقَ مِنَ الْأَوْرَاقِ.",
                 "options": [
                   "She mixed the flour with water.",
                   "She emptied the box of papers.",
@@ -11674,7 +11674,7 @@
               },
               {
                 "type": "listening",
-                "native": "هِيَ حَرَقَتْ الْأَوْرَاقَ الْقَدِيمَةَ.",
+                "native": "هِيَ حَرَقَتِ الْأَوْرَاقَ الْقَدِيمَةَ.",
                 "options": [
                   "She picked the fruit from the tree.",
                   "She cut the bread with a sharp knife.",
@@ -11686,7 +11686,7 @@
               },
               {
                 "type": "listening",
-                "native": "هِيَ قَطَعَتْ الْخُبْزَ بِسِكِّينٍ حَادٍّ.",
+                "native": "هِيَ قَطَعَتِ الْخُبْزَ بِسِكِّينٍ حَادٍّ.",
                 "options": [
                   "She planted a tree in the garden.",
                   "She wrapped the gifts in colored paper.",
@@ -11697,10 +11697,10 @@
               },
               {
                 "type": "listening-tap",
-                "native": "هِيَ جَلَبَتْ الْمَاءَ مِنَ الْبِئْرِ.",
+                "native": "هِيَ جَلَبَتِ الْمَاءَ مِنَ الْبِئْرِ.",
                 "answer": [
                   "هِيَ",
-                  "جَلَبَتْ",
+                  "جَلَبَتِ",
                   "الْمَاءَ",
                   "مِنَ",
                   "الْبِئْرِ."
@@ -11709,20 +11709,20 @@
               },
               {
                 "type": "listening-tap",
-                "native": "هِيَ مَلَأَتْ الِاسْتِمَارَةَ بِعِنَايَةٍ.",
+                "native": "هِيَ مَلَأَتِ الِاسْتِمَارَةَ بِعِنَايَةٍ.",
                 "answer": [
                   "هِيَ",
-                  "مَلَأَتْ",
+                  "مَلَأَتِ",
                   "الِاسْتِمَارَةَ",
                   "بِعِنَايَةٍ."
                 ]
               },
               {
                 "type": "listening-tap",
-                "native": "هِيَ فَرَّغَتْ الصُّنْدُوقَ مِنَ الْأَوْرَاقِ.",
+                "native": "هِيَ فَرَّغَتِ الصُّنْدُوقَ مِنَ الْأَوْرَاقِ.",
                 "answer": [
                   "هِيَ",
-                  "فَرَّغَتْ",
+                  "فَرَّغَتِ",
                   "الصُّنْدُوقَ",
                   "مِنَ",
                   "الْأَوْرَاقِ."
@@ -11731,10 +11731,10 @@
               },
               {
                 "type": "listening-tap",
-                "native": "هِيَ حَرَقَتْ الْأَوْرَاقَ الْقَدِيمَةَ.",
+                "native": "هِيَ حَرَقَتِ الْأَوْرَاقَ الْقَدِيمَةَ.",
                 "answer": [
                   "هِيَ",
-                  "حَرَقَتْ",
+                  "حَرَقَتِ",
                   "الْأَوْرَاقَ",
                   "الْقَدِيمَةَ."
                 ]
@@ -12351,13 +12351,13 @@
               {
                 "type": "fill-blank",
                 "native": "نَحْنُ وَقَّعْنَا الِاسْتِمَارَةَ أَمَامَ الْمُوَظَّفِ.",
-                "blankedEn": "We ran in the park this ___.",
-                "answer": "morning",
+                "blankedEn": "We signed the ___ in front of the clerk.",
+                "answer": "form",
                 "options": [
-                  "morning",
-                  "university",
-                  "airport",
-                  "vacation"
+                  "form",
+                  "letter",
+                  "book",
+                  "invitation"
                 ]
               },
               {
@@ -13035,13 +13035,13 @@
               {
                 "type": "fill-blank",
                 "native": "هُمْ بَرَّدُوا الْعَصِيرَ فِي الثَّلَّاجَةِ.",
-                "blankedEn": "They ran in the park this ___.",
-                "answer": "morning",
+                "blankedEn": "They cooled the ___ in the fridge.",
+                "answer": "juice",
                 "options": [
-                  "morning",
-                  "teacher",
-                  "book",
-                  "airport"
+                  "juice",
+                  "soup",
+                  "bread",
+                  "meat"
                 ]
               },
               {
@@ -13352,7 +13352,7 @@
               {
                 "type": "multiple-choice",
                 "direction": "ar-en",
-                "prompt": "لَمْ يَفْهَمْ السُّؤَالَ جَيِّدًا.",
+                "prompt": "لَمْ يَفْهَمِ السُّؤَالَ جَيِّدًا.",
                 "options": [
                   "You (f.) haven't read this book yet.",
                   "He did not understand the question well.",
@@ -44562,13 +44562,13 @@
               {
                 "type": "fill-blank",
                 "native": "اِشْتَرَيْتُ فَوَاكِهَ طَازَجَةً مِنَ السُّوقِ بَعْدَ الظُّهْرِ.",
-                "blankedEn": "I bought fresh ___ from the market this morning.",
-                "answer": "vegetables",
+                "blankedEn": "I bought fresh ___ from the market in the afternoon.",
+                "answer": "fruit",
                 "options": [
-                  "vegetables",
-                  "crosswords",
-                  "instructions",
-                  "students"
+                  "fruit",
+                  "bread",
+                  "fish",
+                  "meat"
                 ]
               },
               {
@@ -53745,7 +53745,7 @@
               {
                 "type": "multiple-choice",
                 "direction": "ar-en",
-                "prompt": "اُكْتُبْ اسْمَكَ هُنَا مِنْ فَضْلِكَ.",
+                "prompt": "اُكْتُبِ اسْمَكَ هُنَا مِنْ فَضْلِكَ.",
                 "options": [
                   "Be quiet for a bit, I want to think.",
                   "Wait here until I return.",
@@ -53938,7 +53938,7 @@
               },
               {
                 "type": "fill-blank",
-                "native": "اُكْتُبْ اسْمَكَ هُنَا مِنْ فَضْلِكَ.",
+                "native": "اُكْتُبِ اسْمَكَ هُنَا مِنْ فَضْلِكَ.",
                 "blankedEn": "Write your name here, ___.",
                 "answer": "please",
                 "options": [
@@ -53950,7 +53950,7 @@
               },
               {
                 "type": "listening",
-                "native": "اُكْتُبْ اسْمَكَ هُنَا مِنْ فَضْلِكَ.",
+                "native": "اُكْتُبِ اسْمَكَ هُنَا مِنْ فَضْلِكَ.",
                 "options": [
                   "Drink this glass of water.",
                   "Raise your voice a bit, I can't hear you well.",
@@ -53982,7 +53982,7 @@
               },
               {
                 "type": "listening",
-                "native": "اُكْتُبْ اسْمَكَ هُنَا مِنْ فَضْلِكَ.",
+                "native": "اُكْتُبِ اسْمَكَ هُنَا مِنْ فَضْلِكَ.",
                 "options": [
                   "Write your name here, please.",
                   "Wait here until I return.",
@@ -54040,9 +54040,9 @@
               },
               {
                 "type": "listening-tap",
-                "native": "اُكْتُبْ اسْمَكَ هُنَا مِنْ فَضْلِكَ.",
+                "native": "اُكْتُبِ اسْمَكَ هُنَا مِنْ فَضْلِكَ.",
                 "answer": [
-                  "اُكْتُبْ",
+                  "اُكْتُبِ",
                   "اسْمَكَ",
                   "هُنَا",
                   "مِنْ",
@@ -56851,14 +56851,14 @@
                 "prompt": "Go back to your seats now.",
                 "bank": [
                   "إِلَى",
-                  "مَقَاعِدِكُمْ",
+                  "مَقَاعِدِكُمُ",
                   "اِرْجِعُوا",
                   "الْآنَ"
                 ],
                 "answer": [
                   "اِرْجِعُوا",
                   "إِلَى",
-                  "مَقَاعِدِكُمْ",
+                  "مَقَاعِدِكُمُ",
                   "الْآنَ"
                 ]
               },
@@ -56967,7 +56967,7 @@
                     "en": "Tell me the whole truth."
                   },
                   {
-                    "native": "اِرْجِعُوا إِلَى مَقَاعِدِكُمْ الْآنَ",
+                    "native": "اِرْجِعُوا إِلَى مَقَاعِدِكُمُ الْآنَ",
                     "en": "Go back to your seats now."
                   },
                   {
@@ -110613,13 +110613,13 @@
                 "prompt": "Don't write your name here.",
                 "bank": [
                   "اسْمَكَ",
-                  "تَكْتُبْ",
+                  "تَكْتُبِ",
                   "لَا",
                   "هُنَا"
                 ],
                 "answer": [
                   "لَا",
-                  "تَكْتُبْ",
+                  "تَكْتُبِ",
                   "اسْمَكَ",
                   "هُنَا"
                 ]
@@ -110754,7 +110754,7 @@
                     "en": "Don't (f.) study all night."
                   },
                   {
-                    "native": "لَا تَكْتُبْ اسْمَكَ هُنَا",
+                    "native": "لَا تَكْتُبِ اسْمَكَ هُنَا",
                     "en": "Don't write your name here."
                   }
                 ]
@@ -110796,7 +110796,7 @@
               },
               {
                 "type": "listening",
-                "native": "لَا تَكْتُبْ اسْمَكَ هُنَا",
+                "native": "لَا تَكْتُبِ اسْمَكَ هُنَا",
                 "options": [
                   "Don't read in the dark.",
                   "Don't write your name here.",
@@ -110854,10 +110854,10 @@
               },
               {
                 "type": "listening-tap",
-                "native": "لَا تَكْتُبْ اسْمَكَ هُنَا",
+                "native": "لَا تَكْتُبِ اسْمَكَ هُنَا",
                 "answer": [
                   "لَا",
-                  "تَكْتُبْ",
+                  "تَكْتُبِ",
                   "اسْمَكَ",
                   "هُنَا"
                 ]
@@ -122252,13 +122252,13 @@
               {
                 "type": "fill-blank",
                 "native": "بَحَثَ عَنْ شُقَّةٍ جَدِيدَةٍ مَعَ زَوْجَتِهِ.",
-                "blankedEn": "He ___ for a new job for two months.",
-                "answer": "searched",
+                "blankedEn": "He searched for a new ___ with his wife.",
+                "answer": "apartment",
                 "options": [
-                  "searched",
-                  "visited",
-                  "borrowed",
-                  "decorated"
+                  "apartment",
+                  "job",
+                  "school",
+                  "car"
                 ]
               },
               {
@@ -123501,7 +123501,7 @@
               {
                 "type": "multiple-choice",
                 "direction": "ar-en",
-                "prompt": "صُورَتُهُمْ الْعَائِلِيَّةُ مُعَلَّقَةٌ فِي غُرْفَةِ الْجُلُوسِ.",
+                "prompt": "صُورَتُهُمُ الْعَائِلِيَّةُ مُعَلَّقَةٌ فِي غُرْفَةِ الْجُلُوسِ.",
                 "options": [
                   "Have you (f.) seen my glasses on the table?",
                   "He gave me his address so I could visit him on the weekend.",
@@ -123688,7 +123688,7 @@
               },
               {
                 "type": "listening",
-                "native": "صُورَتُهُمْ الْعَائِلِيَّةُ مُعَلَّقَةٌ فِي غُرْفَةِ الْجُلُوسِ.",
+                "native": "صُورَتُهُمُ الْعَائِلِيَّةُ مُعَلَّقَةٌ فِي غُرْفَةِ الْجُلُوسِ.",
                 "options": [
                   "Her new bag is a gift from her husband.",
                   "He gave me his address so I could visit him on the weekend.",
@@ -155369,12 +155369,12 @@
                   "لَمْ",
                   "الَّتِي",
                   "حَصَلَتْ",
-                  "أَقَابِلْ",
+                  "أُقَابِلِ",
                   "عَلَى"
                 ],
                 "answer": [
                   "لَمْ",
-                  "أَقَابِلْ",
+                  "أُقَابِلِ",
                   "الطَّالِبَةَ",
                   "الَّتِي",
                   "حَصَلَتْ",
@@ -156911,14 +156911,14 @@
                   "الَّتِي",
                   "اكْتُشِفَتْ",
                   "الْمَقَابِرُ",
-                  "كَشَفَتْ"
+                  "كَشَفَتِ"
                 ],
                 "answer": [
                   "الْمَقَابِرُ",
                   "الَّتِي",
                   "اكْتُشِفَتْ",
                   "حَدِيثًا",
-                  "كَشَفَتْ",
+                  "كَشَفَتِ",
                   "الْكَثِيرَ"
                 ]
               },
@@ -156996,7 +156996,7 @@
                     "en": "The inscriptions found on the rocks are very ancient."
                   },
                   {
-                    "native": "الْمَقَابِرُ الَّتِي اكْتُشِفَتْ حَدِيثًا كَشَفَتْ الْكَثِيرَ",
+                    "native": "الْمَقَابِرُ الَّتِي اكْتُشِفَتْ حَدِيثًا كَشَفَتِ الْكَثِيرَ",
                     "en": "The graves that were recently discovered revealed a lot."
                   }
                 ]
@@ -159860,7 +159860,7 @@
                 "prompt": "If you don't understand the lesson, ask the teacher.",
                 "bank": [
                   "اسْأَلِ",
-                  "تَفْهَمْ",
+                  "تَفْهَمِ",
                   "الْمُعَلِّمَ",
                   "لَمْ",
                   "إِذَا",
@@ -159869,7 +159869,7 @@
                 "answer": [
                   "إِذَا",
                   "لَمْ",
-                  "تَفْهَمْ",
+                  "تَفْهَمِ",
                   "الدَّرْسَ،",
                   "اسْأَلِ",
                   "الْمُعَلِّمَ"
@@ -159917,7 +159917,7 @@
               {
                 "type": "multiple-choice",
                 "direction": "ar-en",
-                "prompt": "إِذَا سَافَرْتَ إِلَى مِصْرَ، زُرْ الْأَهْرَامَاتِ.",
+                "prompt": "إِذَا سَافَرْتَ إِلَى مِصْرَ، زُرِ الْأَهْرَامَاتِ.",
                 "options": [
                   "If you travel to Egypt, visit the pyramids.",
                   "If you need help, don't hesitate to call me.",
@@ -159980,7 +159980,7 @@
                     "en": "If it rains, we will stay home."
                   },
                   {
-                    "native": "إِذَا سَافَرْتَ إِلَى مِصْرَ، زُرْ الْأَهْرَامَاتِ.",
+                    "native": "إِذَا سَافَرْتَ إِلَى مِصْرَ، زُرِ الْأَهْرَامَاتِ.",
                     "en": "If you travel to Egypt, visit the pyramids."
                   },
                   {
@@ -163163,7 +163163,7 @@
               {
                 "type": "multiple-choice",
                 "direction": "ar-en",
-                "prompt": "إِذَا أَحَبَّ النَّاسُ بَعْضَهُمْ الْبَعْضَ، سَتَقِلُّ الْمَشَاكِلُ.",
+                "prompt": "إِذَا أَحَبَّ النَّاسُ بَعْضَهُمُ الْبَعْضَ، سَتَقِلُّ الْمَشَاكِلُ.",
                 "options": [
                   "If we don't act now, it will be too late.",
                   "If we sign this agreement, relations between the two countries will improve.",
@@ -163216,7 +163216,7 @@
                 "bank": [
                   "لَمْ",
                   "إِذَا",
-                  "نَتَصَرَّفْ",
+                  "نَتَصَرَّفِ",
                   "فَاتَ",
                   "سَيَكُونُ",
                   "الْآنَ،",
@@ -163226,7 +163226,7 @@
                 "answer": [
                   "إِذَا",
                   "لَمْ",
-                  "نَتَصَرَّفْ",
+                  "نَتَصَرَّفِ",
                   "الْآنَ،",
                   "سَيَكُونُ",
                   "الْأَوَانُ",
@@ -163261,7 +163261,7 @@
                 "type": "matching",
                 "pairs": [
                   {
-                    "native": "إِذَا لَمْ نَتَصَرَّفْ الْآنَ، سَيَكُونُ الْأَوَانُ قَدْ فَاتَ",
+                    "native": "إِذَا لَمْ نَتَصَرَّفِ الْآنَ، سَيَكُونُ الْأَوَانُ قَدْ فَاتَ",
                     "en": "If we don't act now, it will be too late."
                   },
                   {
@@ -163269,7 +163269,7 @@
                     "en": "If peace prevails, people will live in safety."
                   },
                   {
-                    "native": "إِذَا أَحَبَّ النَّاسُ بَعْضَهُمْ الْبَعْضَ، سَتَقِلُّ الْمَشَاكِلُ.",
+                    "native": "إِذَا أَحَبَّ النَّاسُ بَعْضَهُمُ الْبَعْضَ، سَتَقِلُّ الْمَشَاكِلُ.",
                     "en": "If people love each other, problems will decrease."
                   },
                   {
@@ -166907,7 +166907,7 @@
               {
                 "type": "multiple-choice",
                 "direction": "ar-en",
-                "prompt": "وُصُولُهُمْ الْمُبَكِّرُ أَتَاحَ لَهُمْ وَقْتًا أَكْثَرَ.",
+                "prompt": "وُصُولُهُمُ الْمُبَكِّرُ أَتَاحَ لَهُمْ وَقْتًا أَكْثَرَ.",
                 "options": [
                   "Their early arrival gave them more time.",
                   "His sudden departure surprised everyone.",
@@ -166974,7 +166974,7 @@
                     "en": "His constant refusal of help puzzled me."
                   },
                   {
-                    "native": "وُصُولُهُمْ الْمُبَكِّرُ أَتَاحَ لَهُمْ وَقْتًا أَكْثَرَ.",
+                    "native": "وُصُولُهُمُ الْمُبَكِّرُ أَتَاحَ لَهُمْ وَقْتًا أَكْثَرَ.",
                     "en": "Their early arrival gave them more time."
                   },
                   {
@@ -185299,7 +185299,7 @@
                   "إِلَى",
                   "الْمُشْكِلَةِ",
                   "فِي",
-                  "لَوْ",
+                  "لَوِ",
                   "لَمَا",
                   "نَصِيحَتِكَ،",
                   "اسْتَمَعْتُ",
@@ -185307,7 +185307,7 @@
                   "هَذِهِ"
                 ],
                 "answer": [
-                  "لَوْ",
+                  "لَوِ",
                   "اسْتَمَعْتُ",
                   "إِلَى",
                   "نَصِيحَتِكَ،",
@@ -185813,7 +185813,7 @@
                 "prompt": "If I could go back in time, I would change a lot.",
                 "bank": [
                   "لَغَيَّرْتُ",
-                  "لَوْ",
+                  "لَوِ",
                   "اسْتَطَعْتُ",
                   "الْعَوْدَةَ",
                   "فِي",
@@ -185821,7 +185821,7 @@
                   "الزَّمَنِ،"
                 ],
                 "answer": [
-                  "لَوْ",
+                  "لَوِ",
                   "اسْتَطَعْتُ",
                   "الْعَوْدَةَ",
                   "فِي",
@@ -185865,7 +185865,7 @@
                     "en": "If I had two wings, I would soar in the sky."
                   },
                   {
-                    "native": "لَوْ اسْتَطَعْتُ الْعَوْدَةَ فِي الزَّمَنِ، لَغَيَّرْتُ الْكَثِيرَ",
+                    "native": "لَوِ اسْتَطَعْتُ الْعَوْدَةَ فِي الزَّمَنِ، لَغَيَّرْتُ الْكَثِيرَ",
                     "en": "If I could go back in time, I would change a lot."
                   },
                   {
@@ -186048,7 +186048,7 @@
               {
                 "type": "multiple-choice",
                 "direction": "ar-en",
-                "prompt": "لَوْ اسْتَمَعَ الْقَادَةُ إِلَى الْعُلَمَاءِ، لَتَجَنَّبْنَا هَذِهِ الْأَزْمَةَ.",
+                "prompt": "لَوِ اسْتَمَعَ الْقَادَةُ إِلَى الْعُلَمَاءِ، لَتَجَنَّبْنَا هَذِهِ الْأَزْمَةَ.",
                 "options": [
                   "If people were more compassionate, wars would decrease.",
                   "If the plane had not been delayed, we would have arrived on time.",
@@ -186259,7 +186259,7 @@
               },
               {
                 "type": "listening",
-                "native": "لَوْ اسْتَمَعَ الْقَادَةُ إِلَى الْعُلَمَاءِ، لَتَجَنَّبْنَا هَذِهِ الْأَزْمَةَ.",
+                "native": "لَوِ اسْتَمَعَ الْقَادَةُ إِلَى الْعُلَمَاءِ، لَتَجَنَّبْنَا هَذِهِ الْأَزْمَةَ.",
                 "options": [
                   "If I had not left my studies, I would be a doctor now.",
                   "If leaders had listened to scientists, we would have avoided this crisis.",
@@ -186325,9 +186325,9 @@
               },
               {
                 "type": "listening-tap",
-                "native": "لَوْ اسْتَمَعَ الْقَادَةُ إِلَى الْعُلَمَاءِ، لَتَجَنَّبْنَا هَذِهِ الْأَزْمَةَ.",
+                "native": "لَوِ اسْتَمَعَ الْقَادَةُ إِلَى الْعُلَمَاءِ، لَتَجَنَّبْنَا هَذِهِ الْأَزْمَةَ.",
                 "answer": [
-                  "لَوْ",
+                  "لَوِ",
                   "اسْتَمَعَ",
                   "الْقَادَةُ",
                   "إِلَى",
@@ -186897,7 +186897,7 @@
               {
                 "type": "multiple-choice",
                 "direction": "ar-en",
-                "prompt": "لَوْ اِسْتَثْمَرَ فِي هَذَا الْمَشْرُوعِ فِي الْوَقْتِ الْمُنَاسِبِ، لَأَصْبَحَ غَنِيًّا.",
+                "prompt": "لَوِ اِسْتَثْمَرَ فِي هَذَا الْمَشْرُوعِ فِي الْوَقْتِ الْمُنَاسِبِ، لَأَصْبَحَ غَنِيًّا.",
                 "options": [
                   "If I had trained more, I would have been a better player.",
                   "If he had invested in this project at the right time, he would have become rich.",
@@ -187100,7 +187100,7 @@
               },
               {
                 "type": "listening",
-                "native": "لَوْ اِسْتَثْمَرَ فِي هَذَا الْمَشْرُوعِ فِي الْوَقْتِ الْمُنَاسِبِ، لَأَصْبَحَ غَنِيًّا.",
+                "native": "لَوِ اِسْتَثْمَرَ فِي هَذَا الْمَشْرُوعِ فِي الْوَقْتِ الْمُنَاسِبِ، لَأَصْبَحَ غَنِيًّا.",
                 "options": [
                   "If you had been patient a little, you would have gotten a better result.",
                   "If he had invested in this project at the right time, he would have become rich.",
@@ -187326,7 +187326,7 @@
                 "direction": "en-ar",
                 "prompt": "If he had consulted a specialist doctor, he would have known the reason for the pain.",
                 "bank": [
-                  "لَوْ",
+                  "لَوِ",
                   "اِسْتَشَارَ",
                   "طَبِيبًا",
                   "لَعَرَفَ",
@@ -187335,7 +187335,7 @@
                   "مُخْتَصًّا،"
                 ],
                 "answer": [
-                  "لَوْ",
+                  "لَوِ",
                   "اِسْتَشَارَ",
                   "طَبِيبًا",
                   "مُخْتَصًّا،",
@@ -187654,7 +187654,7 @@
               {
                 "type": "multiple-choice",
                 "direction": "ar-en",
-                "prompt": "لَوْ اسْتَخْدَمْتُ تَطْبِيقَ الْمُلَاحَةِ، لَوَجَدْتُ الطَّرِيقَ بِسُرْعَةٍ.",
+                "prompt": "لَوِ اسْتَخْدَمْتُ تَطْبِيقَ الْمُلَاحَةِ، لَوَجَدْتُ الطَّرِيقَ بِسُرْعَةٍ.",
                 "options": [
                   "If I had traveled with my family, I would have enjoyed it more.",
                   "If I had chosen another hotel, the trip would have been better.",
@@ -188015,12 +188015,12 @@
                   "لَتَجَنَّبْتُ",
                   "اسْتَشَرْتُ",
                   "الْخَطَأَ",
-                  "لَوْ",
+                  "لَوِ",
                   "هَذَا",
                   "التَّوْقِيعِ،"
                 ],
                 "answer": [
-                  "لَوْ",
+                  "لَوِ",
                   "اسْتَشَرْتُ",
                   "مُحَامِيًا",
                   "قَبْلَ",
@@ -188072,7 +188072,7 @@
               {
                 "type": "multiple-choice",
                 "direction": "ar-en",
-                "prompt": "لَوْ اِسْتَمَعْتُ جَيِّدًا، لَمَا أَسَأْتُ الْفَهْمَ.",
+                "prompt": "لَوِ اِسْتَمَعْتُ جَيِّدًا، لَمَا أَسَأْتُ الْفَهْمَ.",
                 "options": [
                   "If I had reviewed my work before submitting, they would not have found errors.",
                   "If I had asked more questions, I would have gotten more information.",
@@ -188164,7 +188164,7 @@
                 "type": "matching",
                 "pairs": [
                   {
-                    "native": "لَوْ اِسْتَمَعْتُ جَيِّدًا، لَمَا أَسَأْتُ الْفَهْمَ.",
+                    "native": "لَوِ اِسْتَمَعْتُ جَيِّدًا، لَمَا أَسَأْتُ الْفَهْمَ.",
                     "en": "If I had listened well, I would not have misunderstood."
                   },
                   {
@@ -188218,7 +188218,7 @@
               },
               {
                 "type": "listening",
-                "native": "لَوْ اسْتَشَرْتُ مُحَامِيًا قَبْلَ التَّوْقِيعِ، لَتَجَنَّبْتُ هَذَا الْخَطَأَ",
+                "native": "لَوِ اسْتَشَرْتُ مُحَامِيًا قَبْلَ التَّوْقِيعِ، لَتَجَنَّبْتُ هَذَا الْخَطَأَ",
                 "options": [
                   "If I had consulted a lawyer before signing, I would have avoided this mistake.",
                   "If I had read the contract well, I would not have fallen into this problem.",
@@ -188287,9 +188287,9 @@
               },
               {
                 "type": "listening-tap",
-                "native": "لَوْ اسْتَشَرْتُ مُحَامِيًا قَبْلَ التَّوْقِيعِ، لَتَجَنَّبْتُ هَذَا الْخَطَأَ",
+                "native": "لَوِ اسْتَشَرْتُ مُحَامِيًا قَبْلَ التَّوْقِيعِ، لَتَجَنَّبْتُ هَذَا الْخَطَأَ",
                 "answer": [
-                  "لَوْ",
+                  "لَوِ",
                   "اسْتَشَرْتُ",
                   "مُحَامِيًا",
                   "قَبْلَ",
@@ -188430,12 +188430,12 @@
                   "حَيَاتِي",
                   "تِلْكَ",
                   "اسْتَغْلَلْتُ",
-                  "لَوْ",
+                  "لَوِ",
                   "الْفُرْصَةَ،",
                   "لَتَغَيَّرَتْ"
                 ],
                 "answer": [
-                  "لَوْ",
+                  "لَوِ",
                   "اسْتَغْلَلْتُ",
                   "تِلْكَ",
                   "الْفُرْصَةَ،",
@@ -188509,7 +188509,7 @@
                     "en": "If I had struggled more, I would have gotten what I wanted."
                   },
                   {
-                    "native": "لَوْ اسْتَغْلَلْتُ تِلْكَ الْفُرْصَةَ، لَتَغَيَّرَتْ حَيَاتِي",
+                    "native": "لَوِ اسْتَغْلَلْتُ تِلْكَ الْفُرْصَةَ، لَتَغَيَّرَتْ حَيَاتِي",
                     "en": "If I had seized that opportunity, my life would have changed."
                   },
                   {
@@ -188803,7 +188803,7 @@
               {
                 "type": "multiple-choice",
                 "direction": "ar-en",
-                "prompt": "لَوْ اسْتَمَعَ الْمُدِيرُ إِلَى الْمُوَظَّفِينَ، لَتَحَسَّنَتِ الْبِيئَةُ.",
+                "prompt": "لَوِ اسْتَمَعَ الْمُدِيرُ إِلَى الْمُوَظَّفِينَ، لَتَحَسَّنَتِ الْبِيئَةُ.",
                 "options": [
                   "If I had treated him more kindly, his position might have changed.",
                   "If he had treated me with respect, I would have dealt with him differently.",
@@ -189012,7 +189012,7 @@
               },
               {
                 "type": "listening",
-                "native": "لَوْ اسْتَمَعَ الْمُدِيرُ إِلَى الْمُوَظَّفِينَ، لَتَحَسَّنَتِ الْبِيئَةُ.",
+                "native": "لَوِ اسْتَمَعَ الْمُدِيرُ إِلَى الْمُوَظَّفِينَ، لَتَحَسَّنَتِ الْبِيئَةُ.",
                 "options": [
                   "If he had been honest with me about his feelings, I would have understood his position.",
                   "If he had admitted his mistake, I would have forgiven him immediately.",
@@ -189073,9 +189073,9 @@
               },
               {
                 "type": "listening-tap",
-                "native": "لَوْ اسْتَمَعَ الْمُدِيرُ إِلَى الْمُوَظَّفِينَ، لَتَحَسَّنَتِ الْبِيئَةُ.",
+                "native": "لَوِ اسْتَمَعَ الْمُدِيرُ إِلَى الْمُوَظَّفِينَ، لَتَحَسَّنَتِ الْبِيئَةُ.",
                 "answer": [
-                  "لَوْ",
+                  "لَوِ",
                   "اسْتَمَعَ",
                   "الْمُدِيرُ",
                   "إِلَى",
@@ -191131,13 +191131,13 @@
               {
                 "type": "fill-blank",
                 "native": "بِإِذْنِ اللَّهِ، سَأَزُورُكُمْ فِي الْأُسْبُوعِ الْقَادِمِ.",
-                "blankedEn": "God ___, we will meet soon.",
-                "answer": "willing",
+                "blankedEn": "God willing, I will ___ you next week.",
+                "answer": "visit",
                 "options": [
-                  "willing",
-                  "patient",
-                  "scientific",
-                  "mountainous"
+                  "visit",
+                  "call",
+                  "help",
+                  "pay"
                 ]
               },
               {
