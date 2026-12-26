@@ -3,7 +3,7 @@
 
   const THEME_KEY = "muhkam-theme";
   const ACTIVE_COURSE_KEY = "muhkam-active-course";
-  const DATA_VERSION = "1798280000";
+  const DATA_VERSION = "1798290000";
   const MAX_MISSED = 150;
   const REVISION_SIZE = 20;
   const SRS_MIN_EASE = 1.3;
@@ -724,6 +724,7 @@
   let course = null;
   let activeCourseId = localStorage.getItem(ACTIVE_COURSE_KEY) || COURSES[0].id;
   if (!COURSES.some(c => c.id === activeCourseId)) activeCourseId = COURSES[0].id;
+  let unitExtras = new Map(); // unit id -> its optional practice lesson
   let flatLessons = []; // [{ ...lesson, levelId }] in course order
   let exerciseIndex = new Map(); // gid -> { lesson, exercise }
 
@@ -977,11 +978,16 @@
     const limit = Date.now() - 3 * 86400000;
     for (let i = 0; i < (lesson.exercises || []).length; i++) {
       if (lesson.exercises[i].retired) continue;
-      const c = srs[`${lesson.id}:${i}`];
+      const c = srs[exGid(lesson, lesson.exercises[i], i)];
       if (c && c.due < limit) return true;
     }
     return false;
   }
+
+  // Saved id of an exercise (review cards, mistakes). A course rebuilt into a
+  // unit path (Arabic) reuses exercises in new lessons; those carry their
+  // original id in `gid`, so nothing the learner has saved is lost.
+  function exGid(lesson, ex, i) { return (ex && ex.gid) || `${lesson.id}:${i}`; }
 
   function isLessonUnlocked(flatIndex) {
     if (flatIndex === 0) return true;
@@ -1013,6 +1019,7 @@
   function migrateSplitLessonIds() {
     if (progress.migratedSplitIdsV1) return;
     const allIds = new Set(flatLessons.map(l => l.id));
+    flatLessons.forEach(l => (l.from || []).forEach(id => allIds.add(id)));
     const migrated = [];
     (progress.completedLessons || []).forEach(oldId => {
       if (allIds.has(oldId)) { migrated.push(oldId); return; }
@@ -1022,6 +1029,18 @@
     });
     progress.completedLessons = Array.from(new Set(migrated));
     progress.migratedSplitIdsV1 = true;
+    saveProgress();
+  }
+
+  // Unit path (course.pathVersion): a new lesson counts as done when every old
+  // lesson its sentences came from was done. Safe to run any number of times,
+  // so progress synced later from another device is carried over too.
+  function carryOverToPath() {
+    if (!course || !course.pathVersion) return;
+    const done = new Set(progress.completedLessons || []);
+    const add = flatLessons.filter(l => l.from && l.from.length && !done.has(l.id) && l.from.every(id => done.has(id))).map(l => l.id);
+    if (!add.length) return;
+    progress.completedLessons.push(...add);
     saveProgress();
   }
 
@@ -1299,14 +1318,18 @@
 
     flatLessons = [];
     exerciseIndex = new Map();
+    unitExtras = new Map();
     course.levels.forEach(level => {
       level.lessons.forEach(lesson => {
-        flatLessons.push({ ...lesson, levelId: level.id });
+        // Optional practice sits outside the path: it never blocks or counts.
+        if (lesson.optional) unitExtras.set(lesson.unit, { ...lesson, levelId: level.id });
+        else flatLessons.push({ ...lesson, levelId: level.id });
         // "retired" exercises keep their slot so saved `lesson:index` ids (SRS,
         // mistakes) still point at the same exercise; they are just never served.
         lesson.exercises.forEach((ex, i) => {
           if (ex.retired) return;
-          exerciseIndex.set(`${lesson.id}:${i}`, { lesson, exercise: ex });
+          const gid = exGid(lesson, ex, i);
+          if (!exerciseIndex.has(gid)) exerciseIndex.set(gid, { lesson, exercise: ex });
         });
       });
     });
@@ -2006,7 +2029,7 @@
 
   // --- #9 mastery ---
   function lessonMastery(lesson) {
-    const gids = lesson.exercises.map((ex, i) => ex.retired ? null : `${lesson.id}:${i}`).filter(Boolean);
+    const gids = lesson.exercises.map((ex, i) => ex.retired ? null : exGid(lesson, ex, i)).filter(Boolean);
     if (!gids.length) return 1;
     return gids.filter(g => (progress.srs[g] && progress.srs[g].days >= 2)).length / gids.length;
   }
@@ -2140,7 +2163,7 @@
     levels.forEach((lv, li) => {
       const pool = [];
       flatLessons.filter(l => l.levelId === lv.id && !l.readingPassage).forEach(l => l.exercises.forEach((ex, i) => {
-        if (exerciseAllowed(ex) && ex.type === "multiple-choice") pool.push({ ex, gid: `${l.id}:${i}`, l });
+        if (exerciseAllowed(ex) && ex.type === "multiple-choice") pool.push({ ex, gid: exGid(l, ex, i), l });
       }));
       shuffled(pool).slice(0, PLACE_PER_LEVEL).forEach(it => queue.push({ ...buildQueueItem(it.ex, it.gid, queue.length, it.l), _synthetic: true, _placeLvl: li }));
     });
@@ -2561,6 +2584,7 @@
   function chapterSealsEarned() {
     const stemOf = s => (s || "").replace(/\s*\d+\s*$/, "").trim();
     let seals = 0;
+    if (course.units) return Object.keys(course.units).filter(u => { const ls = flatLessons.filter(l => l.unit === u); return ls.length && ls.every(l => progress.completedLessons.includes(l.id)); }).length;
     course.levels.forEach(lv => {
       const ls = flatLessons.filter(l => l.levelId === lv.id && !l.readingPassage && /\d+\s*$/.test(l.title || ""));
       let i = 0;
@@ -2955,6 +2979,7 @@
     if (!currentLevelId || !course.levels.some(l => l.id === currentLevelId)) {
       currentLevelId = pickDefaultLevel();
     }
+    carryOverToPath();
     renderLevelRoadmap();
     maybeOfferPlacement();
     saveReminderState();
@@ -3214,7 +3239,8 @@
     // unique titles (Hebrew letters, Arabic alphabet) would otherwise get a
     // one-star "chapter" per lesson, so short runs are merged into chapters
     // of about five lessons.
-    const keyOf = l => l.readingPassage ? "§reading"
+    const keyOf = l => l.unit ? "u:" + l.unit
+      : l.readingPassage ? "§reading"
       : /\d+\s*$/.test(l.title || "") ? "s:" + stemOf(l.title)
       // topicAuto = a grammar note attached to a themed lesson (Arabic); it must not regroup the path
       : l.topicId && !l.topicAuto ? "t:" + l.topicId : "s:" + (l.title || "");
@@ -3251,7 +3277,11 @@
       }
     };
     runs.forEach(run => {
-      if (run.lessons.length >= 3 || run.key === "§reading") {
+      const unit = run.key.startsWith("u:") && course.units && course.units[run.lessons[0].unit];
+      if (unit) {
+        flushPool();
+        chapters.push({ stem: unit.title, native: unit.native, lessons: run.lessons, unit: run.lessons[0].unit, pattern: unit.pattern });
+      } else if (run.lessons.length >= 3 || run.key === "§reading") {
         flushPool();
         const l0 = run.lessons[0];
         chapters.push(run.key === "§reading"
@@ -3321,7 +3351,8 @@
               <span class="cd-emblem" aria-hidden="true">${chapterEmblem(ch.stem)}</span>
               <span class="cd-title">${ch.stem}</span>
               ${ch.native ? `<span class="cd-native" dir="auto">${ch.native}</span>` : ""}
-              <span class="cd-meta">${ch.lessons.filter(l => progress.completedLessons.includes(l.id)).length}/${ch.lessons.length}${chDone ? "" : ` · <button class="chapter-skip-btn" data-first="${ch.lessons[0].id}" data-last="${ch.lessons[ch.lessons.length - 1].id}">Skip</button>`}${lessonPairs(ch.lessons[0]).length || chapterTopic(ch) ? ` · <button class="chapter-notes-btn" data-ch="${ci}" aria-label="Guidebook for ${ch.stem}">Guidebook</button>` : ""}</span>
+              ${ch.pattern && ch.pattern.length ? `<span class="cd-pattern" dir="auto" style="display:block;opacity:.7;font-size:.85rem;margin-top:.2rem">${ch.pattern.join(" + ")}</span>` : ""}
+              <span class="cd-meta">${ch.lessons.filter(l => progress.completedLessons.includes(l.id)).length}/${ch.lessons.length}${chDone ? "" : ` · <button class="chapter-skip-btn" data-first="${ch.lessons[0].id}" data-last="${ch.lessons[ch.lessons.length - 1].id}">Skip</button>`}${lessonPairs(ch.lessons[0]).length || chapterTopic(ch) ? ` · <button class="chapter-notes-btn" data-ch="${ci}" aria-label="Guidebook for ${ch.stem}">Guidebook</button>` : ""}${ch.unit && unitExtras.has(ch.unit) && ch.lessons.some(l => progress.completedLessons.includes(l.id)) ? ` · <button class="chapter-notes-btn chapter-extra-btn" data-unit="${ch.unit}">More practice</button>` : ""}</span>
             </div>
             <span class="cd-line" aria-hidden="true"></span>
           </div>`}
@@ -3429,7 +3460,10 @@
       if (a >= 0 && b >= a) offerJump("legendary", flatLessons[b], flatLessons.slice(a, b + 1));
     }));
     screenEl.querySelectorAll(".chest-ready").forEach(btn => btn.addEventListener("click", () => openChest(btn.dataset.chest)));
-    screenEl.querySelectorAll(".chapter-notes-btn").forEach(btn => {
+    screenEl.querySelectorAll(".chapter-extra-btn").forEach(btn => {
+      btn.addEventListener("click", () => { const l = unitExtras.get(btn.dataset.unit); if (l) { cancelAdvance(); startLesson(l); } });
+    });
+    screenEl.querySelectorAll(".chapter-notes-btn:not(.chapter-extra-btn)").forEach(btn => {
       btn.addEventListener("click", () => showGuidebook(chapters[+btn.dataset.ch]));
     });
     setTab("path");
@@ -3608,17 +3642,20 @@
     // _idx/gid keep each exercise's ORIGINAL position, so filtering out
     // word-order items never changes which exercise a gid / SRS card means.
     let queue = lessonWithoutWordOrder(
-      lesson.exercises.map((ex, i) => buildQueueItem(ex, `${lesson.id}:${i}`, i, lesson)).filter(item => !item.retired),
+      lesson.exercises.map((ex, i) => buildQueueItem(ex, exGid(lesson, ex, i), i, lesson)).filter(item => !item.retired),
       item => item);
     // Reading lessons keep their questions in story order.
     if (!lesson.readingPassage && queue.length > 2) {
-      queue = REPEAT_COURSES.has(activeCourseId) ? repeatBySentence(queue, lesson) : spreadBySentence(queue);
-      lessonReviewItems(lesson).forEach(item => {
+      // Optional practice: a short set, exercises never answered before first.
+      if (lesson.optional) queue = shuffled(queue).sort((a, b) => (progress.srs[a._gid] ? 1 : 0) - (progress.srs[b._gid] ? 1 : 0)).slice(0, 15);
+      const mixed = lesson.optional || lesson.kind === "checkpoint";
+      queue = REPEAT_COURSES.has(activeCourseId) && !mixed ? repeatBySentence(queue, lesson) : spreadBySentence(queue);
+      if (!mixed) lessonReviewItems(lesson).forEach(item => {
         const at = 2 + Math.floor(Math.random() * (queue.length - 1));
         queue.splice(at, 0, item);
       });
     }
-    const fresh = !progress.completedLessons.includes(lesson.id) && !lesson.readingPassage;
+    const fresh = !progress.completedLessons.includes(lesson.id) && !lesson.readingPassage && !lesson.optional && lesson.kind !== "checkpoint";
     const todayStr = new Date().toDateString();
     if (featureOn("warmup") && progress.warmupDate !== todayStr && !lesson.readingPassage) {
       const now = Date.now();
@@ -3687,7 +3724,7 @@
   function startJumpTest(kind, target, scope) {
     const pool = [];
     scope.filter(l => !l.readingPassage).forEach(l => l.exercises.forEach((ex, i) => {
-      if (!ex.retired && exerciseAllowed(ex) && ex.type !== "comprehension") pool.push(buildQueueItem(ex, `${l.id}:${i}`, pool.length, l));
+      if (!ex.retired && exerciseAllowed(ex) && ex.type !== "comprehension") pool.push(buildQueueItem(ex, exGid(l, ex, i), pool.length, l));
     }));
     if (!pool.length) return;
     const want = kind === "lesson" ? 10 : kind === "chapter" ? 14 : kind === "legendary" ? 16 : 18;
@@ -3736,7 +3773,7 @@
     const completedLessons = flatLessons.filter(l => progress.completedLessons.includes(l.id));
     const pool = [];
     completedLessons.forEach(lesson => {
-      lesson.exercises.forEach((ex, i) => { if (!ex.retired) pool.push({ gid: `${lesson.id}:${i}`, lesson, ex }); });
+      lesson.exercises.forEach((ex, i) => { if (!ex.retired) pool.push({ gid: exGid(lesson, ex, i), lesson, ex }); });
     });
     return withoutWordOrder(pool, item => item.ex);
   }
@@ -4730,7 +4767,12 @@
   // The chapter (consecutive lessons sharing a title stem, as drawn on the
   // path) that this lesson just finished, or null.
   function chapterJustSealed(lesson) {
-    if (!lesson || lesson.readingPassage) return null;
+    if (!lesson) return null;
+    if (lesson.unit) {
+      const u = flatLessons.filter(l => l.unit === lesson.unit);
+      return course.units && course.units[lesson.unit] && u.every(l => progress.completedLessons.includes(l.id)) ? course.units[lesson.unit].title : null;
+    }
+    if (lesson.readingPassage) return null;
     const stemOf = s => (s || "").replace(/\s*\d+\s*$/, "").trim();
     const stem = stemOf(lesson.title);
     const lv = flatLessons.filter(l => l.levelId === lesson.levelId);
