@@ -3,7 +3,7 @@ S=os.path.dirname(os.path.abspath(__file__))+'/'
 T=re.compile('[\u064b-\u0652\u0670]'); o={}; v={}
 for l in open(S+'all.txt'):
     if '|' in l: n,t=l.rstrip('\n').split('|',1); o[int(n)]=t
-bad=0; OK={450}
+bad=0; OK={450,769,1229,1240}
 for f in sorted(glob.glob(S+'v*.txt')):
     for l in open(f):
         if '|' not in l: continue

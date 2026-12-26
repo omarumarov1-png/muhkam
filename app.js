@@ -3,7 +3,7 @@
 
   const THEME_KEY = "muhkam-theme";
   const ACTIVE_COURSE_KEY = "muhkam-active-course";
-  const DATA_VERSION = "1798290000";
+  const DATA_VERSION = "1798300000";
   const MAX_MISSED = 150;
   const REVISION_SIZE = 20;
   const SRS_MIN_EASE = 1.3;
@@ -990,8 +990,10 @@
   function exGid(lesson, ex, i) { return (ex && ex.gid) || `${lesson.id}:${i}`; }
 
   function isLessonUnlocked(flatIndex) {
-    if (flatIndex === 0) return true;
-    return progress.completedLessons.includes(flatLessons[flatIndex - 1].id);
+    if (flatIndex === 0 || flatLessons[flatIndex].free) return true;
+    let prev = flatIndex - 1;
+    while (prev > 0 && flatLessons[prev].free) prev--; // library readings never block the path
+    return progress.completedLessons.includes(flatLessons[prev].id);
   }
 
   function harvestWords(ex) {
@@ -3914,6 +3916,7 @@
     if (!lesson.readingPassage) return "";
     const rows = lesson.readingPassage.paragraphs.map((p, i) => `
       <div class="passage-line" data-line="${i}">
+        ${p.sp ? `<span class="dialogue-speaker">${p.sp}</span>` : ""}
         <p class="passage-native" dir="${course.dir}" lang="${course.lang}">${p.native}</p>
         <p class="passage-en hidden">${p.en}</p>
       </div>
@@ -4251,6 +4254,11 @@
   // ---- word bank ----
   // Pool tiles are rendered once in fixed positions and never reordered —
   // a tapped tile fades in place (space reserved) instead of the pool reflowing.
+  // Arabic (and others) often allow more than one order; `alts` lists the other correct ones.
+  function bankCorrect(ex, ws) {
+    return [ex.answer, ...(ex.alts || [])].some(a => a.length === ws.length && a.every((w, i) => w === ws[i]));
+  }
+
   function renderWordBank(ex) {
     const tiles = shuffled(ex.bank.map((word, i) => ({ id: i, word })));
     const placedOrder = [];
@@ -4282,7 +4290,7 @@
       if (checkBtn) checkBtn.disabled = placedOrder.length === 0;
       // All the words in the right order: no need to press Check.
       const ws = placedOrder.map(id => tiles.find(t => t.id === id).word);
-      if (checkBtn && ws.length === ex.answer.length && ws.every((w, i) => w === ex.answer[i])) {
+      if (checkBtn && ws.length === ex.answer.length && bankCorrect(ex, ws)) {
         checkBtn.disabled = true;
         setTimeout(() => { if (document.body.contains(checkBtn)) { checkBtn.remove(); evaluate(); } }, 250);
       }
@@ -4329,7 +4337,7 @@
 
     function evaluate() {
       const words = placedOrder.map(id => tiles.find(t => t.id === id).word);
-      const correct = words.length === ex.answer.length && words.every((w, i) => w === ex.answer[i]);
+      const correct = bankCorrect(ex, words);
       poolTileEls.forEach(b => b.disabled = true);
       targetEl.querySelectorAll(".tile").forEach(b => b.disabled = true);
 
@@ -4487,7 +4495,7 @@
       if (checkBtn) checkBtn.disabled = placedOrder.length === 0;
       // All the words in the right order: no need to press Check.
       const ws = placedOrder.map(id => bank.find(t => t.id === id).word);
-      if (checkBtn && ws.length === ex.answer.length && ws.every((w, i) => w === ex.answer[i])) {
+      if (checkBtn && ws.length === ex.answer.length && bankCorrect(ex, ws)) {
         checkBtn.disabled = true;
         setTimeout(() => { if (document.body.contains(checkBtn)) { checkBtn.remove(); evaluate(); } }, 250);
       }
@@ -4534,7 +4542,7 @@
 
     function evaluate() {
       const words = placedOrder.map(id => bank.find(t => t.id === id).word);
-      const correct = words.length === ex.answer.length && words.every((w, i) => w === ex.answer[i]);
+      const correct = bankCorrect(ex, words);
       poolTileEls.forEach(b => b.disabled = true);
       targetEl.querySelectorAll(".tile").forEach(b => b.disabled = true);
       afterAnswer(correct);
